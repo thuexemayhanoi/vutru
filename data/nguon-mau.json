@@ -1,0 +1,1305 @@
+{
+ "ghi_chu": "Danh sách mẫu tải về để dựng tài sản. Tải bằng tools/tai_mau.py. Giấy phép từng kho xem docs/GIAY_PHEP.md.",
+ "muc": [
+  {
+   "kho": "kenney",
+   "ma": "car-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "city-kit-commercial"
+  },
+  {
+   "kho": "kenney",
+   "ma": "city-kit-roads"
+  },
+  {
+   "kho": "kenney",
+   "ma": "city-kit-suburban"
+  },
+  {
+   "kho": "kenney",
+   "ma": "city-kit-industrial"
+  },
+  {
+   "kho": "kenney",
+   "ma": "retro-urban-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "furniture-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "food-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "space-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "nature-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "modular-space-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "space-station-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "modular-cave-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "mini-shop"
+  },
+  {
+   "kho": "kenney",
+   "ma": "minigolf-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "survival-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "watercraft-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "factory-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "holiday-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "train-kit"
+  },
+  {
+   "kho": "kenney",
+   "ma": "mini-characters"
+  },
+  {
+   "kho": "kenney",
+   "ma": "ui-pack"
+  },
+  {
+   "kho": "kenney",
+   "ma": "particle-pack"
+  },
+  {
+   "kho": "kenney",
+   "ma": "smoke-particles"
+  },
+  {
+   "kho": "kenney",
+   "ma": "impact-sounds"
+  },
+  {
+   "kho": "kenney",
+   "ma": "sci-fi-sounds"
+  },
+  {
+   "kho": "kenney",
+   "ma": "interface-sounds"
+  },
+  {
+   "kho": "kenney",
+   "ma": "music-jingles"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "ceiling_fan",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "alarm_clock_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "mantel_clock_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "wall_clock",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "vintage_grandfather_clock_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "plastic_monobloc_chair_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "plastic_thermos",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "pot_enamel_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "fire_hydrant",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "garden_hose_wall_mounted_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "wooden_bucket_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "vintage_lighter",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "binoculars",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "electric_stove",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "propane_tank",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "small_lpg_tank",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "Television_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "seadogs_compass",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "sweet_potato",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "tea_set_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "fishermans_hat",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "chemistry_set",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "industrial_microscope",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "Drill_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "drill_press_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "tool_cart",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "metal_tool_chest",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "vintage_spacecraft_instrument",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "vintage_radio_transceiver",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "old_gas_mask",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "magnifying_glass_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "moon_rock_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "moon_rock_02",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "moon_rock_03",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "moon_rock_04",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "moon_rock_05",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "moon_rock_06",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "moon_rock_07",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "namaqualand_boulder_02",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "namaqualand_boulder_03",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "namaqualand_boulder_05",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "namaqualand_cliff_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "coast_rocks_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "coast_rocks_05",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "coastal_cliff_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "rock_face_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "modular_urban_apartments_facade",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "modular_electricity_poles",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "modular_electric_cables",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "exterior_aircon_unit",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "rollershutter_door",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "folding_wooden_stool",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "plastic_crate_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "street_lamp_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "projector_screen",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "metal_office_desk",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "standing_chalkboard_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "classic_laptop",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "round_wooden_table_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "potted_plant_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "jacaranda_tree",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "island_tree_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "fir_tree_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "pine_tree_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "fern_02",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "wooden_lantern_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "security_light",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "portable_searchlight",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "watering_can_metal_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "steel_frame_shelves_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "Megaphone_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "gamepad",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "outdoor_table_chair_set_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "small_wooden_table_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "mountainside",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "overhead_crane",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "vintage_electric_kettle",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "rubber_duck_toy",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "trowel_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "lightbulb_01",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "studio_small_09",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "dikhololo_night",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "moonless_golf",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "kloofendal_48d_partly_cloudy_puresky",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "belfast_sunset_puresky",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "shanghai_bund",
+   "co": "1k"
+  },
+  {
+   "kho": "polyhaven",
+   "ma": "snowy_field",
+   "co": "1k"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Ice002"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Ice003"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Ice004"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Snow006"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Snow010A"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Lava004"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Lava005"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Ground037"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Ground054"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Ground080"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Rock030"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Rock035"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Asphalt025C"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "PavingStones128"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Tiles101"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Metal032"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Metal046B"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "MetalPlates006"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Concrete034"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Gravel022"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Planks023A"
+  },
+  {
+   "kho": "ambientcg",
+   "ma": "Fabric030"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_sun",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_sun.jpg",
+   "tep": "ban-do/8k_sun.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_mercury",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_mercury.jpg",
+   "tep": "ban-do/8k_mercury.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_venus_surface",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_venus_surface.jpg",
+   "tep": "ban-do/8k_venus_surface.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-4k_venus_atmosphere",
+   "url": "https://www.solarsystemscope.com/textures/download/4k_venus_atmosphere.jpg",
+   "tep": "ban-do/4k_venus_atmosphere.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_earth_daymap",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg",
+   "tep": "ban-do/8k_earth_daymap.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_earth_nightmap",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_earth_nightmap.jpg",
+   "tep": "ban-do/8k_earth_nightmap.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_earth_clouds",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg",
+   "tep": "ban-do/8k_earth_clouds.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_moon",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_moon.jpg",
+   "tep": "ban-do/8k_moon.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_mars",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_mars.jpg",
+   "tep": "ban-do/8k_mars.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_jupiter",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_jupiter.jpg",
+   "tep": "ban-do/8k_jupiter.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_saturn",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_saturn.jpg",
+   "tep": "ban-do/8k_saturn.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-2k_uranus",
+   "url": "https://www.solarsystemscope.com/textures/download/2k_uranus.jpg",
+   "tep": "ban-do/2k_uranus.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-2k_neptune",
+   "url": "https://www.solarsystemscope.com/textures/download/2k_neptune.jpg",
+   "tep": "ban-do/2k_neptune.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_stars_milky_way",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_stars_milky_way.jpg",
+   "tep": "ban-do/8k_stars_milky_way.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_stars",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_stars.jpg",
+   "tep": "ban-do/8k_stars.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-4k_ceres_fictional",
+   "url": "https://www.solarsystemscope.com/textures/download/4k_ceres_fictional.jpg",
+   "tep": "ban-do/4k_ceres_fictional.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-4k_haumea_fictional",
+   "url": "https://www.solarsystemscope.com/textures/download/4k_haumea_fictional.jpg",
+   "tep": "ban-do/4k_haumea_fictional.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-4k_makemake_fictional",
+   "url": "https://www.solarsystemscope.com/textures/download/4k_makemake_fictional.jpg",
+   "tep": "ban-do/4k_makemake_fictional.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-4k_eris_fictional",
+   "url": "https://www.solarsystemscope.com/textures/download/4k_eris_fictional.jpg",
+   "tep": "ban-do/4k_eris_fictional.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_saturn_ring_alpha.png",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_saturn_ring_alpha.png",
+   "tep": "ban-do/8k_saturn_ring_alpha.png"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_earth_specular_map.tif",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_earth_specular_map.tif",
+   "tep": "ban-do/8k_earth_specular_map.tif"
+  },
+  {
+   "kho": "url",
+   "ma": "sss-8k_earth_normal_map.tif",
+   "url": "https://www.solarsystemscope.com/textures/download/8k_earth_normal_map.tif",
+   "tep": "ban-do/8k_earth_normal_map.tif"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "70-meter Dish",
+   "duong": "3D Models/70-meter Dish/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Deep Space Network 70-meter",
+   "duong": "3D Models/Deep Space Network 70-meter/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Advanced Crew Escape Suit",
+   "duong": "3D Models/Advanced Crew Escape Suit/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Extravehicular Mobility Unit",
+   "duong": "3D Models/Extravehicular Mobility Unit/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Astronaut",
+   "duong": "3D Models/Astronaut/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Astronaut Glove",
+   "duong": "3D Models/Astronaut Glove/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Apollo Lunar Module",
+   "duong": "3D Models/Apollo Lunar Module/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Cassini-Huygens (A)",
+   "duong": "3D Models/Cassini-Huygens (A)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Cassiopeia A Supernova (B) (2023)",
+   "duong": "3D Models/Cassiopeia A Supernova (B) (2023)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Chandra X-ray Observatory",
+   "duong": "3D Models/Chandra X-ray Observatory/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Deep Impact (EPOXI)",
+   "duong": "3D Models/Deep Impact (EPOXI)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Galileo",
+   "duong": "3D Models/Galileo/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Hubble Space Telescope (A)",
+   "duong": "3D Models/Hubble Space Telescope (A)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Hubble Space Telescope (B)",
+   "duong": "3D Models/Hubble Space Telescope (B)/*.glb"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Ingenuity Mars Helicopter",
+   "duong": "3D Models/Ingenuity Mars Helicopter/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "International Space Station (ISS) (A)",
+   "duong": "3D Models/International Space Station (ISS) (A)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "International Space Station (ISS) (B)",
+   "duong": "3D Models/International Space Station (ISS) (B)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "International Space Station (ISS) (D) (IGOAL)",
+   "duong": "3D Models/International Space Station (ISS) (D) (IGOAL)/*.glb"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "International Space Station (ISS) (E) (Internal)",
+   "duong": "3D Models/International Space Station (ISS) (E) (Internal)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "JSC Mission Control Room",
+   "duong": "3D Models/JSC Mission Control Room/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "James Webb Space Telescope (A)",
+   "duong": "3D Models/James Webb Space Telescope (A)/*.glb"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "James Webb Space Telescope (B)",
+   "duong": "3D Models/James Webb Space Telescope (B)/*.glb"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Juno (A)",
+   "duong": "3D Models/Juno (A)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Magellan",
+   "duong": "3D Models/Magellan/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Mars 2020 Perseverance Rover",
+   "duong": "3D Models/Mars 2020 Perseverance Rover/*.glb"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)",
+   "duong": "3D Models/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Parker Solar Probe",
+   "duong": "3D Models/Parker Solar Probe/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Rosetta",
+   "duong": "3D Models/Rosetta/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Satellite Kit",
+   "duong": "3D Models/Satellite Kit/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Saturn V",
+   "duong": "3D Models/Saturn V/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Solar Sail Concept",
+   "duong": "3D Models/Solar Sail Concept/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Solar and Heliospheric Observatory",
+   "duong": "3D Models/Solar and Heliospheric Observatory/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Voyager Probe (A)",
+   "duong": "3D Models/Voyager Probe (A)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Voyager Probe (B)",
+   "duong": "3D Models/Voyager Probe (B)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Hammer",
+   "duong": "3D Models/Hammer/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Tselina-2",
+   "duong": "3D Models/Tselina-2/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "1999 RQ36 asteroid",
+   "duong": "3D Models/1999 RQ36 asteroid/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Viking Lander",
+   "duong": "3D Models/Viking Lander/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Habitat Demonstration Unit",
+   "duong": "3D Models/Habitat Demonstration Unit/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Crew Lock Bag",
+   "duong": "3D Models/Crew Lock Bag/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "CubeSat - 1 RU Generic",
+   "duong": "3D Models/CubeSat - 1 RU Generic/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Global Hawk",
+   "duong": "3D Models/Global Hawk/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Space Launch System Block 1",
+   "duong": "3D Models/Space Launch System Block 1/*.glb"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Landsat 8",
+   "duong": "3D Models/Landsat 8/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Tall Dish",
+   "duong": "3D Models/Tall Dish/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Space Exploration Vehicle",
+   "duong": "3D Models/Space Exploration Vehicle/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "New Horizons",
+   "duong": "3D Printing/New Horizons/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Double Asteroid Redirection Test (DART)",
+   "duong": "3D Printing/Double Asteroid Redirection Test (DART)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Europa Orbiter",
+   "duong": "3D Printing/Europa Orbiter/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Asteroid 101955 Bennu",
+   "duong": "3D Printing/Asteroid 101955 Bennu/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Asteroid 25143 Itokawa",
+   "duong": "3D Printing/Asteroid 25143 Itokawa/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Asteroid 433 Eros",
+   "duong": "3D Printing/Asteroid 433 Eros/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Asteroid 4179 Toutatis",
+   "duong": "3D Printing/Asteroid 4179 Toutatis/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Asteroid 6489 Golevka",
+   "duong": "3D Printing/Asteroid 6489 Golevka/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Asteroid 216 Kleopatra",
+   "duong": "3D Printing/Asteroid 216 Kleopatra/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Curiosity Rover (Detailed)",
+   "duong": "3D Printing/Curiosity Rover (Detailed)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "NIAC Titan Sub",
+   "duong": "3D Printing/NIAC Titan Sub/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Apollo 11 - Landing Site",
+   "duong": "3D Printing/Apollo 11 - Landing Site/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Curiosity Landing Site",
+   "duong": "3D Printing/Curiosity Landing Site/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Mars - Valles Marineris",
+   "duong": "3D Printing/Mars - Valles Marineris/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Whirlpool Galaxy",
+   "duong": "3D Printing/Whirlpool Galaxy/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Earth (A)",
+   "duong": "Images and Textures/Earth (A)/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Jupiter*",
+   "duong": "Images and Textures/Jupiter*/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Mars*",
+   "duong": "Images and Textures/Mars*/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Moon - Apollo Astronaut Bootprint",
+   "duong": "Images and Textures/Moon - Apollo Astronaut Bootprint/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Moon - Lunar Crater",
+   "duong": "Images and Textures/Moon - Lunar Crater/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Moon - Lunar Terrain",
+   "duong": "Images and Textures/Moon - Lunar Terrain/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Pluto*",
+   "duong": "Images and Textures/Pluto*/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Saturn*",
+   "duong": "Images and Textures/Saturn*/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Neptune - Triton",
+   "duong": "Images and Textures/Neptune - Triton/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Venus",
+   "duong": "Images and Textures/Venus/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "ISS Panels",
+   "duong": "Images and Textures/ISS Panels/"
+  },
+  {
+   "kho": "nasa3d",
+   "ma": "Uranus - Miranda",
+   "duong": "Images and Textures/Uranus - Miranda/"
+  },
+  {
+   "kho": "url",
+   "ma": "paleodem",
+   "url": "https://zenodo.org/api/records/5460860/files/Scotese_Wright_2018_Maps_1-88_6minX6min_PaleoDEMS_nc.zip/content",
+   "tep": "goc/paleodem-6min.zip"
+  },
+  {
+   "kho": "url",
+   "ma": "bmng",
+   "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography/july/world.topo.200407.3x5400x2700.jpg",
+   "tep": "ban-do/trai-dat-bmng.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "hubble-andromeda",
+   "url": "https://cdn.esahubble.org/archives/images/publicationjpg/heic1502a.jpg",
+   "tep": "anh/andromeda.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "hubble-con-cua",
+   "url": "https://cdn.esahubble.org/archives/images/large/heic0515a.jpg",
+   "tep": "anh/con-cua.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "webb-sau",
+   "url": "https://cdn.esawebb.org/archives/images/large/weic2209a.jpg",
+   "tep": "anh/webb-sau.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "webb-vach-nui",
+   "url": "https://cdn.esawebb.org/archives/images/large/weic2205a.jpg",
+   "tep": "anh/webb-carina.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "webb-cot-tru",
+   "url": "https://cdn.esawebb.org/archives/images/large/weic2216b.jpg",
+   "tep": "anh/webb-cot-tru.jpg"
+  },
+  {
+   "kho": "url",
+   "ma": "webb-cas-a",
+   "url": "https://cdn.esawebb.org/archives/images/large/weic2330a.jpg",
+   "tep": "anh/webb-cas-a.jpg"
+  },
+  {
+   "kho": "oga",
+   "ma": "lowpoly-posed-humans",
+   "url": "https://opengameart.org/sites/default/files/Posed%20Background%20Characters%20by%20%40Quaternius.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/lowpoly-posed-humans"
+  },
+  {
+   "kho": "oga",
+   "ma": "stylized-nature-megakit",
+   "url": "https://opengameart.org/sites/default/files/stylized_nature_megakitstandard.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/stylized-nature-megakit"
+  },
+  {
+   "kho": "oga",
+   "ma": "universal-animation-library",
+   "url": "https://opengameart.org/sites/default/files/universal_animation_librarystandard.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/universal-animation-library"
+  },
+  {
+   "kho": "oga",
+   "ma": "animated-fish",
+   "url": "https://opengameart.org/sites/default/files/Animated%20Fish%20Pack%20by%20%40Quaternius.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/animated-fish"
+  },
+  {
+   "kho": "oga",
+   "ma": "lowpoly-public-transport",
+   "url": "https://opengameart.org/sites/default/files/Public%20Transport_0.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/lowpoly-public-transport"
+  },
+  {
+   "kho": "oga",
+   "ma": "lowpoly-cars",
+   "url": "https://opengameart.org/sites/default/files/Car%20Pack.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/lowpoly-cars"
+  },
+  {
+   "kho": "oga",
+   "ma": "lowpoly-spaceships-pack",
+   "url": "https://opengameart.org/sites/default/files/ultimate_spaceships_-_may_2021.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/lowpoly-spaceships-pack"
+  },
+  {
+   "kho": "oga",
+   "ma": "lowpoly-modular-street-pack",
+   "url": "https://opengameart.org/sites/default/files/Street%20Pack%20by%20%40Quaternius.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/lowpoly-modular-street-pack"
+  },
+  {
+   "kho": "oga",
+   "ma": "sci-fi-essentials-kit",
+   "url": "https://opengameart.org/sites/default/files/sci-fi_essentials_kit_models.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/sci-fi-essentials-kit"
+  },
+  {
+   "kho": "oga",
+   "ma": "modular-sci-fi-megakit",
+   "url": "https://opengameart.org/sites/default/files/modular_scifi_megakitstandard.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/modular-sci-fi-megakit"
+  },
+  {
+   "kho": "oga",
+   "ma": "textured-cute-monster-pack",
+   "url": "https://opengameart.org/sites/default/files/cute_animated_monsters_-_aug_2020.zip",
+   "tac_gia": "Quaternius",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/textured-cute-monster-pack"
+  },
+  {
+   "kho": "oga",
+   "ma": "albertosaurus",
+   "url": "https://opengameart.org/sites/default/files/Albertosaurus.zip",
+   "tac_gia": "manicaeks",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/albertosaurus"
+  },
+  {
+   "kho": "oga",
+   "ma": "apatosaurus",
+   "url": "https://opengameart.org/sites/default/files/Apatosaurus3D_0.zip",
+   "tac_gia": "manicaeks",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/apatosaurus"
+  },
+  {
+   "kho": "oga",
+   "ma": "low-spec-pterosaur",
+   "url": "https://opengameart.org/sites/default/files/low_spec_pterosaur_oga.zip",
+   "tac_gia": "pistachio",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/low-spec-pterosaur"
+  },
+  {
+   "kho": "oga",
+   "ma": "low-spec-triceratops",
+   "url": "https://opengameart.org/sites/default/files/low_spec_triceratops_oga.zip",
+   "tac_gia": "pistachio",
+   "giay_phep": "CC0",
+   "trang": "https://opengameart.org/content/low-spec-triceratops"
+  }
+ ]
+}
