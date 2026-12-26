@@ -6,10 +6,12 @@ Hướng dẫn cho mọi AI làm việc trong repo này. Đọc hết tệp này
 
 Chủ kênh chốt công thức: **viễn tưởng, tư duy ngược, hài hước, kèm khoảng 20% kiến thức vũ trụ.**
 
+Chủ kênh chốt định dạng: **100 video dài, mỗi video 15–30 phút, khung ngang 16:9.** Không làm Shorts, trừ khi chủ kênh bảo.
+
 | Phần | Khoảng | Nghĩa là |
 |---|---|---|
 | Giả sử và câu chuyện | 80% | Một câu hỏi điên rồ, diễn biến bất ngờ, chuyện đời thường Việt Nam |
-| Kiến thức thật | 20% | Một đến ba sự thật đúng, có số, lồng vào diễn biến |
+| Kiến thức thật | 20% | Mỗi chương một đến hai sự thật đúng, có số, lồng vào diễn biến. Video 20 phút thì cộng lại khoảng 4 phút |
 
 **Không làm kiểu giảng bài.** Chủ kênh đã nói rõ điều này. Người xem phải thấy như đang nghe bạn kể chuyện lạ, xong mới nhận ra mình vừa học được gì.
 
@@ -28,16 +30,31 @@ Chủ kênh chốt công thức: **viễn tưởng, tư duy ngược, hài hư�
 
 ## 3. Viết kịch bản
 
-### Khung bốn nhịp
+### Khung một video 15–30 phút
 
-| Nhịp | Shorts 45–60 giây | Việc phải làm |
+| Phần | Độ dài | Việc phải làm |
 |---|---|---|
-| Hỏi | 0–4 giây | Vào thẳng câu hỏi. Không chào, không giới thiệu kênh |
-| Đoán | 4–9 giây | Nói hộ điều người xem đang nghĩ, rồi bảo là sai |
-| Lật | 9–40 giây | Kể diễn biến bất ngờ. Kiến thức nằm ở đây, mỗi câu một ý |
-| Chốt | 40–55 giây | Một cú hài đời thường, rồi một câu hỏi để người xem bình luận |
+| Mở | 60–90 giây | Vào thẳng câu hỏi. Nói hộ điều người xem đoán, bảo là sai, rồi hé một cảnh sốc nhất của phim. Không chào, không giới thiệu kênh |
+| Chương 1 đến 6 | mỗi chương 2,5–4 phút | Mỗi chương là một câu hỏi con: *đoán → lật → kiến thức → chỗ cười → câu hỏi kéo sang chương sau* |
+| Chốt | 60–90 giây | Trả lời trọn câu hỏi ở tiêu đề, một cú hài nối lại với đoạn mở, rồi một câu hỏi cho người xem bình luận |
 
-Video dài 8–15 phút lặp lại nhịp *đoán, lật* khoảng 4 đến 6 lần, lần sau bất ngờ hơn lần trước.
+Sườn 6 chương của từng video đã có trong `data/chu-de.json`, mục `chuong`. Đó là gợi ý để bắt đầu, chưa phải kịch bản, và **các ý trong sườn chưa được tra nguồn**.
+
+**Độ dài lời đọc.** Giọng thử đọc khoảng 4,6 tiếng mỗi giây khi nói liền. Tính cả chỗ nghỉ và cảnh không lời thì khoảng 3,7 tiếng mỗi giây:
+
+| Video | Lời đọc cần viết |
+|---|---|
+| 15 phút | khoảng 3.300 tiếng |
+| 20 phút | khoảng 4.400 tiếng |
+| 30 phút | khoảng 6.600 tiếng |
+
+### Giữ người xem suốt 20 phút
+
+- Leo thang: chương sau phải lạ hơn hoặc nguy hơn chương trước.
+- Cứ 60–90 giây có một thứ mới: câu hỏi, con số, cảnh lạ hoặc chỗ cười.
+- Cài một câu hỏi từ đầu phim, để tới cuối mới trả lời.
+- Có một nhân vật đi xuyên phim, ví dụ một người Hà Nội bình thường phải sống qua chuyện đó. Nhân vật phải là tự nghĩ ra.
+- Không kéo dài cho đủ phút. Hết chuyện hay thì dừng, miễn là trên 15 phút.
 
 ### Nên và không nên
 
@@ -48,7 +65,7 @@ Video dài 8–15 phút lặp lại nhịp *đoán, lật* khoảng 4 đến 6 l
 | "Do lực hấp dẫn tăng lên đáng kể" | "Muốn không rơi, nó phải bay nhanh gấp mười" |
 | Kể năm con số liền nhau | Một con số, kèm một so sánh ai cũng hình dung được |
 
-- Câu ngắn, từ thường ngày. Khoảng 4 đến 5 tiếng mỗi giây.
+- Câu ngắn, từ thường ngày.
 - Hài lấy từ đời sống Việt Nam: Tết, chợ, kẹt xe, trả góp, mẹ mắng. Không đùa về tôn giáo, chính trị, vùng miền, ngoại hình, thảm họa có thật.
 - Mỗi video phải khác nhau thật sự về diễn biến và cách dựng. YouTube không cho kiếm tiền từ loạt video cùng một khuôn.
 - Tiêu đề là câu hỏi, dưới 70 ký tự, và video phải trả lời đúng câu đó.
@@ -59,7 +76,7 @@ Bài mẫu: `docs/KICH_BAN_MAU.md`.
 
 - **Ba nguồn hình, theo thứ tự ưu tiên:** cảnh thật của NASA và các đài thiên văn; hình 3D tự dựng bằng bản đồ hành tinh thật; ảnh AI cho cảnh không ai quay được.
 - **Tắt tiếng gốc của video NASA.** Một số video có nhạc mua bản quyền, chỉ phần hình là dùng tự do.
-- **Cắt bỏ logo NASA, miếng vá nhiệm vụ và người nhận ra được**, nhất là trong Shorts.
+- **Cắt bỏ logo NASA, miếng vá nhiệm vụ và người nhận ra được**.
 - **ESA/Webb, ESA/Hubble và ESO:** nguồn phải hiện *trong video*, chữ trên hình hoặc bảng nguồn ở cuối. Chỉ ghi trong mô tả là không đủ.
 - Cảnh dựng thì ghi chữ nhỏ "Hình minh họa CGI". Hành tinh vẽ sai tỷ lệ thì ghi "không đúng tỷ lệ".
 - Cảnh AI hoặc CGI trông như thật mà không có thật: bật khai báo nội dung AI khi đăng.
@@ -73,7 +90,7 @@ Làm từng video một. Mỗi video một thư mục `video/VT-0xx/`.
 |---|---|---|
 | 1 | Đọc mục VT-0xx trong `data/chu-de.json`, tra lại số liệu bằng nguồn gốc | `nguon.md`: từng câu kiến thức, đường dẫn, ngày tra |
 | 2 | Tính lại các con số tự tính bằng code, ghi rõ giả định | `tinh.py` nếu có |
-| 3 | Viết kịch bản theo khung bốn nhịp | `kich-ban.md` |
+| 3 | Viết kịch bản đủ 6 chương theo khung ở mục 3 | `kich-ban.md` |
 | 4 | **Đưa chủ kênh duyệt lời** trước khi thu giọng | |
 | 5 | Thu giọng, dùng nhận dạng giọng nói soát lại từng câu | `loi.json` |
 | 6 | Vẽ thử vài khung hình lớn nhất, xem tận mắt rồi mới dựng cả phim | |
@@ -82,26 +99,41 @@ Làm từng video một. Mỗi video một thư mục `video/VT-0xx/`.
 | 9 | Gửi MP4 cho chủ kênh **trong chat**, kèm tiêu đề, mô tả, thẻ, thumbnail, phụ đề | `dang.json`, `phu-de.srt` |
 | 10 | Đổi `trang_thai` trong JSON, chạy lại công cụ tạo bảng, ghi `docs/TIEN_DO.md`, commit và push | |
 
-Thông số kỹ thuật đề xuất:
+Thông số kỹ thuật:
 
-| | Shorts | Video dài |
-|---|---|---|
-| Khung hình | 1080×1920 | 1920×1080 |
-| Tốc độ | 30 khung mỗi giây | 30 khung mỗi giây |
-| Định dạng | MP4, H.264, AAC | MP4, H.264, AAC |
-| Âm lượng | −14 LUFS, đỉnh không quá −1,5 dBTP | như Shorts |
-| Chữ | tránh 380 điểm ảnh dưới cùng và 150 điểm bên phải | tránh góc dưới phải |
+| | |
+|---|---|
+| Khung hình | 1920×1080, ngang 16:9 |
+| Tốc độ | 30 khung mỗi giây |
+| Định dạng | MP4, H.264, AAC |
+| Âm lượng | −14 LUFS, đỉnh không quá −1,5 dBTP |
+| Kèm theo | phụ đề SRT, thumbnail 1280×720, mốc chương để dán vào mô tả |
+
+### Dựng 20 phút mà máy không cần GPU
+
+Video 20 phút là 36.000 khung hình, nên không thể vẽ 3D nặng cho cả phim.
+
+- **Trộn ba loại cảnh**, gợi ý: khoảng 1/3 cảnh thật NASA, 1/3 hình 3D tự dựng, 1/3 ảnh tĩnh có máy quay chuyển động. Không giữ một hình quá 8 giây.
+- **Đo trước khi dựng:** vẽ thử 30 khung, nhân lên cả phim. Quá 3 giờ thì làm cảnh đơn giản hơn.
+- **Chia khúc:** mỗi chương thành nhiều tệp ngắn cùng thông số, dựng xong khúc nào lưu khúc đó, rồi nối bằng FFmpeg không nén lại. Hỏng một khúc thì chỉ làm lại khúc đó.
+- **Làm kho cảnh dùng lại:** hành tinh, nền sao, nổ, băng, lửa. Dùng lại mẫu dựng thì được, nhưng góc máy và diễn biến phải khác, để không thành loạt video cùng khuôn.
+
+### Thứ tự làm 100 video
+
+Đề xuất, chủ kênh chưa chốt: làm trọn **1 video thử** (VT-011), chủ kênh xem và sửa. Sau đó làm 4 video tiếp trong danh sách *nên làm trước*, đăng, xem số liệu 7–14 ngày rồi mới làm hàng loạt.
 
 ## 6. Kiểm tra trước khi giao
 
 - [ ] Mỗi câu kiến thức có nguồn trong `nguon.md`, đã mở ra đọc
 - [ ] Câu trả lời khớp với tiêu đề
 - [ ] Mục *giả thuyết* đã nói rõ là giả thuyết
+- [ ] Dài từ 15 đến 30 phút
 - [ ] Phần kiến thức khoảng 20%, không có đoạn nào nghe như giảng bài
+- [ ] Không có đoạn nào quá 90 giây mà không có gì mới
 - [ ] Mọi hình, nhạc, tiếng động có trong `docs/GIAY_PHEP.md`; nguồn đã ghi đúng chỗ
 - [ ] Không còn logo NASA, không còn mặt người nhận ra được
 - [ ] Nghe hoặc nhận dạng lại giọng: không sai chữ, không lọt tên giọng máy
-- [ ] Đã xem ảnh cắt ở đầu, giữa, cuối và mọi chỗ có chữ
+- [ ] Đã xem ảnh cắt cách đều 10 giây cho cả phim, và mọi chỗ có chữ
 - [ ] `ffprobe` đúng khung hình, tốc độ, thời lượng; giải mã cả tệp không lỗi
 - [ ] Đo âm lượng trên tệp MP4 cuối
 
@@ -127,9 +159,9 @@ Không sửa tay hai tệp `docs/CHU_DE.md` và `docs/GIAY_PHEP.md`.
 
 ## 8. Tình trạng (27/12/2026)
 
-- Đã có: luật, 100 chủ đề, kho hình đã thử tải, bảng giấy phép, kịch bản mẫu VT-011.
+- Đã có: luật, 100 chủ đề, kho hình đã thử tải, bảng giấy phép, sườn 6 chương cho cả 100 video, dàn ý mẫu VT-011.
 - **Chưa có:** code dựng phim, giọng đọc đã duyệt, video nào.
-- Một số con số trong danh sách được tính lại ngày 27/12/2026 (VT-011, 012, 022, 023, 031, 035, 036, 039, 040, 059, 093, 095). Phần còn lại lấy từ báo cáo nghiên cứu và **chưa mở lại từng nguồn**.
+- Một số con số trong danh sách được tính lại ngày 27/12/2026 (VT-011, 012, 022, 023, 031, 035, 036, 039, 040, 059, 093, 095). Phần còn lại lấy từ báo cáo nghiên cứu và **chưa mở lại từng nguồn**. Các ý trong sườn 6 chương cũng chưa tra.
 
 ## 9. Chờ chủ kênh chốt
 
@@ -137,5 +169,7 @@ Chưa chốt thì hỏi, đừng tự quyết:
 
 1. Tên kênh và ảnh đại diện
 2. Giọng đọc: chọn một giọng dùng cho cả kênh
-3. Làm Shorts trước hay video dài trước
+3. Có làm 1 video thử rồi mới làm tiếp không
 4. Lịch đăng
+
+Đã chốt: 100 video dài, mỗi video 15–30 phút (27/12/2026).

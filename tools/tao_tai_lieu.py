@@ -15,7 +15,8 @@ ra = [
     "- **Đoán → Lật:** người xem đoán gì, và cú lật ngược của video. Đây là xương sống của kịch bản.",
     "- **Kiến thức:** phần sự thật dùng cho khoảng 20% thời lượng.",
     "- **Mức chắc**, ghi trong ngoặc sau cú lật: *chắc* (có đo đạc hoặc nguồn rõ), *ước tính* (tính ra, có sai số), *giả thuyết* (còn tranh cãi, trong video phải nói rõ).",
-    "- **Dạng:** S là Shorts 45–60 giây, D là video dài 8–15 phút.",
+    "- **Tất cả là video dài 15–30 phút.** Số phút ghi ở mỗi mục là mục tiêu để lên kế hoạch, co giãn được trong khoảng đó.",
+    "- **Sườn 6 chương:** mỗi chương 2,5–4 phút, có một cú lật nhỏ riêng. Được đổi thứ tự hoặc thay chương nếu tra ra chuyện hay hơn.",
     "- **★** là đề tài thế giới đã làm rất nhiều, phải có góc riêng kiểu Việt Nam.",
     "- Mọi con số phải tra lại nguồn gốc trước khi thu giọng, kể cả mục ghi *chắc*.",
     "",
@@ -39,7 +40,9 @@ for s in d["series"]:
             f"- **Kiến thức:** {c['kien_thuc']}",
             f"- **Tra lại ở:** {c['tra_lai']}",
             f"- **Hài:** {c['hai']}",
-            f"- **Dạng:** {c['dang']} · **Độ khó:** {c['do_kho']} · **Hình:** {c['hinh']} · **Trạng thái:** {c['trang_thai']}",
+            "- **Sườn 6 chương:**",
+            *[f"  {i}. {x}" for i, x in enumerate(c["chuong"], 1)],
+            f"- **Dài:** khoảng {c['phut_muc_tieu']} phút · **Độ khó:** {c['do_kho']} · **Hình:** {c['hinh']} · **Trạng thái:** {c['trang_thai']}",
             "",
         ]
 (GOC / "docs/CHU_DE.md").write_text("\n".join(ra).rstrip() + "\n", encoding="utf-8")
