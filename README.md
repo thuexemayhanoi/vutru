@@ -14,7 +14,7 @@ Kênh YouTube tiếng Việt về vũ trụ, làm hoàn toàn miễn phí. Kế 
 | [AGENTS.md](AGENTS.md) | Luật và cách làm cho mọi AI (Claude, Codex…). AI phải đọc tệp này đầu tiên |
 | [docs/CHU_DE.md](docs/CHU_DE.md) | 100 chủ đề: đoán gì, lật thế nào, kiến thức, chỗ gây cười, sườn 6 chương, nguồn hình |
 | [docs/KICH_BAN_MAU.md](docs/KICH_BAN_MAU.md) | Dàn ý 20 phút và đoạn mở mẫu của VT-011 để bắt chước giọng văn |
-| [docs/TAI_SAN.md](docs/TAI_SAN.md) | 336 tài sản dùng chung: thứ nào lấy sẵn, thứ nào phải dựng, dùng cho video nào |
+| [docs/TAI_SAN.md](docs/TAI_SAN.md) | 336 tài sản dùng chung: thứ nào lấy sẵn, thứ nào lấy về sửa, thứ nào tự dựng, lấy ở kho nào, dùng cho video nào |
 | [docs/KHO_HINH.md](docs/KHO_HINH.md) | Lấy video, ảnh, bản đồ hành tinh, âm thanh ở đâu và tải thế nào |
 | [docs/CONG_CU.md](docs/CONG_CU.md) | Công cụ và repo mã nguồn mở dùng để viết code |
 | [docs/GIAY_PHEP.md](docs/GIAY_PHEP.md) | Giấy phép từng nguồn, kèm ảnh chụp làm bằng chứng |

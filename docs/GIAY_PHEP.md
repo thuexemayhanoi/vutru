@@ -6,12 +6,13 @@ Cột **Bằng chứng** là ảnh chụp trang giấy phép, có ghi địa ch�
 
 Đây là ghi chú để làm việc, không phải tư vấn pháp lý. Giấy phép có thể đổi, nên chụp lại trước khi dùng một nguồn lần đầu: `python3 tools/chup_giay_phep.py <mã>`.
 
-## Bốn điều dễ sai nhất
+## Năm điều dễ sai nhất
 
 1. **ESA/Webb, ESA/Hubble, ESO:** nguồn phải hiện trong video. Chỉ ghi ở phần mô tả là không đủ.
 2. **Video NASA:** tắt tiếng gốc, vì một số video có nhạc mua bản quyền. Cắt bỏ logo và người nhận ra được.
 3. **ESA trang chính (esa.int):** không dùng cho kênh kiếm tiền, trừ ảnh ghi rõ CC BY-SA 3.0 IGO.
 4. **Mô hình AI cùng tên khác bản:** FLUX.1 *schnell* được, FLUX.1 *dev* không. Depth Anything V2 *Small* được, *Base* không.
+5. **Tệp mẫu 3D tải về:** dùng trong phim thì được, nhưng không đưa tệp vào repo công khai này. Quaternius cấm phát lại tệp mẫu, kể cả đã sửa.
 
 ## Hình ảnh, video, bản đồ
 
@@ -29,6 +30,9 @@ Cột **Bằng chứng** là ảnh chụp trang giấy phép, có ghi địa ch�
 | Chandra: ảnh X-quang và âm thanh từ dữ liệu | Theo quy định của Chandra và NASA | được, xem từng ảnh | NASA/CXC/SAO | Ảnh ghép có dữ liệu ngoài NASA có thể phải xin riêng | [ảnh chụp](giay-phep/chandra.jpg) · [trang gốc](https://chandra.si.edu/photo/image_use.html) |
 | Solar System Scope: bản đồ bề mặt hành tinh | CC BY 4.0 | được | Textures: Solar System Scope, CC BY 4.0 | Ceres, Haumea, Makemake, Eris là bề mặt tưởng tượng; vài vùng chưa chụp cũng được vẽ thêm | [ảnh chụp](giay-phep/solar-system-scope.jpg) · [trang gốc](https://www.solarsystemscope.com/textures/) |
 | Poly Haven: ánh sáng, chất liệu, mô hình 3D | CC0 | được | Không bắt buộc | – | [ảnh chụp](giay-phep/poly-haven.jpg) · [trang gốc](https://polyhaven.com/license) |
+| Kenney: mẫu 3D, hạt khói lửa, giao diện, tiếng động | CC0 | được | không bắt buộc | Không dùng logo Kenney. Trang xin ủng hộ trước khi tải, bấm "Continue without donating" là tải miễn phí | [ảnh chụp](giay-phep/kenney.jpg) · [trang gốc](https://kenney.nl/support) |
+| Quaternius: nhân vật, khủng long, phố, tàu (viết tắt QAL) | Quaternius Asset License 1.0, cập nhật 28/8/2026. Trang từng bộ vẫn ghi CC0 | được | không bắt buộc | Cấm phát lại tệp mẫu, kể cả đã sửa, nên KHÔNG đưa tệp vào repo công khai này. Các bộ MegaKit và Universal chỉ lấy bản Standard, bản Source tính tiền | [ảnh chụp](giay-phep/quaternius.jpg) · [trang gốc](https://quaternius.com/license.html) |
+| ambientCG: chất liệu băng, tuyết, dung nham | CC0 | được | không bắt buộc | – | [ảnh chụp](giay-phep/ambientcg.jpg) · [trang gốc](https://docs.ambientcg.com/license/) |
 | Giấy phép CC BY 4.0 là gì | CC BY 4.0 | được | Tên tác giả, đường dẫn giấy phép, ghi đã chỉnh sửa | – | [ảnh chụp](giay-phep/cc-by-4.jpg) · [trang gốc](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Âm thanh
@@ -67,6 +71,7 @@ Cột **Bằng chứng** là ảnh chụp trang giấy phép, có ghi địa ch�
 | Motion Canvas: hoạt hình bằng code | MIT | được | – | Bản mới nhất từ 12/2024, ít cập nhật | [văn bản](giay-phep/van-ban/motion-canvas.txt) |
 | Remotion: dựng video bằng React | Giấy phép riêng | miễn phí cho cá nhân và công ty tới 3 người | – | – | [ảnh chụp](giay-phep/remotion.jpg) · [trang gốc](https://www.remotion.dev/docs/license/pricing) |
 | SpaceEngine: phần mềm vũ trụ | Giấy phép riêng | bản thường không; bản PRO được | – | Kênh mình không dùng | [ảnh chụp](giay-phep/spaceengine.jpg) · [trang gốc](https://spaceengine.org/faq/) |
+| three.quarks: lửa, khói, hạt bụi | MIT | được | giữ tệp giấy phép khi phát mã nguồn | – | [văn bản](giay-phep/van-ban/three-quarks.txt) |
 
 ## Quy định của YouTube
 
@@ -87,3 +92,4 @@ Các trang này từ chối máy chụp tự động ngày 27/12/2026. Mở bằ
 | Pexels | https://www.pexels.com/license/ | Chưa tự đọc |
 | Pixabay | https://pixabay.com/service/license-summary/ | Chưa tự đọc |
 | Shadertoy | https://www.shadertoy.com/terms | Theo báo cáo nghiên cứu, mặc định cấm kiếm tiền. Không dùng |
+| Sketchfab | https://sketchfab.com/search?features=downloadable&type=models | Mỗi mẫu một giấy phép riêng. Lấy mẫu nào thì chụp trang mẫu đó, chỉ lấy CC0 hoặc CC BY, bỏ mẫu lấy từ game, phim, thương hiệu. Phải ghi tên tác giả với CC BY. Tải cần tài khoản miễn phí |

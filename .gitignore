@@ -7,6 +7,13 @@
 *.mp3
 out/
 tai-ve/
+# mẫu 3D tải về: có kho cấm phát lại tệp
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.usdz
+*.stl
 # bí mật và rác máy
 .env
 *.key

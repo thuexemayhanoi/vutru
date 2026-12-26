@@ -79,7 +79,23 @@ Trang: <https://science.nasa.gov/3d-resources/>. Đã thấy trang của ISS, Sa
 
 Đã thử tải được ngày 27/12/2026: `ingenuity-mars-helicopter` và `apollo-lunar-module` (tệp GLB), `cassini`, `voyager` và `dragonfly` (tệp in 3D, phải tự tô màu). Mẫu nào có logo NASA thì xóa logo trước khi dùng.
 
-## 5. Kho khác
+## 5. Mẫu 3D: người, phố, đồ vật
+
+Đã kiểm ngày 27/12/2026. Tải về để trong `tai-ve/`, không đưa vào Git.
+
+| Kho | Trang | Có gì hợp với kênh | Cách tải |
+|---|---|---|---|
+| Kenney (CC0) | <https://kenney.nl/assets> | nội thất, đồ ăn, tàu và phi hành gia, hang, golf, hạt khói lửa, khung giao diện, tiếng động | bấm Download rồi "Continue without donating". Đã thử tải được 12 bộ bằng Playwright |
+| Poly Haven (CC0) | <https://polyhaven.com/models> | 521 mẫu giống thật: ghế nhựa, quạt trần, đồng hồ, nồi, phích, trụ cứu hỏa, cột điện, 7 mẫu đá Mặt Trăng, vách đá | API: `https://api.polyhaven.com/assets?t=models` rồi `https://api.polyhaven.com/files/<mã>` |
+| Quaternius (giấy phép riêng) | <https://quaternius.com> | khung người và bộ động tác, 6 con khủng long có chuyển động, người ngoài hành tinh, phố, xe, tàu vũ trụ, cây | nút Download mở Google Drive hoặc itch.io, tải bằng tay. Chỉ lấy bản Standard miễn phí |
+| ambientCG (CC0) | <https://ambientcg.com> | chất liệu băng, tuyết, dung nham, đất đá | tải thẳng |
+| Sketchfab (mỗi mẫu một giấy phép) | <https://sketchfab.com> | đồ Việt Nam: phố Hà Nội, Tháp Rùa, bánh chưng, phin cà phê, ghế nhựa đỏ, nón lá; sao chổi 67P, Europa Clipper, buồng lái, bạch tuộc | cần tài khoản miễn phí, tải bằng tay |
+
+**Với Sketchfab phải kiểm từng mẫu:** chỉ lấy CC0 hoặc CC BY; chụp trang mẫu làm bằng chứng; ghi tên tác giả; bỏ mẫu lấy từ game, phim hoặc có thương hiệu, vì người đăng có thể không có quyền.
+
+**Tìm chưa thấy:** cầu Long Biên, cân lò xo, đĩa vàng Voyager.
+
+## 6. Kho khác
 
 | Kho | Trang | Hợp với |
 |---|---|---|
@@ -88,11 +104,10 @@ Trang: <https://science.nasa.gov/3d-resources/>. Đã thấy trang của ISS, Sa
 | ESO | <https://www.eso.org/public/images/> | sao, ảnh hố đen EHT (VT-077) |
 | HiRISE | <https://www.uahirise.org> | mặt đất Sao Hỏa siêu nét |
 | Chandra | <https://chandra.si.edu/sound/> | âm thanh từ dữ liệu (VT-078) |
-| Poly Haven | <https://polyhaven.com> | ánh sáng, đất đá, chất liệu cho cảnh 3D |
 | Freesound | <https://freesound.org> | tiếng động, chỉ lấy tệp CC0 hoặc CC BY |
 | Kevin MacLeod | <https://incompetech.com> | nhạc nền, ghi nguồn trong mô tả |
 
-## 6. Không dùng
+## 7. Không dùng
 
 - **ESA trang chính (esa.int):** chỉ cho dùng cá nhân, phi thương mại, trừ ảnh ghi CC BY-SA 3.0 IGO.
 - **JAXA:** phải xin phép trước khi dùng cho kinh doanh.

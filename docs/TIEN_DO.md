@@ -2,7 +2,17 @@
 
 Ghi mục mới lên trên cùng. Mỗi mục: ngày, làm gì, bằng chứng, việc tiếp theo.
 
-## 27/12/2026: đếm tài sản
+## 27/12/2026: đếm lại tài sản, tính cả kho 3D bên ngoài
+
+- Bản trước chỉ tính đồ của NASA nên ghi nhầm 226 thứ là tự dựng. Đã soát thêm Kenney, Poly Haven, Quaternius, ambientCG, Sketchfab.
+- Kết quả cho 276 thứ để nhìn: 108 lấy sẵn, 111 lấy về rồi sửa, 57 tự dựng.
+- Video thử VT-011: 9 lấy sẵn, 9 lấy rồi sửa, 11 tự dựng.
+- Chụp thêm giấy phép Kenney, Quaternius, ambientCG; lưu giấy phép three.quarks. Quaternius đã đổi sang giấy phép riêng từ 28/8/2026, cấm phát lại tệp mẫu.
+- Mới thấy tên và trang của mẫu, **chưa tải về và chưa xem kỹ từng mẫu**. Riêng 42 thứ dựa vào Sketchfab phải có tài khoản và kiểm quyền từng mẫu.
+
+**Việc tiếp theo:** tải mẫu cho VT-011 và đưa vào thử một cảnh.
+
+## 27/12/2026: đếm tài sản (đã đếm lại ở mục trên)
 
 - Lập danh sách 336 tài sản dùng chung trong `data/tai-san.json`, ghi rõ từng thứ dùng cho video nào.
 - Video thử VT-011 cần dựng 23 thứ. Mười video nên làm trước cần 72 thứ.

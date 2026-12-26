@@ -60,12 +60,13 @@ ra = [
     "",
     "Đây là ghi chú để làm việc, không phải tư vấn pháp lý. Giấy phép có thể đổi, nên chụp lại trước khi dùng một nguồn lần đầu: `python3 tools/chup_giay_phep.py <mã>`.",
     "",
-    "## Bốn điều dễ sai nhất",
+    "## Năm điều dễ sai nhất",
     "",
     "1. **ESA/Webb, ESA/Hubble, ESO:** nguồn phải hiện trong video. Chỉ ghi ở phần mô tả là không đủ.",
     "2. **Video NASA:** tắt tiếng gốc, vì một số video có nhạc mua bản quyền. Cắt bỏ logo và người nhận ra được.",
     "3. **ESA trang chính (esa.int):** không dùng cho kênh kiếm tiền, trừ ảnh ghi rõ CC BY-SA 3.0 IGO.",
     "4. **Mô hình AI cùng tên khác bản:** FLUX.1 *schnell* được, FLUX.1 *dev* không. Depth Anything V2 *Small* được, *Base* không.",
+    "5. **Tệp mẫu 3D tải về:** dùng trong phim thì được, nhưng không đưa tệp vào repo công khai này. Quaternius cấm phát lại tệp mẫu, kể cả đã sửa.",
 ]
 nhom = {"hình": "Hình ảnh, video, bản đồ", "âm thanh": "Âm thanh", "mô hình AI": "Mô hình AI", "công cụ": "Công cụ viết code", "YouTube": "Quy định của YouTube"}
 thieu = []
@@ -101,11 +102,13 @@ print("Đã viết docs/GIAY_PHEP.md:", len(g["muc"]), "nguồn; chưa có bằn
 t = json.loads((GOC / "data/tai-san.json").read_text(encoding="utf-8"))
 ts = t["tai_san"]
 hinh = [x for x in ts if x["nhom"] not in ("AN", "AT")]
-dung = [x for x in hinh if x["cach"] == "tự dựng"]
+CACH = ("lấy sẵn", "lấy rồi sửa", "tự dựng")
+theo_cach = {c: [x for x in hinh if x["cach"] == c] for c in CACH}
+assert sum(map(len, theo_cach.values())) == len(hinh), "có tài sản ghi cách lạ"
 
 
-def can(ma):
-    return {x["ma"] for x in dung if x["dung_chung"] or ma in x["video"]}
+def can(ma, cach):
+    return {x["ma"] for x in theo_cach[cach] if x["dung_chung"] or ma in x["video"]}
 
 
 ra = [
@@ -113,31 +116,43 @@ ra = [
     "",
     "> File này do `tools/tao_tai_lieu.py` sinh ra từ `data/tai-san.json`. Muốn sửa thì sửa JSON rồi chạy lại lệnh đó.",
     "",
-    f"**Tổng: {len(ts)} tài sản dùng chung**, gồm {len(hinh)} thứ để nhìn và {len(ts) - len(hinh)} thứ để nghe. Trong {len(hinh)} thứ để nhìn, {len(hinh) - len(dung)} thứ lấy sẵn miễn phí, {len(dung)} thứ phải tự dựng.",
+    f"**Tổng: {len(ts)} tài sản dùng chung**, gồm {len(hinh)} thứ để nhìn và {len(ts) - len(hinh)} thứ để nghe. Trong {len(hinh)} thứ để nhìn: {len(theo_cach['lấy sẵn'])} thứ lấy sẵn, {len(theo_cach['lấy rồi sửa'])} thứ lấy về rồi sửa, {len(theo_cach['tự dựng'])} thứ tự dựng.",
+    "",
+    "- **Lấy sẵn:** tải về dùng luôn, chỉ chỉnh cỡ và ánh sáng.",
+    "- **Lấy rồi sửa:** có mẫu gốc miễn phí, phải đổi màu, ghép thêm hoặc sửa hình.",
+    "- **Tự dựng:** không thấy mẫu hợp, hoặc bản chất là code.",
+    "- **QAL** là giấy phép riêng của Quaternius: dùng trong phim kiếm tiền được, không cần ghi nguồn, nhưng cấm phát lại tệp mẫu.",
+    "",
+    "Cột Nguồn là mẫu đã thấy tên trong kho ngày 27/12/2026. Chưa tải và chưa xem kỹ từng mẫu, nên có mẫu sẽ phải đổi. Giấy phép: [GIAY_PHEP.md](GIAY_PHEP.md).",
     "",
     "Con số này đếm từ sườn 6 chương, chưa phải từ kịch bản trọn vẹn, nên sẽ thay đổi. Viết xong kịch bản nào thì soát lại danh sách cho video đó.",
     "",
-    "| Mã | Nhóm | Số lượng | Lấy sẵn | Tự dựng | Chỉ dùng cho 1 video |",
-    "|---|---|---|---|---|---|",
+    "| Mã | Nhóm | Số lượng | Lấy sẵn | Lấy rồi sửa | Tự dựng | Chỉ dùng cho 1 video |",
+    "|---|---|---|---|---|---|---|",
 ]
 for n in t["nhom"]:
     x = [a for a in ts if a["nhom"] == n["ma"]]
     am = n["ma"] in ("AN", "AT")
-    ra.append(f"| {n['ma']} | {n['ten']}: {n['mo_ta']} | {len(x)} | {'–' if am else sum(a['cach'] == 'lấy sẵn' for a in x)} | {'–' if am else sum(a['cach'] == 'tự dựng' for a in x)} | {sum(len(a['video']) == 1 and not a['dung_chung'] for a in x)} |")
+    so = " | ".join("–" if am else str(sum(a["cach"] == c for a in x)) for c in CACH)
+    ra.append(f"| {n['ma']} | {n['ten']}: {n['mo_ta']} | {len(x)} | {so} | {sum(len(a['video']) == 1 and not a['dung_chung'] for a in x)} |")
 ra += [
     "",
     "## Dựng theo thứ tự nào",
     "",
-    "Không dựng hết một lượt. Làm tới video nào dựng cho video đó, đồ dựng rồi dùng lại cho video sau.",
+    "Không làm hết một lượt. Làm tới video nào chuẩn bị cho video đó, đồ làm rồi dùng lại cho video sau. Bảng chỉ đếm thứ **mới**, chưa có từ video trước.",
     "",
-    "| Thứ tự | Video | Phải dựng mới | Cộng dồn |",
-    "|---|---|---|---|",
+    "| Thứ tự | Video | Lấy sẵn | Lấy rồi sửa | Tự dựng |",
+    "|---|---|---|---|---|",
 ]
-co = set()
+co = {c: set() for c in CACH}
 for i, v in enumerate(d["lam_truoc"], 1):
-    moi = can(v["id"]) - co
-    co |= moi
-    ra.append(f"| {i} | {v['id']} {theo_id[v['id']]['tieu_de']} | {len(moi)} | {len(co)} trên {len(dung)} |")
+    o = []
+    for c in CACH:
+        moi = can(v["id"], c) - co[c]
+        co[c] |= moi
+        o.append(str(len(moi)))
+    ra.append(f"| {i} | {v['id']} {theo_id[v['id']]['tieu_de']} | {' | '.join(o)} |")
+ra.append(f"| | **Cộng 10 video đầu** | {' | '.join(f'**{len(co[c])}** trên {len(theo_cach[c])}' for c in CACH)} |")
 ra += [
     "",
     "Thứ chỉ dùng cho một video thì dựng đơn giản, hoặc thay bằng ảnh AI.",
@@ -158,10 +173,10 @@ ra += [
     "Đề tài Tết và đời thường hầu như không có cảnh NASA, nên phải thêm cảnh 3D và ảnh.",
 ]
 for n in t["nhom"]:
-    ra += ["", f"## {n['ma']}: {n['ten']}", "", "| Mã | Tên | Cách có | Dùng cho | Trạng thái |", "|---|---|---|---|---|"]
+    ra += ["", f"## {n['ma']}: {n['ten']}", "", "| Mã | Tên | Cách có | Nguồn | Dùng cho | Trạng thái |", "|---|---|---|---|---|---|"]
     for a in ts:
         if a["nhom"] == n["ma"]:
             v = "tất cả video" if a["dung_chung"] else f"{len(a['video'])} video: " + ", ".join(x[3:] for x in a["video"])
-            ra.append(f"| {a['ma']} | {a['ten']} | {a['cach']} | {v} | {a['trang_thai']} |")
+            ra.append(f"| {a['ma']} | {a['ten']} | {a['cach']} | {a['nguon'] or '–'} | {v} | {a['trang_thai']} |")
 (GOC / "docs/TAI_SAN.md").write_text("\n".join(ra).rstrip() + "\n", encoding="utf-8")
 print("Đã viết docs/TAI_SAN.md:", len(ts), "tài sản")

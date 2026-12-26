@@ -7,6 +7,7 @@ Tất cả miễn phí. Phiên bản và giấy phép lấy từ PyPI và npm ng
 | Việc | Công cụ | Bản | Giấy phép | Cần GPU |
 |---|---|---|---|---|
 | Vẽ hình 3D trong trình duyệt | three.js | 0.188.0 | MIT | không bắt buộc |
+| Lửa, khói, bụi, mưa | three.quarks | 0.18.0 | MIT | không bắt buộc |
 | Quả địa cầu | three-globe | 2.45.7 | MIT | không bắt buộc |
 | Trang HTML thành MP4 | HyperFrames | 0.10.75 | Apache-2.0 | không |
 | Sơ đồ, hoạt hình số | Manim | 0.22.1 | MIT | không |

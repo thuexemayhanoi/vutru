@@ -142,5 +142,23 @@
   "chup_luc": "2026-12-27T01:28:44+07:00",
   "tep": "esa-trang-chinh.jpg",
   "sha256": "82c2150b92b2ea205ff079ea823734ebb8334e76d291af7d79137bc6fb55856d"
+ },
+ "kenney": {
+  "trang": "https://kenney.nl/support",
+  "chup_luc": "2026-12-27T01:59:19+07:00",
+  "tep": "kenney.jpg",
+  "sha256": "935fd8a62050595fb9af876936556fff60a503c32b96799960f63e0890aae183"
+ },
+ "quaternius": {
+  "trang": "https://quaternius.com/license.html",
+  "chup_luc": "2026-12-27T01:59:25+07:00",
+  "tep": "quaternius.jpg",
+  "sha256": "5748794ee7daabae1c9080ea6b53eae4e37d9c7cfe4151b6db9842e5393d8f78"
+ },
+ "ambientcg": {
+  "trang": "https://docs.ambientcg.com/license/",
+  "chup_luc": "2026-12-27T01:59:31+07:00",
+  "tep": "ambientcg.jpg",
+  "sha256": "e9abbb449623b98e9fc76acd410d24fa781bcedc539dd84b7fcd78cb89fbec31"
  }
 }

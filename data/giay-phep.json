@@ -122,6 +122,36 @@
    "luu_y": ""
   },
   {
+   "ma": "kenney",
+   "ten": "Kenney: mẫu 3D, hạt khói lửa, giao diện, tiếng động",
+   "nhom": "hình",
+   "trang": "https://kenney.nl/support",
+   "giay_phep": "CC0",
+   "kiem_tien": "được",
+   "ghi_nguon": "không bắt buộc",
+   "luu_y": "Không dùng logo Kenney. Trang xin ủng hộ trước khi tải, bấm \"Continue without donating\" là tải miễn phí"
+  },
+  {
+   "ma": "quaternius",
+   "ten": "Quaternius: nhân vật, khủng long, phố, tàu (viết tắt QAL)",
+   "nhom": "hình",
+   "trang": "https://quaternius.com/license.html",
+   "giay_phep": "Quaternius Asset License 1.0, cập nhật 28/8/2026. Trang từng bộ vẫn ghi CC0",
+   "kiem_tien": "được",
+   "ghi_nguon": "không bắt buộc",
+   "luu_y": "Cấm phát lại tệp mẫu, kể cả đã sửa, nên KHÔNG đưa tệp vào repo công khai này. Các bộ MegaKit và Universal chỉ lấy bản Standard, bản Source tính tiền"
+  },
+  {
+   "ma": "ambientcg",
+   "ten": "ambientCG: chất liệu băng, tuyết, dung nham",
+   "nhom": "hình",
+   "trang": "https://docs.ambientcg.com/license/",
+   "giay_phep": "CC0",
+   "kiem_tien": "được",
+   "ghi_nguon": "không bắt buộc",
+   "luu_y": ""
+  },
+  {
    "ma": "cc-by-4",
    "ten": "Giấy phép CC BY 4.0 là gì",
    "nhom": "hình",
@@ -365,6 +395,16 @@
    "luu_y": "Kênh mình không dùng"
   },
   {
+   "ma": "three-quarks",
+   "ten": "three.quarks: lửa, khói, hạt bụi",
+   "nhom": "công cụ",
+   "trang": "https://www.npmjs.com/package/three.quarks",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "giữ tệp giấy phép khi phát mã nguồn",
+   "luu_y": ""
+  },
+  {
    "ma": "youtube-noi-dung-hang-loat",
    "ten": "YouTube: nội dung hàng loạt và dùng lại",
    "nhom": "YouTube",
@@ -415,6 +455,11 @@
    "ten": "Shadertoy",
    "trang": "https://www.shadertoy.com/terms",
    "ghi_chu": "Theo báo cáo nghiên cứu, mặc định cấm kiếm tiền. Không dùng"
+  },
+  {
+   "ten": "Sketchfab",
+   "trang": "https://sketchfab.com/search?features=downloadable&type=models",
+   "ghi_chu": "Mỗi mẫu một giấy phép riêng. Lấy mẫu nào thì chụp trang mẫu đó, chỉ lấy CC0 hoặc CC BY, bỏ mẫu lấy từ game, phim, thương hiệu. Phải ghi tên tác giả với CC BY. Tải cần tài khoản miễn phí"
   }
  ]
 }

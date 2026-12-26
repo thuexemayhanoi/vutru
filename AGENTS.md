@@ -23,7 +23,7 @@ Chủ kênh chốt định dạng: **100 video dài, mỗi video 15–30 phút, 
 4. **Chỉ dùng hình có giấy phép cho kiếm tiền.** Xem `docs/GIAY_PHEP.md`. Nguồn chưa có trong đó thì thêm vào, chụp trang giấy phép rồi mới dùng.
 5. **Không chép.** Không lấy lời, tiêu đề, thumbnail hay cảnh của kênh khác, dù là để tham khảo. Mục có dấu ★ thế giới làm nhiều rồi, phải có góc riêng.
 6. **Không đăng YouTube** khi chủ kênh chưa ra lệnh đăng.
-7. **Không đưa vào Git:** video, âm thanh thành phẩm, khóa, mật khẩu, liên kết riêng tư. Repo này công khai.
+7. **Không đưa vào Git:** video, âm thanh thành phẩm, tệp mẫu 3D tải về, khóa, mật khẩu, liên kết riêng tư. Repo này công khai, và có kho cấm phát lại tệp mẫu.
 8. **Không báo "xong" khi chưa có bằng chứng:** lệnh đã chạy, ảnh cắt từ video, kết quả đo.
 9. **Không nêu tên giọng đọc máy hay tên người dẫn trong lời đọc.** Giọng máy hay tự chèn tên vào.
 10. Không vẽ hay nhái nhân vật, cảnh phim, logo có bản quyền. Nhắc tên phim trong lời đọc thì được, dùng cảnh phim thì không.
@@ -74,7 +74,8 @@ Bài mẫu: `docs/KICH_BAN_MAU.md`.
 
 ## 4. Hình và âm thanh
 
-- **Ba nguồn hình, theo thứ tự ưu tiên:** cảnh thật của NASA và các đài thiên văn; hình 3D tự dựng bằng bản đồ hành tinh thật; ảnh AI cho cảnh không ai quay được.
+- **Ba nguồn hình, theo thứ tự ưu tiên:** cảnh thật của NASA và các đài thiên văn; hình 3D từ bản đồ hành tinh thật và mẫu miễn phí; ảnh AI cho cảnh không ai quay được.
+- **Tìm mẫu miễn phí trước, tự dựng sau.** Cột Nguồn trong `docs/TAI_SAN.md` ghi sẵn mẫu đã thấy. Chỉ tự dựng khi các kho trong `docs/KHO_HINH.md` không có mẫu hợp.
 - **Tắt tiếng gốc của video NASA.** Một số video có nhạc mua bản quyền, chỉ phần hình là dùng tự do.
 - **Cắt bỏ logo NASA, miếng vá nhiệm vụ và người nhận ra được**.
 - **ESA/Webb, ESA/Hubble và ESO:** nguồn phải hiện *trong video*, chữ trên hình hoặc bảng nguồn ở cuối. Chỉ ghi trong mô tả là không đủ.
@@ -113,7 +114,7 @@ Thông số kỹ thuật:
 
 Video 20 phút là 36.000 khung hình, nên không thể vẽ 3D nặng cho cả phim.
 
-- **Trộn ba loại cảnh**, gợi ý: khoảng 1/3 cảnh thật NASA, 1/3 hình 3D tự dựng, 1/3 ảnh tĩnh có máy quay chuyển động. Không giữ một hình quá 8 giây.
+- **Trộn ba loại cảnh**, gợi ý: khoảng 1/3 cảnh thật NASA, 1/3 hình 3D, 1/3 ảnh tĩnh có máy quay chuyển động. Không giữ một hình quá 8 giây.
 - **Đo trước khi dựng:** vẽ thử 30 khung, nhân lên cả phim. Quá 3 giờ thì làm cảnh đơn giản hơn.
 - **Chia khúc:** mỗi chương thành nhiều tệp ngắn cùng thông số, dựng xong khúc nào lưu khúc đó, rồi nối bằng FFmpeg không nén lại. Hỏng một khúc thì chỉ làm lại khúc đó.
 - **Làm kho cảnh dùng lại** theo `docs/TAI_SAN.md`. Trước khi dựng thứ gì, xem trong đó đã có chưa. Dùng lại mẫu dựng thì được, nhưng góc máy và diễn biến phải khác, để không thành loạt video cùng khuôn.
