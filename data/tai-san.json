@@ -1,6 +1,6 @@
 {
  "cap_nhat": "2026-12-27",
- "ghi_chu": "Đếm từ sườn 6 chương của 100 video. Viết xong kịch bản nào thì soát lại danh sách cho video đó. Nguồn là mẫu đã thấy trong kho, chưa tải về; tải xong thì đổi trang_thai.",
+ "ghi_chu": "Đếm từ sườn 6 chương của 100 video. Viết xong kịch bản nào thì soát lại danh sách cho video đó. 276 thứ để nhìn đã dựng ngày 27/12/2026; nguồn ghi theo tệp mà từng món thật sự mở khi vẽ (data/tep-tung-mon.json). 60 thứ để nghe chưa làm.",
  "nhom": [
   {
    "ma": "TT",
@@ -63,7 +63,7 @@
    "ma": "TT01",
    "nhom": "TT",
    "ten": "Trái Đất ban ngày",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-001",
@@ -114,14 +114,15 @@
     "VT-097",
     "VT-100"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT02",
    "nhom": "TT",
    "ten": "Trái Đất: mây và đèn đêm",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-001",
@@ -139,14 +140,15 @@
     "VT-069",
     "VT-082"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT03",
    "nhom": "TT",
    "ten": "Mặt Trăng",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-001",
@@ -171,14 +173,15 @@
     "VT-095",
     "VT-100"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT04",
    "nhom": "TT",
    "ten": "Mặt Trời",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-002",
@@ -202,14 +205,15 @@
     "VT-096",
     "VT-098"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT05",
    "nhom": "TT",
    "ten": "Sao Thủy",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-018",
@@ -217,14 +221,15 @@
     "VT-062",
     "VT-098"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT06",
    "nhom": "TT",
    "ten": "Sao Kim: lớp mây",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-013",
@@ -234,14 +239,15 @@
     "VT-087",
     "VT-091"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT07",
    "nhom": "TT",
    "ten": "Sao Kim: mặt đất",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-013",
@@ -249,14 +255,15 @@
     "VT-044",
     "VT-087"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT08",
    "nhom": "TT",
    "ten": "Sao Hỏa",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-007",
@@ -273,14 +280,15 @@
     "VT-089",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT09",
    "nhom": "TT",
    "ten": "Sao Mộc",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-006",
@@ -294,14 +302,15 @@
     "VT-078",
     "VT-096"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT10",
    "nhom": "TT",
    "ten": "Sao Thổ và vành đai",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-004",
@@ -313,27 +322,29 @@
     "VT-041",
     "VT-078"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT11",
    "nhom": "TT",
    "ten": "Sao Thiên Vương",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-031",
     "VT-037"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT12",
    "nhom": "TT",
    "ten": "Sao Hải Vương",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-031",
@@ -341,14 +352,15 @@
     "VT-039",
     "VT-067"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT13",
    "nhom": "TT",
    "ten": "Sao Diêm Vương",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-018",
@@ -356,27 +368,29 @@
     "VT-032",
     "VT-049"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh diem_vuong; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT14",
    "nhom": "TT",
    "ten": "Charon",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-032",
     "VT-049"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh charon; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT15",
    "nhom": "TT",
    "ten": "Titan",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-016",
@@ -385,64 +399,69 @@
     "VT-047",
     "VT-062"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT16",
    "nhom": "TT",
    "ten": "Europa",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-012",
     "VT-030",
     "VT-047"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh europa; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT17",
    "nhom": "TT",
    "ten": "Io",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-012"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh io; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT18",
    "nhom": "TT",
    "ten": "Enceladus",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-047"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh enceladus; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT19",
    "nhom": "TT",
    "ten": "Phobos và Deimos",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-051"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT20",
    "nhom": "TT",
    "ten": "Tiểu hành tinh Bennu, Itokawa",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-026",
@@ -451,8 +470,9 @@
     "VT-096",
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Asteroid 101955 Bennu; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT21",
@@ -463,26 +483,28 @@
    "video": [
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Tiểu hành tinh của NASA 3D Resources, nắn lại hình"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Asteroid 101955 Bennu; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT22",
    "nhom": "TT",
    "ten": "Nhân sao chổi 67P",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-009"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: 67P/Churyumov-Gerasimenko (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT23",
    "nhom": "TT",
    "ten": "Sao chổi có đuôi",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-009",
@@ -490,44 +512,48 @@
     "VT-026",
     "VT-070"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Nhân 67P cộng hiệu ứng bốc hơi"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT24",
    "nhom": "TT",
    "ten": "Vành đai tiểu hành tinh",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-026"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Nhân bản tiểu hành tinh NASA"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT25",
    "nhom": "TT",
    "ten": "Đám mây Oort",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-070"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Nhân bản nhân sao chổi"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT26",
    "nhom": "TT",
    "ten": "Sao lùn đỏ",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-015"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Mặt Trời Solar System Scope, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT27",
@@ -538,47 +564,51 @@
    "video": [
     "VT-015"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ hành tinh tưởng tượng Solar System Scope, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT28",
    "nhom": "TT",
    "ten": "Betelgeuse",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-019",
     "VT-065",
     "VT-080"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Mặt Trời, đổi màu và độ sần"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT29",
    "nhom": "TT",
    "ten": "Mặt Trời về già",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-062"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Mặt Trời, đổi màu và độ sần"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT30",
    "nhom": "TT",
    "ten": "Sao lùn trắng",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-062",
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Mặt Trời, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT31",
@@ -589,33 +619,36 @@
    "video": [
     "VT-006"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Sao Mộc, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT32",
    "nhom": "TT",
    "ten": "Sao neutron",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-008",
     "VT-040"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Mặt Trời, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT33",
    "nhom": "TT",
    "ten": "Hệ hai mặt trời",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-002"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Hai bản Mặt Trời"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT34",
@@ -626,8 +659,9 @@
    "video": [
     "VT-027"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Sao Hải Vương, làm tối"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT35",
@@ -638,8 +672,9 @@
    "video": [
     "VT-034"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ hành tinh tưởng tượng, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT36",
@@ -650,8 +685,9 @@
    "video": [
     "VT-037"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Sao Mộc, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT37",
@@ -662,14 +698,15 @@
    "video": [
     "VT-088"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Sao Hải Vương, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT38",
    "nhom": "TT",
    "ten": "Hố đen có đĩa sáng",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-005",
@@ -680,64 +717,69 @@
     "VT-076",
     "VT-077"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Cảnh mô phỏng NASA SVS 14576; muốn góc khác thì tự viết code"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT39",
    "nhom": "TT",
    "ten": "Cặp hố đen",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-005",
     "VT-078"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT40",
    "nhom": "TT",
    "ten": "Chuẩn tinh TON 618",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-039"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Như hố đen, đổi cỡ và độ sáng"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT41",
    "nhom": "TT",
    "ten": "Hố đen tí hon",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-067",
     "VT-076"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Như hố đen, đổi cỡ"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT42",
    "nhom": "TT",
    "ten": "Lỗ sâu",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-075"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "ESA/Webb: carina; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT43",
    "nhom": "TT",
    "ten": "Ngân Hà",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-031",
@@ -746,60 +788,65 @@
     "VT-082",
     "VT-084"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "code trong repo",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT44",
    "nhom": "TT",
    "ten": "Thiên hà Andromeda",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-063"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "ESA/Hubble: Andromeda",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT45",
    "nhom": "TT",
    "ten": "Siêu tân tinh và tàn dư",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-008",
     "VT-019",
     "VT-065"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "ESA/Webb: cas-a",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT46",
    "nhom": "TT",
    "ten": "Tinh vân",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-038",
     "VT-080"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "ESA/Webb: carina",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT47",
    "nhom": "TT",
    "ten": "Thiên hà xa, ảnh Webb",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-038",
     "VT-080"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "ESA/Webb: sau",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT48",
@@ -810,97 +857,105 @@
    "video": [
     "VT-070"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Mặt Trời, đổi màu"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "TT49",
    "nhom": "TT",
    "ten": "Nền sao và dải Ngân Hà",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": true,
    "video": [
     "tất cả"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA, Solar System Scope, ESA/Hubble, ESA/Webb"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/tt.js"
   },
   {
    "ma": "MC01",
    "nhom": "MC",
    "ten": "Trái Đất",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-001",
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đã vẽ thử Trái Đất, Mặt Trời, Mặt Trăng"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC02",
    "nhom": "MC",
    "ten": "Mặt Trời",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-002",
     "VT-010",
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đã vẽ thử Trái Đất, Mặt Trời, Mặt Trăng"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC03",
    "nhom": "MC",
    "ten": "Mặt Trăng",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-003"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đã vẽ thử Trái Đất, Mặt Trời, Mặt Trăng"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC04",
    "nhom": "MC",
    "ten": "Sao Thổ",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-004",
     "VT-037"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC05",
    "nhom": "MC",
    "ten": "Sao Mộc",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-006",
     "VT-048"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC06",
    "nhom": "MC",
    "ten": "Sao Hỏa",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-007"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC07",
@@ -911,8 +966,9 @@
    "video": [
     "VT-008"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC08",
@@ -923,45 +979,49 @@
    "video": [
     "VT-009"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC09",
    "nhom": "MC",
    "ten": "Europa",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-030",
     "VT-047"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh europa; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC10",
    "nhom": "MC",
    "ten": "Titan",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-041"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "MC11",
    "nhom": "MC",
    "ten": "Sao Diêm Vương",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-049"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh diem_vuong; nền sao Solar System Scope",
+   "tep": "tai-san/mc.js"
   },
   {
    "ma": "TR01",
@@ -975,20 +1035,22 @@
     "VT-027",
     "VT-030"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Trái Đất NASA, phủ băng bằng code (đã vẽ thử)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR02",
    "nhom": "TR",
    "ten": "Tách làm hai",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-001"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đã vẽ thử được"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR03",
@@ -1000,8 +1062,9 @@
     "VT-001",
     "VT-061"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Trái Đất NASA cộng vật liệu dung nham"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR04",
@@ -1015,8 +1078,9 @@
     "VT-023",
     "VT-032"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Trái Đất NASA, đổi mực nước"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR05",
@@ -1029,8 +1093,9 @@
     "VT-029",
     "VT-062"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Trái Đất NASA, đổi mực nước"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR06",
@@ -1041,8 +1106,9 @@
    "video": [
     "VT-017"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Vành đai Sao Thổ của Solar System Scope"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR07",
@@ -1053,8 +1119,9 @@
    "video": [
     "VT-029"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Trái Đất NASA, bỏ mây và viền trời"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR08",
@@ -1067,8 +1134,9 @@
     "VT-027",
     "VT-030"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ đèn đêm Solar System Scope"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR09",
@@ -1080,8 +1148,9 @@
     "VT-015",
     "VT-023"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ ngày và đêm ghép lại"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR10",
@@ -1093,8 +1162,9 @@
     "VT-031",
     "VT-035"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quả địa cầu có sẵn, đổi cỡ"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR11",
@@ -1105,35 +1175,38 @@
    "video": [
     "VT-034"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quả địa cầu có sẵn, đổi cỡ"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR12",
    "nhom": "TR",
    "ten": "Hiện đường sức từ",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-024",
     "VT-066"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR13",
    "nhom": "TR",
    "ten": "Bản đồ thời khủng long",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-061",
     "VT-079",
     "VT-081"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Chưa thấy bản đồ có giấy phép rõ"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "TR14",
@@ -1144,14 +1217,15 @@
    "video": [
     "VT-096"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quả địa cầu cộng Sketchfab: Rocket Engine (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/tr.js"
   },
   {
    "ma": "BC01",
    "nhom": "BC",
    "ten": "Vỉa hè Hà Nội, quán trà đá",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -1169,14 +1243,15 @@
     "VT-073",
     "VT-076"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Hanoi Street (CC BY); Poly Haven: ghế nhựa, cột điện, mặt tiền nhà (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Asphalt025C, PavingStones128; HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC02",
    "nhom": "BC",
    "ten": "Hồ Gươm",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-017",
@@ -1185,14 +1260,15 @@
     "VT-093",
     "VT-100"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Tháp Rùa, Turtle Tower (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: belfast_sunset_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC03",
    "nhom": "BC",
    "ten": "Phố đông, kẹt xe",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-022",
@@ -1202,14 +1278,15 @@
     "VT-038",
     "VT-074"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius: Downtown City, Modular Streets, Cars (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "Kenney: car-kit: colormap, car-kit: sedan, car-kit: suv, car-kit: taxi; ambientCG: Asphalt025C, PavingStones128; HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC04",
    "nhom": "BC",
    "ten": "Nhà người Việt, mâm cỗ Tết",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -1218,8 +1295,9 @@
     "VT-053",
     "VT-090"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Furniture Kit (CC0), thêm đồ Tết"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Tiles101; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC05",
@@ -1232,42 +1310,45 @@
     "VT-056",
     "VT-094"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Mini Shop, Food Kit (CC0), thêm bạt và biển chữ Việt"
+   "trang_thai": "đã có",
+   "nguon": "Kenney: food-kit: apple, food-kit: avocado, food-kit: banana, food-kit: beet và 31 thứ nữa; ambientCG: Concrete034; HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC06",
    "nhom": "BC",
    "ten": "Bếp nhà",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-029",
     "VT-052",
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Furniture Kit; Poly Haven: bếp, nồi (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Kenney: food-kit: apple, food-kit: banana, food-kit: bowl-soup, food-kit: colormap; Poly Haven: pot_enamel_01, vintage_electric_kettle; ambientCG: Tiles101; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC07",
    "nhom": "BC",
    "ten": "Ven biển, đồng bằng ngập",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-012",
     "VT-016",
     "VT-032"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Nature Kit (CC0) cộng mặt nước three.js (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC08",
    "nhom": "BC",
    "ten": "Đồng quê nhìn trời đêm",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-003",
@@ -1283,14 +1364,15 @@
     "VT-070",
     "VT-080"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Nature Kit (CC0); Quaternius Stylized Nature (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC09",
    "nhom": "BC",
    "ten": "Biển đóng băng",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -1298,27 +1380,29 @@
     "VT-027",
     "VT-030"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Mặt nước và vật liệu băng của ambientCG (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Snow006; HDRI Poly Haven: snowy_field; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC10",
    "nhom": "BC",
    "ten": "Đáy biển có miệng phun nóng",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-030",
     "VT-047"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Black Smoker (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "code trong repo",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC11",
    "nhom": "BC",
    "ten": "Hầm trú ẩn",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-014",
@@ -1326,14 +1410,15 @@
     "VT-030",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Modular Sci-Fi (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Concrete034",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC12",
    "nhom": "BC",
    "ten": "Trong trạm ISS",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-022",
@@ -1344,14 +1429,15 @@
     "VT-057",
     "VT-059"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Space Station Kit (CC0), sửa cho giống ISS"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC13",
    "nhom": "BC",
    "ten": "Quỹ đạo quanh Trái Đất",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-001",
@@ -1360,14 +1446,15 @@
     "VT-059",
     "VT-069"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Ghép Trái Đất, ISS và nền sao"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: International Space Station (ISS) (A); Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC14",
    "nhom": "BC",
    "ten": "Mặt đất Mặt Trăng",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-045",
@@ -1380,14 +1467,15 @@
     "VT-094",
     "VT-100"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Poly Haven: 7 mẫu Moon Rock (CC0); bãi đáp Apollo của NASA"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Apollo Lunar Module; Solar System Scope; PaleoDEM",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC15",
    "nhom": "BC",
    "ten": "Sao Hỏa ngoài trời",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-007",
@@ -1400,14 +1488,15 @@
     "VT-089",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources: bãi đáp Curiosity; đá của Poly Haven (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Ingenuity Mars Helicopter, Mars 2020 Perseverance Rover; ambientCG: Ground080; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC16",
    "nhom": "BC",
    "ten": "Căn cứ và nhà kính Sao Hỏa",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-051",
@@ -1415,39 +1504,42 @@
     "VT-058",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Space Kit (CC0); Quaternius Ultimate Space Kit (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Ground080; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC17",
    "nhom": "BC",
    "ten": "Bờ hồ trên Titan",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-041"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đá bờ biển Poly Haven (CC0) cộng mặt nước three.js (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Ground054; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC18",
    "nhom": "BC",
    "ten": "Bầu trời Titan",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-016",
     "VT-042"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC19",
    "nhom": "BC",
    "ten": "Mặt đất Sao Kim",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-013",
@@ -1455,20 +1547,22 @@
     "VT-044",
     "VT-087"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đá Poly Haven (CC0), đổi màu và thêm sương"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC20",
    "nhom": "BC",
    "ten": "Thành phố trên mây Sao Kim",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-043"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Space Kit (CC0); Quaternius Ultimate Space Kit (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: belfast_sunset_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC21",
@@ -1479,20 +1573,22 @@
    "video": [
     "VT-048"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC22",
    "nhom": "BC",
    "ten": "Trong mây Sao Thổ",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-004"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC23",
@@ -1504,8 +1600,9 @@
     "VT-018",
     "VT-049"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đá Poly Haven, vật liệu băng ambientCG (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh charon; ambientCG: Snow006; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC24",
@@ -1516,32 +1613,35 @@
    "video": [
     "VT-047"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Vật liệu băng ambientCG (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; ambientCG: Snow006; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC25",
    "nhom": "BC",
    "ten": "Biển ngầm Europa",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-047"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Miệng phun nóng cộng vật liệu băng"
+   "trang_thai": "đã có",
+   "nguon": "code trong repo",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC26",
    "nhom": "BC",
    "ten": "Bề mặt sao chổi",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-009"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: ROSETTA 67P Imhotep (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Rosetta; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC27",
@@ -1553,27 +1653,29 @@
     "VT-008",
     "VT-040"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC28",
    "nhom": "BC",
    "ten": "Bề mặt tiểu hành tinh",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-064",
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources: Bennu"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC29",
    "nhom": "BC",
    "ten": "Buồng lái tàu liên sao",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-036",
@@ -1584,14 +1686,15 @@
     "VT-074",
     "VT-075"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Spaceship Cockpit (CC BY); Quaternius Modular Sci-Fi (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC30",
    "nhom": "BC",
    "ten": "Phòng điều khiển, họp báo",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-046",
@@ -1601,14 +1704,15 @@
     "VT-087",
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Space Kit: bàn, màn hình (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC31",
    "nhom": "BC",
    "ten": "Đài thiên văn",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-077",
@@ -1617,47 +1721,51 @@
     "VT-084",
     "VT-088"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Little observatory (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC32",
    "nhom": "BC",
    "ten": "Rừng khủng long",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-061",
     "VT-079",
     "VT-081"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Stylized Nature (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: fern_02; HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC33",
    "nhom": "BC",
    "ten": "Đường hầm xuyên Trái Đất",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Modular Cave Kit (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "code trong repo",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC34",
    "nhom": "BC",
    "ten": "Nam Cực, nhặt thiên thạch",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-089",
     "VT-094"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Vật liệu tuyết ambientCG, đá Poly Haven (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Snow010A; HDRI Poly Haven: snowy_field; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC35",
@@ -1668,8 +1776,9 @@
    "video": [
     "VT-095"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Modular Sci-Fi (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC36",
@@ -1681,21 +1790,23 @@
     "VT-034",
     "VT-086"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đá và cây Quaternius, đổi màu (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; ambientCG: Ground037; HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC37",
    "nhom": "BC",
    "ten": "Hành tinh dưới mặt trời đỏ",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-015",
     "VT-086"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đá và cây Quaternius, đổi màu (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC38",
@@ -1720,8 +1831,9 @@
     "VT-096",
     "VT-098"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Poly Haven: bộ hóa học, máy khoan, tủ đồ nghề (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: chemistry_set, industrial_microscope, metal_tool_chest, vintage_spacecraft_instrument; ambientCG: Concrete034; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC39",
@@ -1732,22 +1844,24 @@
    "video": [
     "VT-096"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Rocket Engine (CC BY), nhân bản"
+   "trang_thai": "đã có",
+   "nguon": "Kenney: car-kit: colormap, car-kit: truck, car-kit: van; HDRI Poly Haven: belfast_sunset_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC40",
    "nhom": "BC",
    "ten": "Bắc Cực",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-017",
     "VT-023",
     "VT-024"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Vật liệu tuyết ambientCG (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Snow010A; HDRI Poly Haven: snowy_field; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC41",
@@ -1759,20 +1873,22 @@
     "VT-018",
     "VT-049"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Furniture Kit (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; ambientCG: Planks023A; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC42",
    "nhom": "BC",
    "ten": "Biển trên K2-18b",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-088"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Mặt nước three.js (MIT), đổi màu trời"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: belfast_sunset_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC43",
@@ -1783,28 +1899,30 @@
    "video": [
     "VT-098"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "BC44",
    "nhom": "BC",
    "ten": "Đáy biển cạn khô",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-013",
     "VT-029",
     "VT-062"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đá bờ biển Poly Haven (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Ground080; HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/bc.js"
   },
   {
    "ma": "NV01",
    "nhom": "NV",
    "ten": "Chú Bảy bán trà đá",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -1820,28 +1938,30 @@
     "VT-073",
     "VT-074"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), tự làm mặt và quần áo"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV02",
    "nhom": "NV",
    "ten": "Cô bán thịt ngoài chợ",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-008",
     "VT-056",
     "VT-094"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), tự làm mặt và quần áo"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV03",
    "nhom": "NV",
    "ten": "Bà ngoại lo ngày Rằm",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-003",
@@ -1850,14 +1970,15 @@
     "VT-053",
     "VT-068"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), tự làm mặt và quần áo"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV04",
    "nhom": "NV",
    "ten": "Anh shipper",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-023",
@@ -1865,14 +1986,15 @@
     "VT-074",
     "VT-088"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), tự làm mặt và quần áo"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV05",
    "nhom": "NV",
    "ten": "Em bé hay hỏi ngược",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-002",
@@ -1885,14 +2007,15 @@
     "VT-076",
     "VT-080"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), tự làm mặt và quần áo"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV06",
    "nhom": "NV",
    "ten": "Kỹ sư điên",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-001",
@@ -1911,14 +2034,15 @@
     "VT-098",
     "VT-100"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), tự làm mặt và quần áo"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV07",
    "nhom": "NV",
    "ten": "Phi hành gia Việt, áo không logo",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-004",
@@ -1947,8 +2071,9 @@
     "VT-075",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Space Kit: astronautA, astronautB (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV08",
@@ -1959,14 +2084,15 @@
    "video": [
     "VT-033"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), đổi cỡ"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV09",
    "nhom": "NV",
    "ten": "Đám đông",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-001",
@@ -1976,39 +2102,42 @@
     "VT-069",
     "VT-085"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Background Posed Humans (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV10",
    "nhom": "NV",
    "ten": "Lính cứu hỏa",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Firefighter (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV11",
    "nhom": "NV",
    "ten": "Bác nông dân",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-028",
     "VT-058"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL) cộng nón lá Sketchfab (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV12",
    "nhom": "NV",
    "ten": "Người dẫn họp báo",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-064",
@@ -2018,78 +2147,84 @@
     "VT-088",
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV13",
    "nhom": "NV",
    "ten": "Cặp anh em sinh đôi",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-072",
     "VT-073"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), dùng hai lần"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV14",
    "nhom": "NV",
    "ten": "Người ngắm sao thời xưa",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-065",
     "VT-080"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Khung người Quaternius (QAL), tự làm quần áo"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV15",
    "nhom": "NV",
    "ten": "Người ngoài hành tinh lùn, khỏe",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-034",
     "VT-086"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Animated Alien (QAL); Kenney Space Kit: alien (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV16",
    "nhom": "NV",
    "ten": "Người ngoài hành tinh cao, mảnh",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-086"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Animated Alien (QAL), kéo dài"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV17",
    "nhom": "NV",
    "ten": "Người ngoài hành tinh kiểu bạch tuộc",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-084",
     "VT-086"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Alien Octopus (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV18",
    "nhom": "NV",
    "ten": "Người ngoài hành tinh cầm ống nhòm",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-081",
@@ -2098,74 +2233,80 @@
     "VT-084",
     "VT-090"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Animated Alien (QAL) cộng ống nhòm Poly Haven (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV19",
    "nhom": "NV",
    "ten": "Khủng long bạo chúa",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-061",
     "VT-079",
     "VT-081"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Animated Dinosaurs, 6 con có chuyển động (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV20",
    "nhom": "NV",
    "ten": "Khủng long cổ dài",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-061",
     "VT-079",
     "VT-081"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Animated Dinosaurs (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV21",
    "nhom": "NV",
    "ten": "Thằn lằn bay",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-061",
     "VT-079"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Pteranodon Animated (CC BY), phải kiểm người đăng"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV22",
    "nhom": "NV",
    "ten": "Khủng long thông minh",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-061"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Animated Dinosaurs (QAL), thêm đồ mặc"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "NV23",
    "nhom": "NV",
    "ten": "Sinh vật biển ngầm Europa",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-030",
     "VT-047"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Animated Fish (QAL), đổi hình"
+   "trang_thai": "đã có",
+   "nguon": "code trong repo",
+   "tep": "tai-san/nv.js"
   },
   {
    "ma": "PT01",
@@ -2184,8 +2325,9 @@
     "VT-057",
     "VT-059"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: International Space Station (ISS) (A); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT02",
@@ -2198,8 +2340,9 @@
     "VT-045",
     "VT-060"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Saturn V; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT03",
@@ -2212,8 +2355,9 @@
     "VT-060",
     "VT-094"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Apollo Lunar Module; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT04",
@@ -2227,8 +2371,9 @@
     "VT-090",
     "VT-091"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Voyager Probe (A); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT05",
@@ -2241,8 +2386,9 @@
     "VT-016",
     "VT-041"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Cassini-Huygens (A); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT06",
@@ -2253,20 +2399,22 @@
    "video": [
     "VT-009"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Rosetta; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT07",
    "nhom": "PT",
    "ten": "Trực thăng Dragonfly",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-042"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT08",
@@ -2277,8 +2425,9 @@
    "video": [
     "VT-046"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Ingenuity Mars Helicopter; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT09",
@@ -2292,8 +2441,9 @@
     "VT-078",
     "VT-089"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Mars 2020 Perseverance Rover; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT10",
@@ -2305,8 +2455,9 @@
     "VT-028",
     "VT-058"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Curiosity Rover (MSL) (Clean); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT11",
@@ -2318,8 +2469,9 @@
     "VT-012",
     "VT-048"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Juno (A); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT12",
@@ -2331,8 +2483,9 @@
     "VT-047",
     "VT-048"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Galileo; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT13",
@@ -2344,8 +2497,9 @@
     "VT-018",
     "VT-049"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: New Horizons; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT14",
@@ -2357,8 +2511,9 @@
     "VT-043",
     "VT-087"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Magellan; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT15",
@@ -2370,8 +2525,9 @@
     "VT-010",
     "VT-091"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Parker Solar Probe; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT16",
@@ -2382,21 +2538,23 @@
    "video": [
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Double Asteroid Redirection Test (DART); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT17",
    "nhom": "PT",
    "ten": "MAVEN",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-024",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Mars Atmosphere and Volatile EvolutioN (MAVEN) (A); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT18",
@@ -2408,8 +2566,9 @@
     "VT-038",
     "VT-088"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: James Webb Space Telescope (A); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT19",
@@ -2421,8 +2580,9 @@
     "VT-038",
     "VT-063"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Hubble Space Telescope (A); HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT20",
@@ -2433,8 +2593,9 @@
    "video": [
     "VT-078"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Chandra X-ray Observatory; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT21",
@@ -2446,8 +2607,9 @@
     "VT-010",
     "VT-066"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Solar and Heliospheric Observatory; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT22",
@@ -2461,8 +2623,9 @@
     "VT-083",
     "VT-084"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: 70-meter Dish; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT23",
@@ -2476,8 +2639,9 @@
     "VT-059",
     "VT-060"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Astronaut; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT24",
@@ -2488,54 +2652,58 @@
    "video": [
     "VT-068"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT25",
    "nhom": "PT",
    "ten": "Europa Clipper",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-047"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Europa clipper (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT26",
    "nhom": "PT",
    "ten": "Vệ tinh định vị GPS",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-017",
     "VT-066",
     "VT-072"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: GPS Satellite (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT27",
    "nhom": "PT",
    "ten": "Rác vũ trụ và đàn vệ tinh",
-   "cach": "lấy rồi sửa",
+   "cach": "lấy sẵn",
    "dung_chung": false,
    "video": [
     "VT-017",
     "VT-036",
     "VT-066"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Nhân bản vệ tinh của NASA 3D Resources"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Satellite Kit; Solar System Scope; PaleoDEM; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT28",
    "nhom": "PT",
    "ten": "Tàu liên sao tự nghĩ ra",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-036",
@@ -2546,8 +2714,9 @@
     "VT-074",
     "VT-075"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Ultimate Spaceships (QAL), sửa cho riêng"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT29",
@@ -2558,8 +2727,9 @@
    "video": [
     "VT-043"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: belfast_sunset_puresky",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT30",
@@ -2570,14 +2740,15 @@
    "video": [
     "VT-042"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT31",
    "nhom": "PT",
    "ten": "Máy bay chở khách",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-022",
@@ -2585,14 +2756,15 @@
     "VT-059",
     "VT-073"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Airplane (CC BY), chọn chiếc không có tên hãng"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT32",
    "nhom": "PT",
    "ten": "Xe máy, xe khách Việt Nam",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -2602,21 +2774,23 @@
     "VT-033",
     "VT-074"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Public Transport (QAL); xe máy Sketchfab (CC BY), xóa tên hãng"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT33",
    "nhom": "PT",
    "ten": "Máy khoan lòng đất, khoan băng",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-047",
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Drill Machine (CC BY), phóng to"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT34",
@@ -2627,38 +2801,41 @@
    "video": [
     "VT-095"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Space elevator (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT35",
    "nhom": "PT",
    "ten": "Động cơ đẩy Trái Đất",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-096"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Rocket Engine (CC BY), phóng to"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "PT36",
    "nhom": "PT",
    "ten": "Tấm pin quanh Mặt Trời",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-098"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Tấm pin vệ tinh NASA, nhân bản"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/pt.js"
   },
   {
    "ma": "DV01",
    "nhom": "DV",
    "ten": "Con dao khổng lồ",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-001",
@@ -2670,14 +2847,15 @@
     "VT-007",
     "VT-008"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Food Kit: cooking-knife (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Planks023A; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV02",
    "nhom": "DV",
    "ten": "Bộ trà đá vỉa hè",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -2687,21 +2865,23 @@
     "VT-028",
     "VT-030"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Poly Haven: ghế nhựa, phích (CC0); Kenney: cup-tea (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV03",
    "nhom": "DV",
    "ten": "Bát phở",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-022",
     "VT-029"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Food Kit: bowl-soup, chopstick (CC0), thêm bánh phở"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV04",
@@ -2714,14 +2894,15 @@
     "VT-051",
     "VT-052"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Banh Chung (CC BY); nồi Poly Haven (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: pot_enamel_01; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV05",
    "nhom": "DV",
    "ten": "Cành đào, bao lì xì",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -2729,8 +2910,9 @@
     "VT-051",
     "VT-053"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Cherry Blossoms, Red Envelope (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV06",
@@ -2745,8 +2927,9 @@
     "VT-051",
     "VT-068"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Vẽ bằng code, tính ngày âm thật"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV07",
@@ -2762,14 +2945,15 @@
     "VT-072",
     "VT-073"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Poly Haven: Alarm Clock 01, Mantel Clock 01 (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: alarm_clock_01, mantel_clock_01; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV08",
    "nhom": "DV",
    "ten": "Điện thoại",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-012",
@@ -2779,20 +2963,22 @@
     "VT-066",
     "VT-088"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Smartphone (CC BY), chọn mẫu không logo"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV09",
    "nhom": "DV",
    "ten": "Phin cà phê",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-054"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: coffee filter Vietnam, phin (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV10",
@@ -2804,8 +2990,9 @@
     "VT-054",
     "VT-057"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV11",
@@ -2817,20 +3004,22 @@
     "VT-034",
     "VT-056"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Chưa thấy mẫu vừa ý"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV12",
    "nhom": "DV",
    "ten": "Cân đĩa",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-056"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Balance Scale (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV13",
@@ -2842,21 +3031,23 @@
     "VT-041",
     "VT-053"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Match Box (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: vintage_lighter; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV14",
    "nhom": "DV",
    "ten": "Bình oxy",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-041",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Oxygen Tank (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV15",
@@ -2867,8 +3058,9 @@
    "video": [
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Poly Haven: Fire Hydrant, Garden Hose (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: fire_hydrant; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV16",
@@ -2879,56 +3071,61 @@
    "video": [
     "VT-037"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Furniture Kit: bathtub (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: rubber_duck_toy; Solar System Scope; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV17",
    "nhom": "DV",
    "ten": "Bộ bóng đúng tỉ lệ",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-031"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quả cầu và bản đồ hành tinh có sẵn"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV18",
    "nhom": "DV",
    "ten": "Viên bi hố đen",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-035"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Như hố đen, đổi cỡ"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09; nền sao Solar System Scope",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV19",
    "nhom": "DV",
    "ten": "Hạt bụi, viên sỏi",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-036"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đá Poly Haven (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV20",
    "nhom": "DV",
    "ten": "Ly trà sữa và ống hút",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-100"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Boba Tea Cup (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV21",
@@ -2939,8 +3136,9 @@
    "video": [
     "VT-053"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Vỏ đơn giản, hiệu ứng nổ dùng chung"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV22",
@@ -2952,157 +3150,170 @@
     "VT-046",
     "VT-055"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Poly Haven: Ceiling Fan (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: ceiling_fan; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV23",
    "nhom": "DV",
    "ten": "Máy giặt",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-040"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Washing Machine (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV24",
    "nhom": "DV",
    "ten": "Chậu rau muống",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-058"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Water spinach (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV25",
    "nhom": "DV",
    "ten": "Khoai tây, xà lách",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-058"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Potato (CC0); Kenney Food Kit (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV26",
    "nhom": "DV",
    "ten": "Vàng miếng",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-008",
     "VT-056"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Lowpoly Gold Bar (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV27",
    "nhom": "DV",
    "ten": "Đĩa vàng Voyager",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-090"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Ảnh thật của NASA dán lên đĩa"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV28",
    "nhom": "DV",
    "ten": "Lá cờ, dấu chân trên trăng",
-   "cach": "lấy rồi sửa",
+   "cach": "lấy sẵn",
    "dung_chung": false,
    "video": [
     "VT-060"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Cờ trơn tự làm, dấu chân từ ảnh Apollo"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: ảnh dau_chan",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV29",
    "nhom": "DV",
    "ten": "Tivi cũ",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-060",
     "VT-082",
     "VT-085"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Old Television (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: Television_01; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV30",
    "nhom": "DV",
    "ten": "Túi ngủ treo tường",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-055"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Sleeping Bag (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV31",
    "nhom": "DV",
    "ten": "Máy lọc nước tuần hoàn",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-057"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Water Purifier (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV32",
    "nhom": "DV",
    "ten": "Kính hồng ngoại",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-038"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Night Vision Goggles (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV33",
    "nhom": "DV",
    "ten": "Gậy và bóng golf",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-045"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Minigolf Kit (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV34",
    "nhom": "DV",
    "ten": "Hòn thiên thạch",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-061",
     "VT-089",
     "VT-094"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Poly Haven: Moon Rock; Kenney: meteor (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV35",
@@ -3113,20 +3324,22 @@
    "video": [
     "VT-024"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Pirate Compass (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: seadogs_compass; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV36",
    "nhom": "DV",
    "ten": "Ô, kem chống nắng",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-025"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Umbrella (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV37",
@@ -3137,32 +3350,35 @@
    "video": [
     "VT-017"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Tìm không thấy"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: belfast_sunset_puresky",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV38",
    "nhom": "DV",
    "ten": "Cuộn cáp",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-095"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Cable reel (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Planks023A; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV39",
    "nhom": "DV",
    "ten": "Máy điện báo",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-066"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Morse-Vail Telegraph Key (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Planks023A; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV40",
@@ -3173,33 +3389,36 @@
    "video": [
     "VT-075"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV41",
    "nhom": "DV",
    "ten": "Thùng phiếu",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-049"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Ballot box (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV42",
    "nhom": "DV",
    "ten": "Viên kim cương",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-004",
     "VT-062"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Sketchfab: Diamond Gem (CC BY)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV43",
@@ -3211,20 +3430,22 @@
     "VT-008",
     "VT-071"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV44",
    "nhom": "DV",
    "ten": "Bánh donut",
-   "cach": "lấy sẵn",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-077"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Food Kit: donut (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV45",
@@ -3236,27 +3457,29 @@
     "VT-010",
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Furniture Kit; Poly Haven: bình gas (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Poly Haven: small_lpg_tank; HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "DV46",
    "nhom": "DV",
    "ten": "Quả dưa hấu bổ đôi",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-004",
     "VT-007"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney Food Kit (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dv.js"
   },
   {
    "ma": "HU01",
    "nhom": "HU",
    "ten": "Nổ lớn",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-008",
@@ -3265,8 +3488,9 @@
     "VT-065",
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Thư viện hạt three.quarks (MIT), Kenney Particle Pack (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU02",
@@ -3283,8 +3507,9 @@
     "VT-094",
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT) cộng đá Poly Haven"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU03",
@@ -3298,41 +3523,44 @@
     "VT-027",
     "VT-030"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đã vẽ thử dạng tĩnh"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: PavingStones128; HDRI Poly Haven: snowy_field",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU04",
    "nhom": "HU",
    "ten": "Không khí hóa lỏng, thành tuyết",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-011",
     "VT-027",
     "VT-030"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Snow010A; HDRI Poly Haven: snowy_field",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU05",
    "nhom": "HU",
    "ten": "Nước sôi trong chân không",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-029",
     "VT-100"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU06",
    "nhom": "HU",
    "ten": "Sóng thần, triều dâng",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-012",
@@ -3341,55 +3569,59 @@
     "VT-032",
     "VT-061"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Mặt nước three.js (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU07",
    "nhom": "HU",
    "ten": "Gió bão",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-013",
     "VT-023",
     "VT-048"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks, Kenney Smoke Particles (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Asphalt025C; HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU08",
    "nhom": "HU",
    "ten": "Lửa cháy rồi tắt",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-041",
     "VT-053",
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU09",
    "nhom": "HU",
    "ten": "Lửa hình cầu",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-052",
     "VT-053"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "code trong repo",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU10",
    "nhom": "HU",
    "ten": "Nước bay lơ lửng",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-022",
@@ -3397,27 +3629,29 @@
     "VT-054",
     "VT-057"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Mẫu khối lỏng của three.js (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU11",
    "nhom": "HU",
    "ten": "Mưa metan rơi chậm",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-016",
     "VT-041"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: belfast_sunset_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU12",
    "nhom": "HU",
    "ten": "Bay xuyên mây dày",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-004",
@@ -3425,21 +3659,23 @@
     "VT-043",
     "VT-048"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Mẫu mây thể tích của three.js (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU13",
    "nhom": "HU",
    "ten": "Sét",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-043",
     "VT-048"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Mẫu tia sét của three.js (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU14",
@@ -3451,8 +3687,9 @@
     "VT-024",
     "VT-066"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "ambientCG: Snow010A; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU15",
@@ -3465,8 +3702,9 @@
     "VT-066",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU16",
@@ -3481,8 +3719,9 @@
     "VT-091",
     "VT-092"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Cảnh thật NASA SDO; bản đồ Mặt Trời"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU17",
@@ -3496,8 +3735,9 @@
     "VT-026",
     "VT-070"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU18",
@@ -3515,8 +3755,9 @@
     "VT-076",
     "VT-077"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Có mã mở để học, phải tự viết"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU19",
@@ -3527,8 +3768,9 @@
    "video": [
     "VT-071"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU20",
@@ -3539,8 +3781,9 @@
    "video": [
     "VT-074"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU21",
@@ -3553,8 +3796,9 @@
     "VT-027",
     "VT-078"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU22",
@@ -3565,27 +3809,29 @@
    "video": [
     "VT-010"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU23",
    "nhom": "HU",
    "ten": "Đèn pha sao neutron",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-008",
     "VT-040"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU24",
    "nhom": "HU",
    "ten": "Mưa sao băng",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-017",
@@ -3593,14 +3839,15 @@
     "VT-061",
     "VT-070"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU25",
    "nhom": "HU",
    "ten": "Đất nứt, dung nham",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-001",
@@ -3608,14 +3855,15 @@
     "VT-061",
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Vật liệu dung nham ambientCG (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU26",
    "nhom": "HU",
    "ten": "Bụi Mặt Trăng, bụi Sao Hỏa",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-028",
@@ -3624,14 +3872,15 @@
     "VT-060",
     "VT-094"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "code trong repo",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU27",
    "nhom": "HU",
    "ten": "Người rơi tự do",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-004",
@@ -3640,8 +3889,9 @@
     "VT-071",
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Quaternius Universal Animation Library (QAL)"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: kloofendal_48d_partly_cloudy_puresky; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU28",
@@ -3654,38 +3904,41 @@
     "VT-064",
     "VT-091"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT); cảnh thật NASA"
+   "trang_thai": "đã có",
+   "nguon": "NASA 3D: Saturn V; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU29",
    "nhom": "HU",
    "ten": "Miệng lỗ sâu",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-075"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "ESA/Webb: carina; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU30",
    "nhom": "HU",
    "ten": "Hố đen bốc hơi",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-076"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three.quarks (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU31",
    "nhom": "HU",
    "ten": "Thu phóng tỉ lệ",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-031",
@@ -3694,34 +3947,37 @@
     "VT-039",
     "VT-081"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU32",
    "nhom": "HU",
    "ten": "Cây mọc nhanh",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-015",
     "VT-058",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Cây Quaternius (QAL), cho lớn dần"
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU33",
    "nhom": "HU",
    "ten": "Viền khí quyển",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": true,
    "video": [
     "tất cả"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Đã vẽ thử được"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU34",
@@ -3733,14 +3989,15 @@
     "VT-078",
     "VT-082"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "HU35",
    "nhom": "HU",
    "ten": "Đổi màu bầu trời",
-   "cach": "lấy rồi sửa",
+   "cach": "tự dựng",
    "dung_chung": false,
    "video": [
     "VT-015",
@@ -3749,74 +4006,80 @@
     "VT-028",
     "VT-049"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bầu trời three.js (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/hu.js"
   },
   {
    "ma": "DH01",
    "nhom": "DH",
    "ten": "Thẻ tên chương",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": true,
    "video": [
     "tất cả"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH02",
    "nhom": "DH",
    "ten": "Phụ đề",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": true,
    "video": [
     "tất cả"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH03",
    "nhom": "DH",
    "ten": "Dấu SAI RỒI và chữ lật",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": true,
    "video": [
     "tất cả"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH04",
    "nhom": "DH",
    "ten": "Bảng nguồn cuối phim",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": true,
    "video": [
     "tất cả"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH05",
    "nhom": "DH",
    "ten": "Mẫu thumbnail",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": true,
    "video": [
     "tất cả"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH06",
    "nhom": "DH",
    "ten": "Đồng hồ đếm",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -3829,14 +4092,15 @@
     "VT-093",
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH07",
    "nhom": "DH",
    "ten": "Nhiệt kế",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-011",
@@ -3847,8 +4111,9 @@
     "VT-043",
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH08",
@@ -3871,14 +4136,15 @@
     "VT-096",
     "VT-097"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH09",
    "nhom": "DH",
    "ten": "So kích cỡ",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-012",
@@ -3890,8 +4156,9 @@
     "VT-040",
     "VT-062"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH10",
@@ -3909,8 +4176,9 @@
     "VT-088",
     "VT-100"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH11",
@@ -3925,14 +4193,15 @@
     "VT-032",
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Bản đồ Trái Đất NASA cộng đường biên giới, phải kiểm kỹ Hoàng Sa, Trường Sa"
+   "trang_thai": "đã có",
+   "nguon": "Natural Earth: đường bờ Việt Nam; tọa độ hai quần đảo tự đặt",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH12",
    "nhom": "DH",
    "ten": "Quả địa cầu chỉ điểm",
-   "cach": "lấy sẵn",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-023",
@@ -3941,8 +4210,9 @@
     "VT-069",
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "three-globe (MIT)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH13",
@@ -3957,14 +4227,15 @@
     "VT-069",
     "VT-093"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "HDRI Poly Haven: studio_small_09",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH14",
    "nhom": "DH",
    "ten": "Thanh thời gian",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-062",
@@ -3975,8 +4246,9 @@
     "VT-089",
     "VT-090"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH15",
@@ -3995,14 +4267,15 @@
     "VT-047",
     "VT-048"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH16",
    "nhom": "DH",
    "ten": "Biểu đồ đơn giản",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-025",
@@ -4011,20 +4284,22 @@
     "VT-087",
     "VT-099"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; PaleoDEM; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH17",
    "nhom": "DH",
    "ten": "Bảng điểm thế vận hội Mặt Trăng",
-   "cach": "tự dựng",
+   "cach": "lấy rồi sửa",
    "dung_chung": false,
    "video": [
     "VT-045"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": ""
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "DH18",
@@ -4037,8 +4312,9 @@
     "VT-083",
     "VT-088"
    ],
-   "trang_thai": "chưa làm",
-   "nguon": "Kenney UI Pack (CC0)"
+   "trang_thai": "đã có",
+   "nguon": "Solar System Scope; nền sao Solar System Scope",
+   "tep": "tai-san/dh.js"
   },
   {
    "ma": "AN01",

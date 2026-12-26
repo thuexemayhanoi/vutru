@@ -1,0 +1,927 @@
+{
+ "ambientcg:Asphalt025C": {
+  "sha256": "5a21213be4892b152c544ac20d2ee376fd6d332257ab4572920a459b9c4042e0",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Concrete034": {
+  "sha256": "5839d284d94ffb8d2a56df742ec522b13dd311c52dbd42b8fd33f0409ceedb81",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Fabric030": {
+  "sha256": "82d4d00ccf901cf4707c5489005945ab8574933fc60437e26c6737f0436699e0",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Gravel022": {
+  "sha256": "7049ff2bd4d8f87317c26bbffb8c5621208fbfcc615765038eef92fd227c220f",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Ground037": {
+  "sha256": "4e69db2b7251b1736fa70fe6fe4ab80d64bd220117dd5dd4c7caaead51c2574e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Ground054": {
+  "sha256": "b325ec2f167dce95a0fabc61a2104641288cf20915419578c3efdb46200c563e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Ground080": {
+  "sha256": "2a615944f0fe8ca943da459c362fff57f7065526f931d610b19026e49f0a7589",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Ice002": {
+  "sha256": "acd7a8716588600efac0eff1380a9302975adc112fd25b464974a5880fdfce85",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Ice003": {
+  "sha256": "df5279cdfd8b2f9adac595086bc5a17a96492647eabd9459d2ccb77358f86325",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Ice004": {
+  "sha256": "1a6772c5de0cb7bc634757f008b1b0dba8cad80fbd668fb42f253475cd4a650a",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Lava004": {
+  "sha256": "fee9256befd26b59a7ff452ab6379dab4cdace5d7bee7f78cd9ad8176dd67c28",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Lava005": {
+  "sha256": "1d7a1c7891a59d887999e533502745595f086dbfe6afcfc86e84ced229aad1be",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Metal032": {
+  "sha256": "9e4f363905a647958c273154fa125d2a6440892d0e583f9b3af24bb08b5afc3c",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Metal046B": {
+  "sha256": "b4fc855a414f7a1e415af6edaef24c0dc114f7802b3879a3db88e6ba1c97cda0",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:MetalPlates006": {
+  "sha256": "0b7d3736bf76103f158bc2f550e28b54a2ea9ba553c9253ac172eca3bafb02b5",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:PavingStones128": {
+  "sha256": "0a507f47fa86318ded7c128c1b7548ac5d6a50ae233905c2015dc2f704ac0d35",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Planks023A": {
+  "sha256": "0d3e5649dcfd41239c9d34c3214c410faec32175d7d77e7de53fba450e33f669",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Rock030": {
+  "sha256": "2fd0bc2d214e2487c19062ed0798a85dd135b41cfc12bbaed42d5acae238f989",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Rock035": {
+  "sha256": "c5e4dbd7d5555734498834c1e09b799ef3d1f00c61fe08c0d953b93a8fb1bb95",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Snow006": {
+  "sha256": "442ff74e547014523aaa7a4579ba6bf3e61992644e44a8cb539dd430cda1a321",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Snow010A": {
+  "sha256": "06852017cc69c885b4ee375f4dc8cf16184456b7f6f02de821fb7d2f3cbe8768",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "ambientcg:Tiles101": {
+  "sha256": "8f877d511a00b905ae239ada8454d84de097704e8716acd7802150522127a1bf",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:car-kit": {
+  "sha256": "fac7dacac5c7874348cf19729af3ef205f3d366493edaf0a827d93f4fdf3d0c4",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:city-kit-commercial": {
+  "sha256": "f8b09b081c2bb88bcc126e2dec1cb40fd0dad7e7e591b6c26aaefe96fb35276b",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:city-kit-industrial": {
+  "sha256": "5b381164e5760f3830a2dbee43b972deee38b2a695d091b56e238ab2910c96d2",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:city-kit-roads": {
+  "sha256": "374a4552115cbd11b4ec5c930ee31a533562dc78a09af249a655d03f7ea3b959",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:city-kit-suburban": {
+  "sha256": "5869c35cf30b1c87bdb2d197b6d325eebadd2ef08ea27f04797e8e08d77a9a39",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:factory-kit": {
+  "sha256": "7e31fb2308e90304672bd15cd18fa9d9f02c03731a8cbc57a8e3e1c181dfb0a7",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:food-kit": {
+  "sha256": "cdad90853682499b94c9fda2f87678b24bfd8f3264e0ed323f6b6a27fd7c6f6f",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:furniture-kit": {
+  "sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:holiday-kit": {
+  "sha256": "fde4d514d7297388d98058e8933ff614e071886f7ce57f9aea4b00d7698dd769",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:impact-sounds": {
+  "sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:interface-sounds": {
+  "sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:mini-characters": {
+  "sha256": "add348e98ab9e23d9973c4740ef2c5cceb229c742106aca2d56b30a8f1241bb7",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:mini-shop": {
+  "sha256": "51f1fafb0f5efdc7aec3af57138665a12aee5610d47bf4108cd8d4bd044a57a2",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:minigolf-kit": {
+  "sha256": "74b7bf5cf82bf8a5225319ade1284600c64f9482ae66f0ccf1f22d2212d5a952",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:modular-cave-kit": {
+  "sha256": "48f37a6d4f241124cd7da17da1c6d4ed1bf1820bb149dcb233fbd5ebdd8ba996",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:modular-space-kit": {
+  "sha256": "f394f7fd9eaf29c9de7e090e55b69926f699841af33b0b116f5cc0088de8a4dc",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:music-jingles": {
+  "sha256": "b729ba57959bd58793d2c5cafa348aaf2655d354f3da35ec4729e03ec77197b8",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:nature-kit": {
+  "sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:particle-pack": {
+  "sha256": "b631d4b07f7002549fdcf155f01141ad482f79f3440e4e301eed49ce5f1d8958",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:retro-urban-kit": {
+  "sha256": "19201cbcb0d90080dfc33b54f5b4be2089de927c2a23274180798e7166d6b6ca",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:sci-fi-sounds": {
+  "sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:smoke-particles": {
+  "sha256": "97a1d09c66e4fd6c247c8ea87f84c0cc59caaeceae19414c995afb1616a1e1c9",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:space-kit": {
+  "sha256": "d5d7cdf2635ed5a43a9187deaf409b6f47484e402321128341d3c3698e9ef4d9",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:space-station-kit": {
+  "sha256": "215e79bd5415cff93665183390f0343ed9acf87780306331013b78520170c6d8",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:survival-kit": {
+  "sha256": "c3586341b5932c87eb43d75d915434f47daed168b17ed36a03e8ca9977c7443e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:train-kit": {
+  "sha256": "cf50d77e8cbacbf38dd50826d4bce5392db8e4f67373d3c4e583b0ed0e474475",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:ui-pack": {
+  "sha256": "a8a14a234911eb648c062622915c93e79e94e97cb7f9f375a70f6617f1174318",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "kenney:watercraft-kit": {
+  "sha256": "cd1470c1cf441c7f46d0944ae6d0d897242365dc97677c5079b3238965d659f3",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "nasa3d": {
+  "commit": "11ebb4ee043715aefbba6aeec8a61746fad67fa7",
+  "ghi_chu": "https://github.com/nasa/NASA-3D-Resources",
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:albertosaurus": {
+  "sha256": "4b3351cd77f5223f9226f795f2017b25e662018d8278fc29748986d6e40d3c3e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:animated-fish": {
+  "sha256": "c56a4bf3468e900ed9d881037334152dc203f93b656373347c8a7fc3dedb1855",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:apatosaurus": {
+  "sha256": "de8c2b6f9b4b4c91bb8912f7e8a12d1010b8a9110ff8bf584ff2036623730eca",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:low-spec-pterosaur": {
+  "sha256": "c287cb8e73731a4e2ab973861939544c80f8518159f53589691c6f6d5147d42e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:low-spec-triceratops": {
+  "sha256": "b57fb4a26d58a4ba8e65067f9b2ce905ad2137f5f0e87c20e74c6c5fc6998f48",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:lowpoly-cars": {
+  "sha256": "40b1f046227d1d7d3bc208e6dffb36803af71fa62476e371019d76860f08ce07",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:lowpoly-modular-street-pack": {
+  "sha256": "7eb99b2e16a083e117ad4bc78cbab6c93014d74b3babe3da2239606dab3ea883",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:lowpoly-posed-humans": {
+  "sha256": "31bb7e3ce0a43e6b48e81390ffc37ba0fa64f192b8e4133164df0862c9fe7193",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:lowpoly-public-transport": {
+  "sha256": "09155a7491c54e1a3db13bcc4b65d4cfb97839472858604c4a4910c65b294339",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:lowpoly-spaceships-pack": {
+  "sha256": "ab7a725a2a1066d1f4c01fe27b2135f6138ca0b8a0a709eb9469957d26777670",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:modular-sci-fi-megakit": {
+  "sha256": "4ca9acbc7a13e7baa48e24c4853b779889b7ab21587004c36668826e705c8a10",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:sci-fi-essentials-kit": {
+  "sha256": "f5cb9382a029730f9fa8f93e7fdb103c1aaaec094a22b1397833ce0e48bd1016",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:stylized-nature-megakit": {
+  "sha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:textured-cute-monster-pack": {
+  "sha256": "844824c04936a9af954ee82011f98ad8c14ba291a20a0dd0b83c172764ba0eb2",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "oga:universal-animation-library": {
+  "sha256": "18ff1a7215f4852b320203e8aaf02a1578b5c8eef9027fbaedfcedc7b85a3ac2",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:Drill_01": {
+  "sha256": "b162c83a8e35c869aef4f50e2cd80a750be248389e829f6cf9ced73ba094b9db",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:Megaphone_01": {
+  "sha256": "f31d84ad6981bea00abc9aa3994b14dfc88322a85abb980848c82a1d1caf0eaf",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:Television_01": {
+  "sha256": "ef4376366ea956519c1a1d06146a8e8cc2bb0fcbd5c6b9f919a54ce31d05d530",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:alarm_clock_01": {
+  "sha256": "ca16e83e334e28f8eaf2bf1fbf8ce043b7e4fe5d0e171d01a264b12f5f42a78c",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:belfast_sunset_puresky": {
+  "sha256": "cec532d8dd382bcdca98d7010fa951a782f3295f98e8bd72ee453be8d0a64e98",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:binoculars": {
+  "sha256": "57ef2cf82052bd919f932cfa36fc51b10e81ae0f02b3f65ee5bc9706ef2fb3bd",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:ceiling_fan": {
+  "sha256": "be84d4ce1cbbbee21c5f588d5dfde41297f4ecbddedbb0f05e5cb01ddb8ede1b",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:chemistry_set": {
+  "sha256": "e02dd6433880fd3dfab82b254a6fe909c38d5a8be184b5b21004d231c11991b6",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:classic_laptop": {
+  "sha256": "c78867ed92356fe03fd90b56438f3b141b5f8654672da52c6df7868eb820cf78",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:coast_rocks_01": {
+  "sha256": "9d45b232fe8bfc8f9d84aaa900ba28f150764e4b40accf7d50fbb45a3de54c51",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:coast_rocks_05": {
+  "sha256": "4b5e97d42b4d9e1999ee5961922adc6b5d81f4aad34219915def7975bb2a8eb7",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:coastal_cliff_01": {
+  "sha256": "2e6bb1f77965b314208b309ac89b94b8148c6a08ee6c9808cd71455e5475602d",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:dikhololo_night": {
+  "sha256": "6861489f983cdc0c22435b781a3487171bd25f25f9cc52c46ac402d48e08249e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:drill_press_01": {
+  "sha256": "36f27d2d25c748b9d6a7ecbad1603435c23d2b08e66a33daf6ed70b06a9f6e93",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:electric_stove": {
+  "sha256": "3be4d1b9ec0ead3c41ea8ef09d61e3b7611b69cbeea26a40ea87355acb0b3c55",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:exterior_aircon_unit": {
+  "sha256": "f19d85c76948903047c2846068aeaa376d5e956a410675268cb6cb6aac5d97c2",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:fern_02": {
+  "sha256": "33974295ee19670af4877705fc7d91f33f42d6302f0d44a625e072271223031f",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:fir_tree_01": {
+  "sha256": "72e49eefb4ed4db6a8ca5e17fb10980f8463dd300d94589ac774cde95ade7709",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:fire_hydrant": {
+  "sha256": "aaca81b2904e6e5f1fb10a854c7b9a921232624387d1f8757b5c6bdaedcd9eb0",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:fishermans_hat": {
+  "sha256": "5178f62b9238f27624f99b32b590085233bfa373f97e5b999eb111f8b3f1c473",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:folding_wooden_stool": {
+  "sha256": "c8ae926ce28737ca8b8f2ef928094fe114d7c71ca32e1040bace53337290a819",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:gamepad": {
+  "sha256": "30eabe08b4c76013efb27322ef8834ba915dd0ff46950ebf69390e7fbeef3dea",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:garden_hose_wall_mounted_01": {
+  "sha256": "7746484fbf4cea3e0d36526b3ceb05aee3ea4cb6a20d54a8c331a95e4e15a45c",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:industrial_microscope": {
+  "sha256": "91151cd484cf8f991c822f53a48487b8fa0a228cd7ccf63fbba625e1d70abb2a",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:island_tree_01": {
+  "sha256": "78e905a40670bfabb2760601d4d9a6c17193a50d68e6271c66893eb7bd75906d",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:jacaranda_tree": {
+  "sha256": "ba4aa8ab4c3e3741ce3699604d6ec1607cd6b126ae2d32abbcc0d98e8edb3be4",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:kloofendal_48d_partly_cloudy_puresky": {
+  "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:lightbulb_01": {
+  "sha256": "6b17f2a316b0562fc5eeaa9a7dd64855c0f76499b64e9ad45081ed7243116826",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:magnifying_glass_01": {
+  "sha256": "6f370a5ec6f2412f3390e18305e89def8e35f0e00a8e4532a683140a091e82fd",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:mantel_clock_01": {
+  "sha256": "e4c4f264175626fa14f12409ee5d687cf7f0d68fd1881cb7eb927c5f112de6ab",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:metal_office_desk": {
+  "sha256": "f07032a5ee89aacceebf10fd9fa192c22775ae81861cfb0bdb1594497179373c",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:metal_tool_chest": {
+  "sha256": "2f66fbb723cd52382f73daec184b68d9b36842a488ecaf120e5c3a6354e9dea4",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:modular_electric_cables": {
+  "sha256": "f9292a9eff5bea32dde06356633da84615c508c9c0ee0246fc96c301cfd71fe8",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:modular_electricity_poles": {
+  "sha256": "2032fb781809021258ceeb22f163bd9ddca2a9186173ed99ee61130dbb808c62",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:modular_urban_apartments_facade": {
+  "sha256": "1a5a17dffd27fb9e1236dea7e51c4e0393a9d88ed0885a0621e67a37f80b27eb",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:moon_rock_01": {
+  "sha256": "004cc353fa0c29572a9ba40535f3716c297466fdf2c650d36deaf9e27eed5ce7",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:moon_rock_02": {
+  "sha256": "fada2419ab6de440c24081bf06545f37c41c3d4f8bb57fc4d1ba45bdb35baf5d",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:moon_rock_03": {
+  "sha256": "aee7860497473cba4d06038abaa37e6da675cc97a4e7fa2fdee28ebf8844eea1",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:moon_rock_04": {
+  "sha256": "09f7f305fd3e3711a4d52712bdb2e935cfcf669c30965827f089b57d81930d0f",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:moon_rock_05": {
+  "sha256": "f41052a54dd51d6c4e7c0b26556ea80798cf566bd9797c7c0529960b86cc0be2",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:moon_rock_06": {
+  "sha256": "8761f36dc8a800d326dcabb826a15b39d07aa8f3663ef4b591c79f8d2016e320",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:moon_rock_07": {
+  "sha256": "5aec6881f1c76cfd57a9c58c356bf2bf69c5acb80705246fc5df63dde9fc906e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:moonless_golf": {
+  "sha256": "4f597078024bd81429431e872d466d8808653ad62a8bc8c61d8052af7466c3aa",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:mountainside": {
+  "sha256": "73241a50748582e6a13b2462afbd57d18a1bae5ffef777b3119d064709604fcd",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:namaqualand_boulder_02": {
+  "sha256": "3c41b5946cd5b208673ec481a3969047665688b2fab1de99b57a7b4eedde099b",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:namaqualand_boulder_03": {
+  "sha256": "14560936aaad68da0c0fc549b54c67bba4cd573dfe5b07f92835b9ca044a0092",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:namaqualand_boulder_05": {
+  "sha256": "f8e5fd8fd981e889d621ba4e53170a52c47cd3053b8748ee7025ed1083f36a5f",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:namaqualand_cliff_01": {
+  "sha256": "cd225f3d1e088bd358fe5c426963d335eda9d8b78f084c555abf809b32b8cc85",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:old_gas_mask": {
+  "sha256": "8967edcb1ec88d367f573bf96e21a24433500bd5dac6408441f7306df73ed299",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:outdoor_table_chair_set_01": {
+  "sha256": "1b718deb56a9f07b260a5f95926fb7caa5fd27918cacca283414c840e46415f2",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:overhead_crane": {
+  "sha256": "a1ed11c117f76b5cc2cce7489feed3091d7120cdca78380c4ff65cf269e479e0",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:pine_tree_01": {
+  "sha256": "c81e8eebbda722313f07bed37b8b9156ce520f7fa95488d83a694d02fffdb469",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:plastic_crate_01": {
+  "sha256": "42556fc8e39e5834ebf474dff79d4c0524fd3074be6c86c0c6704a10be8b3756",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:plastic_monobloc_chair_01": {
+  "sha256": "899bf148139ab8d1718c25ec06112a652631f9476b5aaeeacb9eb1da9b7f1d3a",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:plastic_thermos": {
+  "sha256": "0b97530ae3e0ba3f5eddabd065fe554fe2634a5b97357c6b1e0f72774c5983d1",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:portable_searchlight": {
+  "sha256": "8c38799e55ce0c1627e0e82e99cb25ccf24feea2ac7db7681d38042ea8a1ac96",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:pot_enamel_01": {
+  "sha256": "ca60a8399463429cf23e04784334cbe344886e5c8747860ad9ad44c044e03dde",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:potted_plant_01": {
+  "sha256": "23b30294407684b02f14800d6685bd8938da5d2111e17753ac8dd3c37d8c88a0",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:projector_screen": {
+  "sha256": "ce979c8042956e0f33c5f551262f81ecd43d0e929ee2400a1a460febf800f144",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:propane_tank": {
+  "sha256": "b62862832ab6bfb3262563749b9196cf6dd2b011ca86a7ccb1b35f007e5685b5",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:rock_face_01": {
+  "sha256": "96c332c01d173a2431115f3bac29be101fba341e5500e2a08e384f4edd17299e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:rollershutter_door": {
+  "sha256": "913b2689f88f99cb75f8a6575e315ee90437e59976a2a3ce0b260d5636a14d30",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:round_wooden_table_01": {
+  "sha256": "dd09c1663b10d15a1fda12ba4f53743e8b8379b17254a78be22100d584738b48",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:rubber_duck_toy": {
+  "sha256": "dcf036297843dad2775841fc41208fae8c776066848d3f6e26efa42eb98d5016",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:seadogs_compass": {
+  "sha256": "eb43affaa88dcf40d47318d096f14b709d8ddc34bad46b67ed038b807e56df07",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:security_light": {
+  "sha256": "d82d2191df1e30a75c2f2ce07a8abefcd52b0e8eabc819e2ac854da0f16fba18",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:shanghai_bund": {
+  "sha256": "77276a6b67cbf09611efc46e55871eead34e1fc6fa107db412207b91cf74697e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:small_lpg_tank": {
+  "sha256": "fbe2e6c9c5f9f14d42c34b61f664decdb8a0e1c224776812d3a07a9175a98e05",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:small_wooden_table_01": {
+  "sha256": "2a33fb09785a9553c3cd4d0c5f8b874bb0fb9f26c8ef2613b65607524411f352",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:snowy_field": {
+  "sha256": "10dd39cab697dcb51f57e3e52f030e7d2a9b174bdc1c53523ff07ce3d1d8cb6f",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:standing_chalkboard_01": {
+  "sha256": "95e3a825067d6a96adf1e732ff088485bc8edc1f87e79f707c97a44702be0574",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:steel_frame_shelves_01": {
+  "sha256": "4eff8994825d654e337f8dc425e959ed6add7f4773188c87ba64402d9edd9842",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:street_lamp_01": {
+  "sha256": "5d0358ede168b5e04547780b99d8e6d651cbe644e468e67cb505019047cbd5c8",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:studio_small_09": {
+  "sha256": "e7cfda5f4e98e623db12b8bfd0184e048488e4855d9c83e2751fb44a32e80c45",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:sweet_potato": {
+  "sha256": "36a226b95a63b2e22711d75e17818f33f99a17e54737e5469a8c7d2a41896097",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:tea_set_01": {
+  "sha256": "479b93c5e5f121994a5582b329132c70c2076b2990673f9169721541e5c389a2",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:tool_cart": {
+  "sha256": "ba4290f62b37dc08d4f99da2b3c78d8cb584bd229e8805ce586ed3f3b5303759",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:trowel_01": {
+  "sha256": "8d392c5572a388067be6d4f87c17be4385a9ee9a740aa26fce057ace66cfac94",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:vintage_electric_kettle": {
+  "sha256": "c03d2ef0e9f46eb06a1ccef6ff78d7baf83e76808e31d7016505e3ee0a416859",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:vintage_grandfather_clock_01": {
+  "sha256": "5d3aa1d5daabe830aed603e448a8f14f3993ec8a1116e083c181420a4fe1573a",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:vintage_lighter": {
+  "sha256": "5c58998fde542177d501972b3389d5de91ddc581b2c4a5dcc0f0edcfa961b75c",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:vintage_radio_transceiver": {
+  "sha256": "556b668305968576b00d9f809070cb6b193b62d30c39e46b8c05cc34911757c3",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:vintage_spacecraft_instrument": {
+  "sha256": "2ba2b104710ea62a2e39815e86effd6f40a1bdd787902ed4f3dc91a0bea88f96",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:wall_clock": {
+  "sha256": "4e67385443e808bc709c054c1de5be1e83d4bf07eb0893884c301fec0bae8bc6",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:watering_can_metal_01": {
+  "sha256": "aaf3cdf52d64d1081fc7a9113a1ee91a0f8c9bcf569b5ac9927c713b65bbbd2e",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:wooden_bucket_01": {
+  "sha256": "f5338d760391b1f6183f09cbb3dfcb0d6b5d954d9a1d388e7debabce46fd999d",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "polyhaven:wooden_lantern_01": {
+  "sha256": "2380275a5c90bf3442c426f3363e826e6b1ceff12a7e65f83b03cc8fac70a099",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:bmng": {
+  "sha256": "85a24885616097b5e06532b7d8e30fa5d749a782e70ea55971dd8539a0899206",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:curiosity-clean": {
+  "sha256": "d48c61a9f2e6873ce4662706f49470edb4f040b7374750ab59f990b3ecc2a836",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:hubble-andromeda": {
+  "sha256": "303609ae6a414fdd3381bc5bb62ba06388782f9f28a82b77c0f9cd4ac72ab38a",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:hubble-con-cua": {
+  "sha256": "43b4ea82bbb50686697634e7cc212e06b0f501d26a9ce2ec5619504840ea4345",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:nasa-ldem": {
+  "sha256": "2b321ea17673ba091dbfe88b955f933fe0a1609adbf8e550f429e6456ceda094",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:paleodem": {
+  "sha256": "ab360184d8260a815ef5ed6b8b4e0abdbf99ef5ee8aa87dfd070af323ceb42da",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-2k_neptune": {
+  "sha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-2k_uranus": {
+  "sha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-4k_ceres_fictional": {
+  "sha256": "e4452a4f84830a30d7a9b8be1b59c5a568e0aae8ed6ba5ebb7be0c3f672e7553",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-4k_eris_fictional": {
+  "sha256": "682787869e69dfcf41ce5f4db2a9b54fb00bd7e28b97b7b61e6a0296956c1278",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-4k_haumea_fictional": {
+  "sha256": "1e039b82323030cda110eb21e47e38f46a4e9c46dc24eb545428eb0263c28292",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-4k_makemake_fictional": {
+  "sha256": "d94c950da2614aa643f88db24437d706c1e3975aa38f7943620141f14301625c",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-4k_venus_atmosphere": {
+  "sha256": "a14aeba3c6ad7a56f989bb32008dec548077aeded420495b34df98f2dc14ba91",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_earth_clouds": {
+  "sha256": "c792eca228989d36ebb45d3ea6ff1198be5e21a25d70d2fbcb2124ffd14ba7f5",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_earth_daymap": {
+  "sha256": "88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_earth_nightmap": {
+  "sha256": "9894e83a585a22c1c425e7ca4f987a9ba625bf08ecee45d3c9dcacae3c2ad5f7",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_earth_normal_map.tif": {
+  "sha256": "79d6dbbde340c653f435f5a012c026a9bed94bdcfd9714e77885f4cba046635a",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_earth_specular_map.tif": {
+  "sha256": "194e67ef7f14dd50b402a1a6f8c7ed55810e16515b95f7736091951efe8dc3fb",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_jupiter": {
+  "sha256": "0bd844bf20822c4e3e80882b077859833c0dac44c7e4e1e0cd63d1b1b6d43085",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_mars": {
+  "sha256": "4cc52149924abc6ae507d63032f994e1d42a55cb82c09e002d1a567ff66c23ee",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_mercury": {
+  "sha256": "5c8bd885ae3571c6ba2cd34b3446b9c6d767e314bf0ee8c1d5c147cadd388fc3",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_moon": {
+  "sha256": "d1875bcec83588ca25e4802e576f6bb9f88b39e1e403cb41ff55867419c54796",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_saturn": {
+  "sha256": "0d39a4a490c87c3edabe00a3881a29bb3418364178c79c534fe0986e97e09853",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_saturn_ring_alpha.png": {
+  "sha256": "f1f826933c9ff87d64ecf0518d6256b8ed990b003722794f67e96e3d2b876ae4",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_stars": {
+  "sha256": "80c2259d7d020f47e7d16d38a75a3ad932f32ab8b99b55be03f23e64bc970f62",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_stars_milky_way": {
+  "sha256": "1fd005ddd6d53364cc5106e0121b83fd3bca236b1503f6b51f5501d9d51eafaf",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_sun": {
+  "sha256": "f22b1cfb306ddce72a7e3b628668a0175b745038ce6268557cb2f7f1bdf98b9d",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:sss-8k_venus_surface": {
+  "sha256": "9bc21a50577ed8ac734cda91058724c7a741c19427aa276224ce349351432c5b",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:webb-cas-a": {
+  "sha256": "c04c09da08d922489d653097f55516cf94205878ca02dd6619369872842f3592",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:webb-cot-tru": {
+  "sha256": "e8dae0b77b5c8cbfd45a55e230d1d3ca766edf9a197a62a87e99f7b5116a2a49",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:webb-sau": {
+  "sha256": "746ccafe3569b816cd6e906f89d192b61faae187af38b805853af9d3da8d40b6",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ },
+ "url:webb-vach-nui": {
+  "sha256": "99771479d4d83f439c95792b54069e7fd368f416c021346b1aa85058b3ca4d79",
+  "so_tep": 1,
+  "tai_ngay": "2026-12-27"
+ }
+}

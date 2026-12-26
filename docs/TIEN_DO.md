@@ -2,6 +2,20 @@
 
 Ghi mục mới lên trên cùng. Mỗi mục: ngày, làm gì, bằng chứng, việc tiếp theo.
 
+## 27/12/2026: dựng xong 276 món, lấy giọng từ xalo2097
+
+- Tải mẫu miễn phí từ Kenney, Poly Haven, ambientCG, NASA, Solar System Scope, ESA, PaleoDEM. Danh sách `data/nguon-mau.json`, mã khóa `data/nguon-mau.khoa.json`.
+- Dựng khung vẽ `khung/` và 276 món `tai-san/`. Lệnh vẽ cả loạt báo `Xong 276 món, hỏng 0`. Ảnh: `docs/bang-anh/`.
+- Nguồn tính lại theo tệp thật sự mở: 144 món tự dựng, 101 lấy rồi sửa, 31 lấy sẵn (con số đoán trước đó là 57, 111, 108). Bộ Quaternius tải về nhưng cuối cùng không dùng.
+- Sửa một lỗi gốc: các vật liệu khác tham số dùng nhầm chung shader, làm biển động thành phẳng khi vẽ chung nhiều món.
+- Giọng: chép bộ `voice_director` và 25 giọng của xalo2097, thêm 14 vai cho kênh, viết `giong/doc.py`.
+- Chụp thêm giấy phép: kho 3D của NASA, PaleoDEM, Natural Earth, Be Vietnam Pro, OpenGameArt.
+- Chưa làm: 12 nhạc nền, 48 tiếng động, xem chuyển động liền mạch của từng món.
+
+**Chờ chủ kênh:** chọn giọng người kể trong 6 giọng thử; xem lại bản đồ Việt Nam (DH11).
+
+**Việc tiếp theo:** viết trọn kịch bản VT-011, chủ kênh duyệt lời, thu giọng, dựng thử một phút đầu.
+
 ## 27/12/2026: đếm lại tài sản, tính cả kho 3D bên ngoài
 
 - Bản trước chỉ tính đồ của NASA nên ghi nhầm 226 thứ là tự dựng. Đã soát thêm Kenney, Poly Haven, Quaternius, ambientCG, Sketchfab.

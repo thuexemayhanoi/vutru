@@ -160,5 +160,35 @@
   "chup_luc": "2026-12-27T01:59:31+07:00",
   "tep": "ambientcg.jpg",
   "sha256": "e9abbb449623b98e9fc76acd410d24fa781bcedc539dd84b7fcd78cb89fbec31"
+ },
+ "nasa-3d-resources": {
+  "trang": "https://github.com/nasa/NASA-3D-Resources",
+  "chup_luc": "2026-12-27T03:56:16+07:00",
+  "tep": "nasa-3d-resources.jpg",
+  "sha256": "c4cedb00b03c0c94ba63e462fc446047083ba57dd90faa4b88b2574f36ffa8e1"
+ },
+ "paleodem": {
+  "trang": "https://zenodo.org/records/5460860",
+  "chup_luc": "2026-12-27T03:56:24+07:00",
+  "tep": "paleodem.jpg",
+  "sha256": "4efbf7711639cb753d4e0e18c3ac00d5f06e19a8436ff2f400fb803c00c43dbe"
+ },
+ "natural-earth": {
+  "trang": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "chup_luc": "2026-12-27T03:56:35+07:00",
+  "tep": "natural-earth.jpg",
+  "sha256": "711d59b93ba471b5826761ddedab2d5edff457e9fbf5680b9ff9f38fef765466"
+ },
+ "be-vietnam-pro": {
+  "trang": "https://github.com/bettergui/BeVietnamPro",
+  "chup_luc": "2026-12-27T03:56:41+07:00",
+  "tep": "be-vietnam-pro.jpg",
+  "sha256": "5f6dba105274cd70e9cd43bba0baaef62076d88b095c5f55a60a753a050758ad"
+ },
+ "opengameart-quaternius": {
+  "trang": "https://opengameart.org/content/lowpoly-cars",
+  "chup_luc": "2026-12-27T03:57:02+07:00",
+  "tep": "opengameart-quaternius.jpg",
+  "sha256": "fe7ccc1e4ac8b1c7b6fd10e4a468c1071f3d0153a053b3b0cfa544718e9a4b2d"
  }
 }

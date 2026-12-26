@@ -1,0 +1,21 @@
+Lay tu https://zenodo.org/api/records/5460860 ngay 27/12/2026
+{
+ "title": "PALEOMAP Paleodigital Elevation Models (PaleoDEMS) for the Phanerozoic",
+ "doi": "10.5281/zenodo.5460860",
+ "publication_date": "2018-08-01",
+ "version": null,
+ "license": {
+  "id": "cc-by-4.0"
+ },
+ "creators": [
+  {
+   "name": "Scotese, Christopher R",
+   "affiliation": "Department of Earth & Planetary Sciences, Northwestern University"
+  },
+  {
+   "name": "Wright, Nicky M",
+   "affiliation": "Research School of Earth Sciences, Australian National University",
+   "orcid": "0000-0002-5600-3193"
+  }
+ ]
+}

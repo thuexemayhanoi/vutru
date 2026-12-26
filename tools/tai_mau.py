@@ -99,7 +99,10 @@ def oga(ma, tuy):
 
 
 def url(ma, tuy):
-    return [lay(tuy["url"], VE / tuy["tep"])]
+    z = lay(tuy["url"], VE / tuy["tep"])
+    if tuy.get("giai") and not (VE / tuy["giai"]).exists():
+        giai(z, VE / tuy["giai"])
+    return [z]
 
 
 def nasa3d(ma, tuy):

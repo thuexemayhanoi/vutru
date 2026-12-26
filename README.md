@@ -14,7 +14,9 @@ Kênh YouTube tiếng Việt về vũ trụ, làm hoàn toàn miễn phí. Kế 
 | [AGENTS.md](AGENTS.md) | Luật và cách làm cho mọi AI (Claude, Codex…). AI phải đọc tệp này đầu tiên |
 | [docs/CHU_DE.md](docs/CHU_DE.md) | 100 chủ đề: đoán gì, lật thế nào, kiến thức, chỗ gây cười, sườn 6 chương, nguồn hình |
 | [docs/KICH_BAN_MAU.md](docs/KICH_BAN_MAU.md) | Dàn ý 20 phút và đoạn mở mẫu của VT-011 để bắt chước giọng văn |
-| [docs/TAI_SAN.md](docs/TAI_SAN.md) | 336 tài sản dùng chung: thứ nào lấy sẵn, thứ nào lấy về sửa, thứ nào tự dựng, lấy ở kho nào, dùng cho video nào |
+| [docs/TAI_SAN.md](docs/TAI_SAN.md) | 336 tài sản dùng chung, có ảnh. 276 thứ để nhìn đã dựng, 60 thứ để nghe chưa làm |
+| [docs/CACH_DUNG.md](docs/CACH_DUNG.md) | Cài đặt, vẽ thử, gọi từng món trong cảnh phim, tốc độ, chỗ còn yếu |
+| [giong/](giong/README.md) | Giọng 14 vai và công cụ đọc nhiều vai |
 | [docs/KHO_HINH.md](docs/KHO_HINH.md) | Lấy video, ảnh, bản đồ hành tinh, âm thanh ở đâu và tải thế nào |
 | [docs/CONG_CU.md](docs/CONG_CU.md) | Công cụ và repo mã nguồn mở dùng để viết code |
 | [docs/GIAY_PHEP.md](docs/GIAY_PHEP.md) | Giấy phép từng nguồn, kèm ảnh chụp làm bằng chứng |
@@ -30,4 +32,6 @@ Mở repo này rồi nhắn một câu, ví dụ:
 
 ## Tình trạng
 
-Đã có luật, 100 chủ đề, kho hình, giấy phép, sườn 6 chương cho từng video và một dàn ý mẫu. **Chưa có code dựng phim, chưa có video nào.**
+Đã có luật, 100 chủ đề, giấy phép, sườn 6 chương cho từng video, một dàn ý mẫu, khung vẽ 3D, 276 món và giọng 14 vai. **Chưa có nhạc, tiếng động, chưa có video nào.**
+
+![Bối cảnh](docs/bang-anh/BC.jpg)

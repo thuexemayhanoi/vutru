@@ -88,7 +88,7 @@ export async function hoDen({ r = 0.5, dia = [3, 11], m1 = '#ffd9a0', m2 = '#ff6
      vec3 t=normalize(vec3(-p.z,0.,p.x))*-xo;float dop=pow(1.+dot(t,d)*-.62/sqrt(q*.35),3.);vec3 c=mix(b,a,pow(1.-x,2.2)*.9+.1*n);c=mix(c,vec3(1.,.96,.9),pow(1.-x,7.)*.8);return vec4(c*dop*(1.15*pow(1.-x,1.6)+.10)*k,clamp(al*1.5,0.,1.));}
     void main(){vec3 o=(im*vec4(cameraPosition,1.)).xyz/rs;vec3 d=normalize((im*vec4(vW,1.)).xyz/rs-o);float bb=dot(o,d);float cc=dot(o,o)-R*R;float h=bb*bb-cc;if(h<0.)discard;float t0=max(0.,-bb-sqrt(h));vec3 p=o+d*t0;vec3 d0=d;
      vec3 hh=cross(p,d);float h2=dot(hh,hh);vec3 col=vec3(0.);float al=0.;bool roi=false;float gn=9e9;
-     for(int i=0;i<${buoc};i++){float q=length(p);gn=min(gn,q);if(q<1.){roi=true;break;}if(q>R&&dot(p,d)>0.)break;float st=clamp((q-.9)*.16,.02,.75);st=min(st,max(.03,abs(p.y)*.55+.04));vec3 ac=-1.5*h2*p/pow(q,5.);vec3 dn=d+ac*st;vec3 pn=p+dn*st;
+     for(int i=0;i<${buoc};i++){float q=length(p);gn=min(gn,q);if(q<1.){roi=true;break;}if(q>R&&dot(p,d)>0.)break;float st=clamp((q-.9)*.16,.02,.75);if(da<R)st=min(st,max(.03,abs(p.y)*.55+.04));vec3 ac=-1.5*h2*p/pow(q,5.);vec3 dn=d+ac*st;vec3 pn=p+dn*st;
       if(p.y*pn.y<0.){float f=p.y/(p.y-pn.y);vec4 e=dia(mix(p,pn,f),normalize(dn));col+=(1.-al)*e.rgb*e.a;al+=(1.-al)*e.a;if(al>.985)break;}p=pn;d=dn;}
      vec3 df=normalize(d);float mep=1.-smoothstep(R*.55,R*.98,length(cross(o,d0)));vec3 nenC=roi?vec3(0.):troi(normalize(transpose(mat3(im))*mix(d0,df,1.)));nenC+=roi?vec3(0.):a*.35*exp(-pow((gn-1.5)*5.,2.))*k;col+=(1.-al)*nenC*(trong>.5&&!roi?0.:1.);float ap=trong>.5?(roi?1.:min(1.,max(al,max(col.r,max(col.g,col.b))))):max(al,mep);gl_FragColor=vec4(trong>.5?col/max(ap,.001):col,ap);${RA}}`,
   }));

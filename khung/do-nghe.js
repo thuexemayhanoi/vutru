@@ -12,6 +12,11 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import * as SkeletonUtils from 'three/addons/utils/SkeletonUtils.js';
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+// Vật liệu có đoạn GLSL riêng thì phải có chương trình riêng. three.js chỉ so chữ của hàm onBeforeCompile, không thấy tham số đã nướng vào GLSL,
+// nên hai mặt nước khác độ sóng từng dùng nhầm chung một chương trình.
+const KHONG_SUA = THREE.Material.prototype.onBeforeCompile;
+THREE.Material.prototype.customProgramCacheKey = function () { return this.onBeforeCompile === KHONG_SUA ? '' : 'rieng' + this.id; };
+
 export { THREE, SkeletonUtils, mergeVertices, RoundedBoxGeometry };
 
 export const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);

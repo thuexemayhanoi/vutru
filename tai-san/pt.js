@@ -49,7 +49,9 @@ export default {
   PT14: N('Magellan/Magellan', { dai: 3.2 }),
   PT15: N('Parker Solar Probe/Parker Solar Probe', { dai: 2.7 }, { z: 4.4 }),
   PT16: TAU(async () => { const o = await stl('/tai-ve/nasa-3d/3D Printing/Double Asteroid Redirection Test (DART)/Double Asteroid Redirection Test (DART).stl', vl('#b8a070', { metalness: 0.6, roughness: 0.4 })); return chuan(o, { dai: 4.4, san: false }); }, { y: 1.8 }),
-  PT17: N('Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)', { dai: 4 }),
+  PT17: TAU(async () => { // tệp gốc chỉ có một màu trắng: tô theo vị trí, cánh pin xanh, thân bọc vàng, chảo trắng
+    const g = await nasa('Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)', { dai: 4, san: false }), qx = { value: new THREE.Vector2() }; g.traverse((o) => { if (!o.isMesh) return; const p = o.geometry.attributes.position, a = []; for (let i = 0; i < p.count; i += 7) a.push(p.getX(i)); a.sort((x, y) => x - y); qx.value.set(a[a.length >> 1], a[a.length - 1] - a[0]); });
+    const m = new THREE.MeshPhysicalMaterial({ color: '#ffffff', side: THREE.DoubleSide, metalness: 0.45, roughness: 0.38 }); m.onBeforeCompile = (s) => { s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying float vQ;uniform vec2 qx;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvQ=(position.x-qx.x)/qx.y;'); s.uniforms.qx = qx; s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vQ;').replace('#include <color_fragment>', '#include <color_fragment>\ndiffuseColor.rgb=mix(vec3(.50,.33,.09),vec3(.030,.055,.17),step(.105,abs(vQ)));'); }; g.traverse((o) => { if (o.isMesh) o.material = m; }); return g; }),
   PT18: N('James Webb Space Telescope (A)/James Webb Space Telescope (A)', { dai: 3.2 }, { y: 0.7, bd: 2.3 }),
   PT19: N('Hubble Space Telescope (A)/Hubble Space Telescope (A)', { dai: 2.7 }, { z: 5.6 }),
   PT20: N('Chandra X-ray Observatory/Chandra X-ray Observatory', { dai: 3.8 }),

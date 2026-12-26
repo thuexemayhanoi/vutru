@@ -1,0 +1,563 @@
+{
+ "ghi_chu": "Giọng gốc là giọng có sẵn của VieNeu-TTS v3 Turbo (Apache-2.0). Bảng xalo2097 chép từ repo thuexemayhanoi/xalo2097 @ c88ba68 theo yêu cầu của chủ kênh ngày 27/12/2026. Không đọc tên giọng trong lời phim.",
+ "nguoi_ke": null,
+ "nguoi_ke_dang_chon": [
+  "Adam bựa",
+  "Thiện Minh",
+  "Phạm Tuyên",
+  "Thái Sơn",
+  "Trúc Ly",
+  "Ngọc Huyền"
+ ],
+ "vai": {
+  "CHÚ BẢY": {
+   "giong_goc": "Thiền Tâm Đức",
+   "nhip": 1.0,
+   "ban_am": -0.4,
+   "co_thanh_quan": 0.98,
+   "hoi": 0,
+   "khan": 0.14,
+   "rung": 0.02,
+   "ta": "NV01, bán trà đá, tỉnh bơ"
+  },
+  "CÔ BÁN THỊT": {
+   "giong_goc": "Đoan Trang",
+   "nhip": 1.08,
+   "ban_am": -0.8,
+   "co_thanh_quan": 0.98,
+   "hoi": 0,
+   "khan": 0.05,
+   "rung": 0,
+   "ta": "NV02, to mồm, vui"
+  },
+  "BÀ NGOẠI": {
+   "giong_goc": "Ngọc Linh",
+   "nhip": 0.9,
+   "ban_am": -1.7,
+   "co_thanh_quan": 0.955,
+   "hoi": 0.08,
+   "khan": 0.1,
+   "rung": 0.09,
+   "ta": "NV03, chậm, ấm"
+  },
+  "SHIPPER": {
+   "giong_goc": "Hải Đăng",
+   "nhip": 1.1,
+   "ban_am": 0.6,
+   "co_thanh_quan": 1.03,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0,
+   "ta": "NV04, nhanh, lễ phép"
+  },
+  "EM BÉ": {
+   "giong_goc": "Quỳnh Anh",
+   "nhip": 1.04,
+   "ban_am": 2.6,
+   "co_thanh_quan": 1.13,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0,
+   "ta": "NV05, học sinh hay hỏi"
+  },
+  "KỸ SƯ ĐIÊN": {
+   "giong_goc": "Xuân Vĩnh",
+   "nhip": 1.0,
+   "ban_am": 1.2,
+   "co_thanh_quan": 1.02,
+   "hoi": 0,
+   "khan": 0.04,
+   "rung": 0,
+   "ta": "NV06, cao, gấp"
+  },
+  "PHI HÀNH GIA": {
+   "giong_goc": "Minh Đức",
+   "nhip": 1.0,
+   "ban_am": 0,
+   "co_thanh_quan": 1.0,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0,
+   "kieu": "bo_dam",
+   "ta": "NV07, nghe qua bộ đàm"
+  },
+  "LÍNH CỨU HỎA": {
+   "giong_goc": "Quang Sơn",
+   "nhip": 0.98,
+   "ban_am": -0.6,
+   "co_thanh_quan": 0.97,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0,
+   "ta": "NV10, giọng miền Trung"
+  },
+  "NÔNG DÂN": {
+   "giong_goc": "Đức Trí",
+   "nhip": 0.94,
+   "ban_am": -0.5,
+   "co_thanh_quan": 0.97,
+   "hoi": 0.03,
+   "khan": 0.08,
+   "rung": 0.06,
+   "ta": "NV11, giọng miền Nam"
+  },
+  "NGƯỜI DẪN HỌP BÁO": {
+   "giong_goc": "Mai Anh",
+   "nhip": 1.02,
+   "ban_am": 0,
+   "co_thanh_quan": 1.0,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0,
+   "ta": "NV12, nghiêm trang như thời sự"
+  },
+  "ÔNG CHIÊM TINH": {
+   "giong_goc": "Thanh Bình",
+   "nhip": 1.0,
+   "ban_am": -0.8,
+   "co_thanh_quan": 0.96,
+   "hoi": 0,
+   "khan": 0.05,
+   "rung": 0.05,
+   "ta": "NV14, úp mở"
+  },
+  "NGƯỜI NGOÀI HÀNH TINH": {
+   "giong_goc": "Quốc Tuấn",
+   "nhip": 1.0,
+   "ban_am": 1.6,
+   "co_thanh_quan": 1.12,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0,
+   "kieu": "nguoi_la",
+   "ta": "NV15 tới NV18, có tiếng vang kim loại"
+  },
+  "KHỦNG LONG": {
+   "giong_goc": "Adam",
+   "nhip": 0.86,
+   "ban_am": -3.4,
+   "co_thanh_quan": 0.84,
+   "hoi": 0,
+   "khan": 0.16,
+   "rung": 0,
+   "ta": "NV19, trầm, tủi thân"
+  },
+  "MẶT TRỜI": {
+   "giong_goc": "Phạm Tuyên",
+   "nhip": 0.94,
+   "ban_am": -2.0,
+   "co_thanh_quan": 0.9,
+   "hoi": 0,
+   "khan": 0.03,
+   "rung": 0,
+   "ta": "quan tòa ở BC41"
+  }
+ },
+ "cam_xuc": {
+  "bình tĩnh": {
+   "nhip": 1.0,
+   "ban_am": 0,
+   "them_db": 0,
+   "hoi": 0,
+   "rung": 0,
+   "khan": 0
+  },
+  "căng thẳng": {
+   "nhip": 1.09,
+   "ban_am": 0.9,
+   "them_db": 1.5,
+   "hoi": 0,
+   "rung": 0,
+   "khan": 0.06
+  },
+  "quyết đoán": {
+   "nhip": 1.0,
+   "ban_am": -0.2,
+   "them_db": 1.0,
+   "hoi": 0,
+   "rung": 0,
+   "khan": 0.03
+  },
+  "mệt mỏi": {
+   "nhip": 0.92,
+   "ban_am": -0.6,
+   "them_db": -1.8,
+   "hoi": 0.16,
+   "rung": 0,
+   "khan": 0.05
+  },
+  "buồn": {
+   "nhip": 0.92,
+   "ban_am": -0.4,
+   "them_db": -1.8,
+   "hoi": 0.14,
+   "rung": 0.03,
+   "khan": 0
+  },
+  "ấm áp": {
+   "nhip": 0.97,
+   "ban_am": 0.4,
+   "them_db": -0.5,
+   "hoi": 0.05,
+   "rung": 0,
+   "khan": 0
+  },
+  "vui": {
+   "nhip": 1.04,
+   "ban_am": 0.9,
+   "them_db": 0.5,
+   "hoi": 0,
+   "rung": 0,
+   "khan": 0
+  },
+  "lạnh lùng": {
+   "nhip": 0.93,
+   "ban_am": -0.5,
+   "them_db": -0.5,
+   "hoi": 0,
+   "rung": 0,
+   "khan": 0
+  },
+  "đe dọa": {
+   "nhip": 0.9,
+   "ban_am": -0.9,
+   "them_db": -0.3,
+   "hoi": 0.04,
+   "rung": 0,
+   "khan": 0.06
+  },
+  "giận dữ": {
+   "nhip": 1.07,
+   "ban_am": 1.3,
+   "them_db": 2.0,
+   "hoi": 0,
+   "rung": 0,
+   "khan": 0.16
+  },
+  "sợ hãi": {
+   "nhip": 1.05,
+   "ban_am": 0.9,
+   "them_db": -1.2,
+   "hoi": 0.18,
+   "rung": 0.12,
+   "khan": 0
+  },
+  "lo lắng": {
+   "nhip": 1.06,
+   "ban_am": 0.7,
+   "them_db": -0.5,
+   "hoi": 0.06,
+   "rung": 0.06,
+   "khan": 0
+  },
+  "mỉa mai": {
+   "nhip": 0.94,
+   "ban_am": 0.3,
+   "them_db": 0,
+   "hoi": 0,
+   "rung": 0,
+   "khan": 0
+  },
+  "bí ẩn": {
+   "nhip": 0.9,
+   "ban_am": -0.3,
+   "them_db": -2.0,
+   "hoi": 0.12,
+   "rung": 0,
+   "khan": 0
+  },
+  "tò mò": {
+   "nhip": 1.0,
+   "ban_am": 0.8,
+   "them_db": 0,
+   "hoi": 0,
+   "rung": 0,
+   "khan": 0
+  },
+  "yếu ớt": {
+   "nhip": 0.86,
+   "ban_am": -0.3,
+   "them_db": -3.5,
+   "hoi": 0.3,
+   "rung": 0.05,
+   "khan": 0
+  }
+ },
+ "xalo2097": [
+  {
+   "ma": "GIONG-001",
+   "nhan_vat": "Khải",
+   "giong_goc": "Thiện Minh",
+   "nhip": 0.98,
+   "ban_am": -0.2,
+   "co_thanh_quan": 1.0,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-002",
+   "nhan_vat": "An",
+   "giong_goc": "Ngọc Huyền",
+   "nhip": 1.05,
+   "ban_am": 0.2,
+   "co_thanh_quan": 1.01,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-003",
+   "nhan_vat": "Ông Bảy",
+   "giong_goc": "Thiền Tâm Đức",
+   "nhip": 0.92,
+   "ban_am": -0.6,
+   "co_thanh_quan": 0.97,
+   "hoi": 0.03,
+   "khan": 0.2,
+   "rung": 0.04
+  },
+  {
+   "ma": "GIONG-004",
+   "nhan_vat": "Linh",
+   "giong_goc": "Ngọc Linh",
+   "nhip": 0.97,
+   "ban_am": 0.2,
+   "co_thanh_quan": 1.01,
+   "hoi": 0.14,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-005",
+   "nhan_vat": "Trâu Sắt",
+   "giong_goc": "Xuân Vĩnh",
+   "nhip": 0.92,
+   "ban_am": -2.4,
+   "co_thanh_quan": 0.87,
+   "hoi": 0,
+   "khan": 0.03,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-006",
+   "nhan_vat": "Điều Phối",
+   "giong_goc": "Minh Đức",
+   "nhip": 1.0,
+   "ban_am": -0.2,
+   "co_thanh_quan": 1.0,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-007",
+   "nhan_vat": "Thầy Lâm",
+   "giong_goc": "Đức Trí",
+   "nhip": 0.88,
+   "ban_am": -0.5,
+   "co_thanh_quan": 0.97,
+   "hoi": 0.05,
+   "khan": 0.08,
+   "rung": 0.14
+  },
+  {
+   "ma": "GIONG-008",
+   "nhan_vat": "Người gác đèo",
+   "giong_goc": "Quang Sơn",
+   "nhip": 0.95,
+   "ban_am": -0.9,
+   "co_thanh_quan": 0.96,
+   "hoi": 0.02,
+   "khan": 0.12,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-009",
+   "nhan_vat": "Kỹ sư ngủ đông",
+   "giong_goc": "Thục Đoan",
+   "nhip": 0.96,
+   "ban_am": -0.2,
+   "co_thanh_quan": 1.0,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-010",
+   "nhan_vat": "Cha của Khải",
+   "giong_goc": "Thiện Minh",
+   "nhip": 0.98,
+   "ban_am": 0.5,
+   "co_thanh_quan": 1.03,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-011",
+   "nhan_vat": "Vị khách bí ẩn",
+   "giong_goc": "Thanh Bình",
+   "nhip": 0.94,
+   "ban_am": 0.2,
+   "co_thanh_quan": 0.99,
+   "hoi": 0.08,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-012",
+   "nhan_vat": "Trưởng băng thu phí",
+   "giong_goc": "Minh Triết",
+   "nhip": 0.97,
+   "ban_am": -1.0,
+   "co_thanh_quan": 0.95,
+   "hoi": 0,
+   "khan": 0.05,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-013",
+   "nhan_vat": "Trưởng làng",
+   "giong_goc": "Kim Thanh",
+   "nhip": 0.95,
+   "ban_am": -1.4,
+   "co_thanh_quan": 0.95,
+   "hoi": 0,
+   "khan": 0.12,
+   "rung": 0.02
+  },
+  {
+   "ma": "GIONG-014",
+   "nhan_vat": "Bác sĩ đoàn",
+   "giong_goc": "Mai Anh",
+   "nhip": 0.98,
+   "ban_am": 0,
+   "co_thanh_quan": 1.0,
+   "hoi": 0.02,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-015",
+   "nhan_vat": "Nữ tài xế xe số 7",
+   "giong_goc": "Đoan Trang",
+   "nhip": 1.06,
+   "ban_am": -1.6,
+   "co_thanh_quan": 0.97,
+   "hoi": 0,
+   "khan": 0.06,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-016",
+   "nhan_vat": "Tài xế xe số 9",
+   "giong_goc": "Hải Đăng",
+   "nhip": 1.06,
+   "ban_am": 1.1,
+   "co_thanh_quan": 1.05,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-017",
+   "nhan_vat": "Con gái Robot Số 0",
+   "giong_goc": "Trúc Ly",
+   "nhip": 0.95,
+   "ban_am": 0.1,
+   "co_thanh_quan": 1.02,
+   "hoi": 0.06,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-018",
+   "nhan_vat": "Thị trưởng thị trấn",
+   "giong_goc": "Thái Sơn",
+   "nhip": 0.93,
+   "ban_am": -0.8,
+   "co_thanh_quan": 0.97,
+   "hoi": 0.07,
+   "khan": 0.06,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-019",
+   "nhan_vat": "Robot Số 0",
+   "giong_goc": "Quốc Tuấn",
+   "nhip": 0.92,
+   "ban_am": -1.2,
+   "co_thanh_quan": 0.94,
+   "hoi": 0,
+   "khan": 0.05,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-020",
+   "nhan_vat": "Thống chế Drovik",
+   "giong_goc": "Adam",
+   "nhip": 0.86,
+   "ban_am": -3.2,
+   "co_thanh_quan": 0.85,
+   "hoi": 0,
+   "khan": 0.1,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-021",
+   "nhan_vat": "Thủ lĩnh Mặt Trăng",
+   "giong_goc": "Thùy Dung",
+   "nhip": 0.96,
+   "ban_am": -1.6,
+   "co_thanh_quan": 0.94,
+   "hoi": 0,
+   "khan": 0.12,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-022",
+   "nhan_vat": "Robot trẻ em",
+   "giong_goc": "Quỳnh Anh",
+   "nhip": 0.97,
+   "ban_am": 0,
+   "co_thanh_quan": 1.0,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-023",
+   "nhan_vat": "Người hàng xóm",
+   "giong_goc": "Hải Đăng",
+   "nhip": 1.03,
+   "ban_am": -0.8,
+   "co_thanh_quan": 0.975,
+   "hoi": 0,
+   "khan": 0,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-024",
+   "nhan_vat": "Người đòi đuổi bớt người",
+   "giong_goc": "Xuân Vĩnh",
+   "nhip": 1.05,
+   "ban_am": 0.4,
+   "co_thanh_quan": 1.01,
+   "hoi": 0,
+   "khan": 0.02,
+   "rung": 0
+  },
+  {
+   "ma": "GIONG-025",
+   "nhan_vat": "Chỉ huy Đội Đất",
+   "giong_goc": "Quốc Tuấn",
+   "nhip": 0.95,
+   "ban_am": -1.5,
+   "co_thanh_quan": 0.945,
+   "hoi": 0,
+   "khan": 0.1,
+   "rung": 0
+  }
+ ]
+}

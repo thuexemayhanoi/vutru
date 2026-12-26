@@ -75,7 +75,9 @@ Bài mẫu: `docs/KICH_BAN_MAU.md`.
 ## 4. Hình và âm thanh
 
 - **Ba nguồn hình, theo thứ tự ưu tiên:** cảnh thật của NASA và các đài thiên văn; hình 3D từ bản đồ hành tinh thật và mẫu miễn phí; ảnh AI cho cảnh không ai quay được.
-- **Tìm mẫu miễn phí trước, tự dựng sau.** Cột Nguồn trong `docs/TAI_SAN.md` ghi sẵn mẫu đã thấy. Chỉ tự dựng khi các kho trong `docs/KHO_HINH.md` không có mẫu hợp.
+- **Xem kho mình trước.** 276 món đã dựng, ảnh ở `docs/bang-anh/`, cách gọi ở `docs/CACH_DUNG.md`. Thiếu thì tìm mẫu miễn phí trong `docs/KHO_HINH.md`, không có nữa mới tự dựng. Dựng xong thì thêm vào `tai-san/` và `data/tai-san.json`.
+- **Phim có Trái Đất** phải ghi nguồn Solar System Scope (CC BY 4.0) và PaleoDEM của Scotese và Wright (CC BY 4.0). Món nào dùng tệp nào xem `data/tep-tung-mon.json`.
+- **Nhân vật và sinh vật phải là của mình.** Dựng xong mà thấy giống nhân vật, linh vật của hãng nào thì sửa.
 - **Tắt tiếng gốc của video NASA.** Một số video có nhạc mua bản quyền, chỉ phần hình là dùng tự do.
 - **Cắt bỏ logo NASA, miếng vá nhiệm vụ và người nhận ra được**.
 - **ESA/Webb, ESA/Hubble và ESO:** nguồn phải hiện *trong video*, chữ trên hình hoặc bảng nguồn ở cuối. Chỉ ghi trong mô tả là không đủ.
@@ -93,7 +95,7 @@ Làm từng video một. Mỗi video một thư mục `video/VT-0xx/`.
 | 2 | Tính lại các con số tự tính bằng code, ghi rõ giả định | `tinh.py` nếu có |
 | 3 | Viết kịch bản đủ 6 chương theo khung ở mục 3 | `kich-ban.md` |
 | 4 | **Đưa chủ kênh duyệt lời** trước khi thu giọng | |
-| 5 | Thu giọng, dùng nhận dạng giọng nói soát lại từng câu | `loi.json` |
+| 5 | Thu giọng bằng `giong/doc.py`, dùng nhận dạng giọng nói soát lại từng câu | `loi.json` |
 | 6 | Vẽ thử vài khung hình lớn nhất, xem tận mắt rồi mới dựng cả phim | |
 | 7 | Dựng hình, phụ đề, nhạc, tiếng động | code của video |
 | 8 | Kiểm tra theo mục 6 | `kiem-tra.md` |
@@ -153,6 +155,11 @@ ffmpeg -hide_banner -i video.mp4 -af loudnorm=print_format=summary -f null - 2>&
 | `data/chu-de.json` | Nguồn gốc của 100 chủ đề. Sửa ở đây |
 | `data/giay-phep.json` | Nguồn gốc của bảng giấy phép. Sửa ở đây |
 | `data/tai-san.json` | Nguồn gốc của danh sách tài sản. Dựng xong thứ gì thì đổi `trang_thai` thành `đã có` và ghi đường dẫn |
+| `docs/CACH_DUNG.md` | Cài máy mới, vẽ thử, gọi 276 món trong cảnh, tốc độ vẽ, chỗ còn yếu |
+| `khung/`, `tai-san/` | Khung vẽ và 276 món |
+| `giong/` | Giọng 14 vai, 25 giọng từ xalo2097, công cụ đọc |
+| `data/nguon-mau.json` | Danh sách mẫu tải về, `tools/tai_mau.py` tải |
+| `data/tep-tung-mon.json` | Từng món mở những tệp nào. Thêm hay sửa món thì chạy lại `node khung/ve.mjs TT MC TR DV PT NV BC HU DH --nguon data/tep-tung-mon.json` |
 | `tools/tao_tai_lieu.py` | Sinh lại `docs/CHU_DE.md`, `docs/GIAY_PHEP.md` và `docs/TAI_SAN.md` từ các tệp JSON |
 | `tools/chup_giay_phep.py` | Chụp trang giấy phép, có ghi địa chỉ và giờ chụp |
 | `docs/giay-phep/` | Ảnh chụp và văn bản giấy phép. Không xóa, vì đây là bằng chứng |
@@ -161,8 +168,8 @@ Không sửa tay ba tệp `docs/CHU_DE.md`, `docs/GIAY_PHEP.md` và `docs/TAI_SA
 
 ## 8. Tình trạng (27/12/2026)
 
-- Đã có: luật, 100 chủ đề, kho hình đã thử tải, bảng giấy phép, sườn 6 chương cho cả 100 video, dàn ý mẫu VT-011.
-- **Chưa có:** code dựng phim, giọng đọc đã duyệt, video nào.
+- Đã có: luật, 100 chủ đề, bảng giấy phép, sườn 6 chương cho cả 100 video, dàn ý mẫu VT-011, khung vẽ 3D, 276 món để nhìn, giọng 14 vai.
+- **Chưa có:** 60 thứ để nghe (12 nhạc nền, 48 tiếng động), giọng người kể đã duyệt, code ghép cảnh thành phim, video nào.
 - Một số con số trong danh sách được tính lại ngày 27/12/2026 (VT-011, 012, 022, 023, 031, 035, 036, 039, 040, 059, 093, 095). Phần còn lại lấy từ báo cáo nghiên cứu và **chưa mở lại từng nguồn**. Các ý trong sườn 6 chương cũng chưa tra.
 
 ## 9. Chờ chủ kênh chốt

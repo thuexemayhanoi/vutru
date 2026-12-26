@@ -121,9 +121,10 @@ ra = [
     "- **Lấy sẵn:** tải về dùng luôn, chỉ chỉnh cỡ và ánh sáng.",
     "- **Lấy rồi sửa:** có mẫu gốc miễn phí, phải đổi màu, ghép thêm hoặc sửa hình.",
     "- **Tự dựng:** không thấy mẫu hợp, hoặc bản chất là code.",
-    "- **QAL** là giấy phép riêng của Quaternius: dùng trong phim kiếm tiền được, không cần ghi nguồn, nhưng cấm phát lại tệp mẫu.",
     "",
-    "Cột Nguồn là mẫu đã thấy tên trong kho ngày 27/12/2026. Chưa tải và chưa xem kỹ từng mẫu, nên có mẫu sẽ phải đổi. Giấy phép: [GIAY_PHEP.md](GIAY_PHEP.md).",
+    f"**Đã có {sum(a['trang_thai'] == 'đã có' for a in ts)} trên {len(ts)}.** Cột Nguồn ghi theo tệp mà từng món thật sự mở khi vẽ (`data/tep-tung-mon.json`). HDRI và ambientCG là ánh sáng và bề mặt, đều CC0. Giấy phép: [GIAY_PHEP.md](GIAY_PHEP.md).",
+    "",
+    "Mỗi nhóm nằm trong một tệp `tai-san/<mã nhóm viết thường>.js`. Cách gọi: [CACH_DUNG.md](CACH_DUNG.md).",
     "",
     "Con số này đếm từ sườn 6 chương, chưa phải từ kịch bản trọn vẹn, nên sẽ thay đổi. Viết xong kịch bản nào thì soát lại danh sách cho video đó.",
     "",
@@ -173,7 +174,8 @@ ra += [
     "Đề tài Tết và đời thường hầu như không có cảnh NASA, nên phải thêm cảnh 3D và ảnh.",
 ]
 for n in t["nhom"]:
-    ra += ["", f"## {n['ma']}: {n['ten']}", "", "| Mã | Tên | Cách có | Nguồn | Dùng cho | Trạng thái |", "|---|---|---|---|---|---|"]
+    anh = GOC / f"docs/bang-anh/{n['ma']}.jpg"
+    ra += ["", f"## {n['ma']}: {n['ten']}", ""] + ([f"![{n['ten']}](bang-anh/{n['ma']}.jpg)", ""] if anh.exists() else []) + ["| Mã | Tên | Cách có | Nguồn | Dùng cho | Trạng thái |", "|---|---|---|---|---|---|"]
     for a in ts:
         if a["nhom"] == n["ma"]:
             v = "tất cả video" if a["dung_chung"] else f"{len(a['video'])} video: " + ", ".join(x[3:] for x in a["video"])

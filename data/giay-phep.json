@@ -152,6 +152,56 @@
    "luu_y": ""
   },
   {
+   "ma": "nasa-3d-resources",
+   "ten": "NASA 3D Resources: tàu, xe, tiểu hành tinh",
+   "nhom": "hình",
+   "trang": "https://github.com/nasa/NASA-3D-Resources",
+   "giay_phep": "Trang kho ghi miễn phí, không bản quyền; vẫn theo quy định dùng hình của NASA",
+   "kiem_tien": "được",
+   "ghi_nguon": "Mẫu 3D: NASA",
+   "luu_y": "Vài mẫu có logo hay chữ NASA, USA trên thân: che hoặc quay góc khác. Mẫu có tên người góp trong README của kho"
+  },
+  {
+   "ma": "paleodem",
+   "ten": "PaleoDEM: bản đồ độ cao Trái Đất hôm nay và thời cổ",
+   "nhom": "hình",
+   "trang": "https://zenodo.org/records/5460860",
+   "giay_phep": "CC BY 4.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Scotese, C.R. và Wright, N.M. (2018), PALEOMAP Paleodigital Elevation Models, Zenodo 5460860, CC BY 4.0, đã tô màu lại",
+   "luu_y": "Mọi cảnh có quả địa cầu của mình đều dùng bản đồ này để làm núi nổi, nên phim nào có Trái Đất cũng phải ghi. Màu lục địa cổ là phỏng đoán"
+  },
+  {
+   "ma": "natural-earth",
+   "ten": "Natural Earth: đường bờ biển, ranh giới",
+   "nhom": "hình",
+   "trang": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "giay_phep": "Phạm vi công cộng",
+   "kiem_tien": "được",
+   "ghi_nguon": "Không bắt buộc. Nên ghi: Made with Natural Earth",
+   "luu_y": "Chỉ lấy đất liền và đảo gần bờ của Việt Nam. Hoàng Sa, Trường Sa tự đặt theo tọa độ, xem data/ban-do-viet-nam.json. Chủ kênh phải xem lại bản đồ trước khi đăng"
+  },
+  {
+   "ma": "be-vietnam-pro",
+   "ten": "Be Vietnam Pro: phông chữ",
+   "nhom": "hình",
+   "trang": "https://github.com/bettergui/BeVietnamPro",
+   "giay_phep": "SIL Open Font License 1.1",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "Tệp phông và giấy phép nằm trong khung/phong-chu/"
+  },
+  {
+   "ma": "opengameart-quaternius",
+   "ten": "OpenGameArt: các bộ Quaternius tự đăng (CC0)",
+   "nhom": "hình",
+   "trang": "https://opengameart.org/content/lowpoly-cars",
+   "giay_phep": "CC0, ghi trên từng trang bộ mẫu",
+   "kiem_tien": "được",
+   "ghi_nguon": "Không bắt buộc",
+   "luu_y": "Đã tải để dự phòng, chưa món nào trong 276 món dùng tới"
+  },
+  {
    "ma": "cc-by-4",
    "ten": "Giấy phép CC BY 4.0 là gì",
    "nhom": "hình",

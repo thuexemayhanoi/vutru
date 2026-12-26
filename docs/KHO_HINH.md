@@ -75,6 +75,8 @@ Có Mặt Trời, tám hành tinh, Mặt Trăng, mây Trái Đất, vành đai S
 
 ## 4. Mẫu 3D tàu vũ trụ: NASA 3D Resources
 
+Tải cả kho nhanh nhất qua GitHub: <https://github.com/nasa/NASA-3D-Resources>. `tools/tai_mau.py nasa3d` chỉ lấy những mẫu mình dùng.
+
 Trang: <https://science.nasa.gov/3d-resources/>. Đã thấy trang của ISS, Saturn V, tàu đáp Apollo, Voyager, Cassini-Huygens, Rosetta, Dragonfly, Ingenuity, Perseverance, Curiosity, Juno, Galileo, New Horizons, Magellan, Parker, DART, MAVEN, Webb, Hubble, Chandra, SOHO, chảo 70 m, bộ đồ phi hành gia. Chưa thấy Europa Clipper.
 
 Đã thử tải được ngày 27/12/2026: `ingenuity-mars-helicopter` và `apollo-lunar-module` (tệp GLB), `cassini`, `voyager` và `dragonfly` (tệp in 3D, phải tự tô màu). Mẫu nào có logo NASA thì xóa logo trước khi dùng.

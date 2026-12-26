@@ -1,0 +1,15 @@
+// Câu thử cho từng vai. Nghe xong thì chỉnh số trong giong.json.
+NGƯỜI DẪN HỌP BÁO: Mời quý vị bình tĩnh. Mặt Trăng chỉ đang rơi thôi ạ.
+CHÚ BẢY: Trà đá năm nghìn. Trái Đất đi đâu thì đi, trả tiền bàn số ba cho chú đã.
+CÔ BÁN THỊT {vui}: Lên Mặt Trăng thịt nhẹ đi sáu lần, mà giá vẫn thế nha em!
+BÀ NGOẠI {ấm áp}: Mặc áo vào con, ngoài kia âm hai trăm bảy mươi độ đấy.
+SHIPPER {vui}: Anh ơi, em tới cổng Sao Hỏa rồi, anh ra lấy hàng giúp em!
+EM BÉ {tò mò}: Cô ơi, sao Mặt Trăng không rơi xuống đầu mình ạ?
+KỸ SƯ ĐIÊN {căng thẳng}: Bổ đôi Trái Đất à? Được chứ! Đưa tôi cái cưa to nhất!
+PHI HÀNH GIA: Hà Nội nghe rõ trả lời. Ở đây không có trà đá.
+LÍNH CỨU HỎA {quyết đoán}: Dập Mặt Trời hả? Xe tôi chỉ chở được năm khối nước thôi.
+NÔNG DÂN {lo lắng}: Một ngày mà dài có mười tiếng thì cấy sao cho kịp.
+ÔNG CHIÊM TINH {bí ẩn}: Thầy thấy trong quẻ có một hành tinh. Nó nặng lắm.
+NGƯỜI NGOÀI HÀNH TINH: Người Trái Đất kỳ lạ. Uống nước mà phải bỏ thêm đá.
+KHỦNG LONG {buồn}: Sáu mươi sáu triệu năm rồi, vẫn chưa ai xin lỗi chúng tôi.
+MẶT TRỜI {lạnh lùng}: Trật tự! Tòa tuyên bố giải tán, vì ta sắp nguội.

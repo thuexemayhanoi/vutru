@@ -11,6 +11,7 @@ document.body.append(r.domElement);
 let hien = null;
 
 window.nap = async (ma, w = 960, h = 540) => {
+  await Promise.all([800, 600].map((d) => document.fonts.load(`${d} 40px "Be Vietnam Pro"`, 'Ệ')));
   const n = ma.slice(0, 2);
   const m = (await import(`/tai-san/${n.toLowerCase()}.js`)).default[ma];
   if (!m) throw new Error('chưa có ' + ma);
@@ -52,5 +53,5 @@ window.ve = async (t, q = 0.92, dinhdang = 'image/jpeg') => {
   return r.domElement.toDataURL(dinhdang, q);
 };
 window.datMay = ([x, y, z, a, b, c, f]) => { const m = hien.cam; m.position.set(x, y, z); m.fov = f || m.fov; m.updateProjectionMatrix(); m.lookAt(a, b, c); };
-window.xong = () => { if (!hien) return; hien.scene.traverse((o) => { o.geometry?.dispose?.(); }); r.renderLists.dispose(); hien = null; };
+window.xong = () => { if (!hien) return; hien.scene.traverse((o) => { o.geometry?.dispose?.(); for (const m of [o.material].flat()) m?.dispose?.(); }); r.renderLists.dispose(); hien = null; };
 window.san_sang = true;
