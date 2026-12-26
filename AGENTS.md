@@ -1,0 +1,141 @@
+# AGENTS.md: kênh vũ trụ
+
+Hướng dẫn cho mọi AI làm việc trong repo này. Đọc hết tệp này trước khi làm, rồi đọc `docs/TIEN_DO.md` để biết đang ở đâu.
+
+## 1. Kênh này là gì
+
+Chủ kênh chốt công thức: **viễn tưởng, tư duy ngược, hài hước, kèm khoảng 20% kiến thức vũ trụ.**
+
+| Phần | Khoảng | Nghĩa là |
+|---|---|---|
+| Giả sử và câu chuyện | 80% | Một câu hỏi điên rồ, diễn biến bất ngờ, chuyện đời thường Việt Nam |
+| Kiến thức thật | 20% | Một đến ba sự thật đúng, có số, lồng vào diễn biến |
+
+**Không làm kiểu giảng bài.** Chủ kênh đã nói rõ điều này. Người xem phải thấy như đang nghe bạn kể chuyện lạ, xong mới nhận ra mình vừa học được gì.
+
+## 2. Luật bắt buộc
+
+1. **Không tốn tiền.** Chỉ dùng công cụ, kho hình và hạn mức miễn phí. Không gọi API trả phí. Việc nào có thể tốn tiền thì dừng lại hỏi.
+2. **Kiến thức phải đúng.** Tra lại nguồn gốc cho từng con số trước khi thu giọng, kể cả mục đã ghi *chắc* trong danh sách. Không tra được thì bỏ câu đó.
+3. **Giả thuyết phải nói là giả thuyết.** Mục ghi *giả thuyết* thì trong lời đọc phải có "có thể", "có nghiên cứu cho rằng" hoặc tương tự.
+4. **Chỉ dùng hình có giấy phép cho kiếm tiền.** Xem `docs/GIAY_PHEP.md`. Nguồn chưa có trong đó thì thêm vào, chụp trang giấy phép rồi mới dùng.
+5. **Không chép.** Không lấy lời, tiêu đề, thumbnail hay cảnh của kênh khác, dù là để tham khảo. Mục có dấu ★ thế giới làm nhiều rồi, phải có góc riêng.
+6. **Không đăng YouTube** khi chủ kênh chưa ra lệnh đăng.
+7. **Không đưa vào Git:** video, âm thanh thành phẩm, khóa, mật khẩu, liên kết riêng tư. Repo này công khai.
+8. **Không báo "xong" khi chưa có bằng chứng:** lệnh đã chạy, ảnh cắt từ video, kết quả đo.
+9. **Không nêu tên giọng đọc máy hay tên người dẫn trong lời đọc.** Giọng máy hay tự chèn tên vào.
+10. Không vẽ hay nhái nhân vật, cảnh phim, logo có bản quyền. Nhắc tên phim trong lời đọc thì được, dùng cảnh phim thì không.
+
+## 3. Viết kịch bản
+
+### Khung bốn nhịp
+
+| Nhịp | Shorts 45–60 giây | Việc phải làm |
+|---|---|---|
+| Hỏi | 0–4 giây | Vào thẳng câu hỏi. Không chào, không giới thiệu kênh |
+| Đoán | 4–9 giây | Nói hộ điều người xem đang nghĩ, rồi bảo là sai |
+| Lật | 9–40 giây | Kể diễn biến bất ngờ. Kiến thức nằm ở đây, mỗi câu một ý |
+| Chốt | 40–55 giây | Một cú hài đời thường, rồi một câu hỏi để người xem bình luận |
+
+Video dài 8–15 phút lặp lại nhịp *đoán, lật* khoảng 4 đến 6 lần, lần sau bất ngờ hơn lần trước.
+
+### Nên và không nên
+
+| Không nên | Nên |
+|---|---|
+| "Sao Thổ là hành tinh thứ sáu tính từ Mặt Trời" | "Trước mặt Mặt Trăng giờ là Sao Thổ, nặng gấp 95 lần" |
+| "Hôm nay chúng ta sẽ tìm hiểu về…" | "Đố bạn, ai toang trước?" |
+| "Do lực hấp dẫn tăng lên đáng kể" | "Muốn không rơi, nó phải bay nhanh gấp mười" |
+| Kể năm con số liền nhau | Một con số, kèm một so sánh ai cũng hình dung được |
+
+- Câu ngắn, từ thường ngày. Khoảng 4 đến 5 tiếng mỗi giây.
+- Hài lấy từ đời sống Việt Nam: Tết, chợ, kẹt xe, trả góp, mẹ mắng. Không đùa về tôn giáo, chính trị, vùng miền, ngoại hình, thảm họa có thật.
+- Mỗi video phải khác nhau thật sự về diễn biến và cách dựng. YouTube không cho kiếm tiền từ loạt video cùng một khuôn.
+- Tiêu đề là câu hỏi, dưới 70 ký tự, và video phải trả lời đúng câu đó.
+
+Bài mẫu: `docs/KICH_BAN_MAU.md`.
+
+## 4. Hình và âm thanh
+
+- **Ba nguồn hình, theo thứ tự ưu tiên:** cảnh thật của NASA và các đài thiên văn; hình 3D tự dựng bằng bản đồ hành tinh thật; ảnh AI cho cảnh không ai quay được.
+- **Tắt tiếng gốc của video NASA.** Một số video có nhạc mua bản quyền, chỉ phần hình là dùng tự do.
+- **Cắt bỏ logo NASA, miếng vá nhiệm vụ và người nhận ra được**, nhất là trong Shorts.
+- **ESA/Webb, ESA/Hubble và ESO:** nguồn phải hiện *trong video*, chữ trên hình hoặc bảng nguồn ở cuối. Chỉ ghi trong mô tả là không đủ.
+- Cảnh dựng thì ghi chữ nhỏ "Hình minh họa CGI". Hành tinh vẽ sai tỷ lệ thì ghi "không đúng tỷ lệ".
+- Cảnh AI hoặc CGI trông như thật mà không có thật: bật khai báo nội dung AI khi đăng.
+- Không để hình chớp nháy quá 3 lần mỗi giây.
+
+## 5. Quy trình một video
+
+Làm từng video một. Mỗi video một thư mục `video/VT-0xx/`.
+
+| Bước | Việc | Tệp để lại |
+|---|---|---|
+| 1 | Đọc mục VT-0xx trong `data/chu-de.json`, tra lại số liệu bằng nguồn gốc | `nguon.md`: từng câu kiến thức, đường dẫn, ngày tra |
+| 2 | Tính lại các con số tự tính bằng code, ghi rõ giả định | `tinh.py` nếu có |
+| 3 | Viết kịch bản theo khung bốn nhịp | `kich-ban.md` |
+| 4 | **Đưa chủ kênh duyệt lời** trước khi thu giọng | |
+| 5 | Thu giọng, dùng nhận dạng giọng nói soát lại từng câu | `loi.json` |
+| 6 | Vẽ thử vài khung hình lớn nhất, xem tận mắt rồi mới dựng cả phim | |
+| 7 | Dựng hình, phụ đề, nhạc, tiếng động | code của video |
+| 8 | Kiểm tra theo mục 6 | `kiem-tra.md` |
+| 9 | Gửi MP4 cho chủ kênh **trong chat**, kèm tiêu đề, mô tả, thẻ, thumbnail, phụ đề | `dang.json`, `phu-de.srt` |
+| 10 | Đổi `trang_thai` trong JSON, chạy lại công cụ tạo bảng, ghi `docs/TIEN_DO.md`, commit và push | |
+
+Thông số kỹ thuật đề xuất:
+
+| | Shorts | Video dài |
+|---|---|---|
+| Khung hình | 1080×1920 | 1920×1080 |
+| Tốc độ | 30 khung mỗi giây | 30 khung mỗi giây |
+| Định dạng | MP4, H.264, AAC | MP4, H.264, AAC |
+| Âm lượng | −14 LUFS, đỉnh không quá −1,5 dBTP | như Shorts |
+| Chữ | tránh 380 điểm ảnh dưới cùng và 150 điểm bên phải | tránh góc dưới phải |
+
+## 6. Kiểm tra trước khi giao
+
+- [ ] Mỗi câu kiến thức có nguồn trong `nguon.md`, đã mở ra đọc
+- [ ] Câu trả lời khớp với tiêu đề
+- [ ] Mục *giả thuyết* đã nói rõ là giả thuyết
+- [ ] Phần kiến thức khoảng 20%, không có đoạn nào nghe như giảng bài
+- [ ] Mọi hình, nhạc, tiếng động có trong `docs/GIAY_PHEP.md`; nguồn đã ghi đúng chỗ
+- [ ] Không còn logo NASA, không còn mặt người nhận ra được
+- [ ] Nghe hoặc nhận dạng lại giọng: không sai chữ, không lọt tên giọng máy
+- [ ] Đã xem ảnh cắt ở đầu, giữa, cuối và mọi chỗ có chữ
+- [ ] `ffprobe` đúng khung hình, tốc độ, thời lượng; giải mã cả tệp không lỗi
+- [ ] Đo âm lượng trên tệp MP4 cuối
+
+Lệnh đo:
+
+```bash
+ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,duration -of compact video.mp4
+ffmpeg -v error -i video.mp4 -f null -            # không in gì là tốt
+ffmpeg -hide_banner -i video.mp4 -af loudnorm=print_format=summary -f null - 2>&1 | tail -12
+```
+
+## 7. Tài liệu và công cụ trong repo
+
+| Tệp | Dùng khi |
+|---|---|
+| `data/chu-de.json` | Nguồn gốc của 100 chủ đề. Sửa ở đây |
+| `data/giay-phep.json` | Nguồn gốc của bảng giấy phép. Sửa ở đây |
+| `tools/tao_tai_lieu.py` | Sinh lại `docs/CHU_DE.md` và `docs/GIAY_PHEP.md` từ hai tệp JSON |
+| `tools/chup_giay_phep.py` | Chụp trang giấy phép, có ghi địa chỉ và giờ chụp |
+| `docs/giay-phep/` | Ảnh chụp và văn bản giấy phép. Không xóa, vì đây là bằng chứng |
+
+Không sửa tay hai tệp `docs/CHU_DE.md` và `docs/GIAY_PHEP.md`.
+
+## 8. Tình trạng (27/12/2026)
+
+- Đã có: luật, 100 chủ đề, kho hình đã thử tải, bảng giấy phép, kịch bản mẫu VT-011.
+- **Chưa có:** code dựng phim, giọng đọc đã duyệt, video nào.
+- Một số con số trong danh sách được tính lại ngày 27/12/2026 (VT-011, 012, 022, 023, 031, 035, 036, 039, 040, 059, 093, 095). Phần còn lại lấy từ báo cáo nghiên cứu và **chưa mở lại từng nguồn**.
+
+## 9. Chờ chủ kênh chốt
+
+Chưa chốt thì hỏi, đừng tự quyết:
+
+1. Tên kênh và ảnh đại diện
+2. Giọng đọc: chọn một giọng dùng cho cả kênh
+3. Làm Shorts trước hay video dài trước
+4. Lịch đăng

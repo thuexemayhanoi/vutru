@@ -1,0 +1,146 @@
+{
+ "nasa-hinh-anh": {
+  "trang": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "chup_luc": "2026-12-27T01:24:58+07:00",
+  "tep": "nasa-hinh-anh.jpg",
+  "sha256": "eb564f3b9b9a8f62370e3d77ccecdb8d87ab33af51eaf8f731e04922f1af30af"
+ },
+ "nasa-video-ngan": {
+  "trang": "https://www.nasa.gov/collaborating-with-nasa/strategic-partnerships/",
+  "chup_luc": "2026-12-27T01:25:05+07:00",
+  "tep": "nasa-video-ngan.jpg",
+  "sha256": "4df14d1efc4468eb02ad1c8f7a464d0aa0dd704beb148bad38b377201935cd88"
+ },
+ "nasa-svs": {
+  "trang": "https://science.nasa.gov/svs/svs-faq/",
+  "chup_luc": "2026-12-27T01:28:35+07:00",
+  "tep": "nasa-svs.jpg",
+  "sha256": "cdfd792c53d99f17eaff746d45c8ccb5e9e5545b89494c1d9974bc232cc92ef9"
+ },
+ "esa-webb": {
+  "trang": "https://esawebb.org/copyright/",
+  "chup_luc": "2026-12-27T01:25:20+07:00",
+  "tep": "esa-webb.jpg",
+  "sha256": "ee9eb277e1f7dd028477ea87251be9710702f9fcb21b3af916b933331e03ba91"
+ },
+ "esa-hubble": {
+  "trang": "https://esahubble.org/copyright/",
+  "chup_luc": "2026-12-27T01:25:26+07:00",
+  "tep": "esa-hubble.jpg",
+  "sha256": "9daea21c1f96b37579f833c3ee0f4f16125c8b1a9a3ccc4e3b87df8fc38b8cea"
+ },
+ "eso": {
+  "trang": "https://www.eso.org/public/copyright/",
+  "chup_luc": "2026-12-27T01:25:32+07:00",
+  "tep": "eso.jpg",
+  "sha256": "a7ae857cbf6eae31fbe7d96bac93623f3e5bbe7ccf4ca11e5af88a2881277a7a"
+ },
+ "jaxa": {
+  "trang": "https://global.jaxa.jp/policy.html",
+  "chup_luc": "2026-12-27T01:25:43+07:00",
+  "tep": "jaxa.jpg",
+  "sha256": "fee1faeb002ef3787ee86d4f40030d8774f981dd925c17a8627c4e14e7d78c7e"
+ },
+ "hirise": {
+  "trang": "https://www.uahirise.org/media/usage.php",
+  "chup_luc": "2026-12-27T01:25:51+07:00",
+  "tep": "hirise.jpg",
+  "sha256": "81261a88d0d123dd83fe443c093eead1e01852c23108bf13ae41cbec2909fbf0"
+ },
+ "chandra": {
+  "trang": "https://chandra.si.edu/photo/image_use.html",
+  "chup_luc": "2026-12-27T01:25:59+07:00",
+  "tep": "chandra.jpg",
+  "sha256": "43e2075d76cd8d47fd769ccf7c065c08862ad27327478e073619a7d9bbb17ef2"
+ },
+ "solar-system-scope": {
+  "trang": "https://www.solarsystemscope.com/textures/",
+  "chup_luc": "2026-12-27T01:26:05+07:00",
+  "tep": "solar-system-scope.jpg",
+  "sha256": "4c168b7fba799eb029306156f7efca0623f1716a1cfd99d4d9d11cdda7a89220"
+ },
+ "poly-haven": {
+  "trang": "https://polyhaven.com/license",
+  "chup_luc": "2026-12-27T01:26:11+07:00",
+  "tep": "poly-haven.jpg",
+  "sha256": "7f8b9985065ddbdd5b7d9baa8d1f3bc7c2cbbe09255cf08ebf0d38295c26d85b"
+ },
+ "cc-by-4": {
+  "trang": "https://creativecommons.org/licenses/by/4.0/",
+  "chup_luc": "2026-12-27T01:26:17+07:00",
+  "tep": "cc-by-4.jpg",
+  "sha256": "2617b56a3f8d50897d6272b0350de1c5a831bc1aa7c03fda781277d1f2da4dfe"
+ },
+ "freesound": {
+  "trang": "https://freesound.org/help/faq/",
+  "chup_luc": "2026-12-27T01:26:23+07:00",
+  "tep": "freesound.jpg",
+  "sha256": "cf974fbfc83d804ac6957389f1c76a6692fd68f2bae110802eed5c0c6f7312e6"
+ },
+ "incompetech": {
+  "trang": "https://incompetech.com/music/royalty-free/faq.html",
+  "chup_luc": "2026-12-27T01:28:50+07:00",
+  "tep": "incompetech.jpg",
+  "sha256": "1e2443b2f360ebd06d0d2b6b2dd79741e15086307976b5853af844036c4d573c"
+ },
+ "z-image": {
+  "trang": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "chup_luc": "2026-12-27T01:26:36+07:00",
+  "tep": "z-image.jpg",
+  "sha256": "7cbfced41d44740e7d847d383b03a0cf203905b6e1b1636836d63279b93728bb"
+ },
+ "flux-schnell": {
+  "trang": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+  "chup_luc": "2026-12-27T01:26:42+07:00",
+  "tep": "flux-schnell.jpg",
+  "sha256": "5843d24f04f2b03a37c4fb88744aa0055ff5804925416d077e22a17aecc8492e"
+ },
+ "qwen-image": {
+  "trang": "https://huggingface.co/Qwen/Qwen-Image",
+  "chup_luc": "2026-12-27T01:26:48+07:00",
+  "tep": "qwen-image.jpg",
+  "sha256": "1be2ff41e0d91cce7ab6ae8c34788928099d3a34c5e1fadcac50eb0ffe06a519"
+ },
+ "wan-2-2": {
+  "trang": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
+  "chup_luc": "2026-12-27T01:26:55+07:00",
+  "tep": "wan-2-2.jpg",
+  "sha256": "b2621cf951edbd386af3725783b93da7ad04f736356f89902e316d0c2d0e4c0a"
+ },
+ "depth-anything-small": {
+  "trang": "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf",
+  "chup_luc": "2026-12-27T01:27:00+07:00",
+  "tep": "depth-anything-small.jpg",
+  "sha256": "eb8623362a5cdb859320d8301243118508687cc06b52f00e9099cd0d8eae1a23"
+ },
+ "remotion": {
+  "trang": "https://www.remotion.dev/docs/license/pricing",
+  "chup_luc": "2026-12-27T01:28:55+07:00",
+  "tep": "remotion.jpg",
+  "sha256": "36232d6793715327e9be3307c01167cecd95991b0ddbd072d011c07f46afdc5d"
+ },
+ "spaceengine": {
+  "trang": "https://spaceengine.org/manual/faq/",
+  "chup_luc": "2026-12-27T01:27:17+07:00",
+  "tep": "spaceengine.jpg",
+  "sha256": "1401ed7e26f8d361204e7b48119275bffdc7d16624476c64faeda3cd907c2b34"
+ },
+ "youtube-noi-dung-hang-loat": {
+  "trang": "https://support.google.com/youtube/answer/1311392?hl=vi",
+  "chup_luc": "2026-12-27T01:27:23+07:00",
+  "tep": "youtube-noi-dung-hang-loat.jpg",
+  "sha256": "4f2c928fb56ab6e6073c981745faba60719cb5d8216ea8d6ecfbd2d57e404fa7"
+ },
+ "youtube-khai-bao-ai": {
+  "trang": "https://support.google.com/youtube/answer/14328491?hl=vi",
+  "chup_luc": "2026-12-27T01:27:29+07:00",
+  "tep": "youtube-khai-bao-ai.jpg",
+  "sha256": "0c233c0f55a4f4a8c33e5a1378319a3ed1c364dbaf431402b2855dcf3429cd9e"
+ },
+ "esa-trang-chinh": {
+  "trang": "https://www.esa.int/terms-and-conditions",
+  "chup_luc": "2026-12-27T01:28:44+07:00",
+  "tep": "esa-trang-chinh.jpg",
+  "sha256": "82c2150b92b2ea205ff079ea823734ebb8334e76d291af7d79137bc6fb55856d"
+ }
+}

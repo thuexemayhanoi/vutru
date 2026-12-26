@@ -1,0 +1,420 @@
+{
+ "cap_nhat": "2026-12-27",
+ "muc": [
+  {
+   "ma": "nasa-hinh-anh",
+   "ten": "NASA: ảnh, video, âm thanh",
+   "nhom": "hình",
+   "trang": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "giay_phep": "Nói chung không bị bản quyền tại Mỹ; cho dùng theo quy định của NASA",
+   "kiem_tien": "được",
+   "ghi_nguon": "Nguồn: NASA",
+   "luu_y": "Không dùng logo. Không ngụ ý NASA bảo trợ. Ảnh có người nhận ra được, kể cả mặc đồ phi hành gia có tên trên áo, có thể phải xin phép. Ảnh ghi tên bên thứ ba phải xin họ"
+  },
+  {
+   "ma": "nasa-video-ngan",
+   "ten": "NASA: quy định cho nội dung mạng xã hội ngắn",
+   "nhom": "hình",
+   "trang": "https://www.nasa.gov/collaborating-with-nasa/strategic-partnerships/",
+   "giay_phep": "Quy định viết cho đối tác của NASA",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "Trang này coi nội dung ngắn trên mạng xã hội thường là quảng bá: không có logo NASA, không có phi hành gia hay nhân viên đương nhiệm. Kênh mình theo luôn cho an toàn khi làm Shorts"
+  },
+  {
+   "ma": "nasa-svs",
+   "ten": "NASA Scientific Visualization Studio",
+   "nhom": "hình",
+   "trang": "https://science.nasa.gov/svs/svs-faq",
+   "giay_phep": "Theo quy định của NASA",
+   "kiem_tien": "được",
+   "ghi_nguon": "Nguồn: NASA's Scientific Visualization Studio",
+   "luu_y": "Chép đúng dòng credit của từng trang"
+  },
+  {
+   "ma": "esa-webb",
+   "ten": "ESA/Webb",
+   "nhom": "hình",
+   "trang": "https://esawebb.org/copyright/",
+   "giay_phep": "CC BY 4.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Chép nguyên dòng credit dưới ảnh, ví dụ ESA/Webb, NASA & CSA",
+   "luu_y": "Ghi nguồn phải hiện TRONG video: chữ trên hình hoặc bảng nguồn cuối video. Chỉ để trong phần mô tả là không đủ. Không dùng logo; nhạc trên trang không thuộc giấy phép này"
+  },
+  {
+   "ma": "esa-hubble",
+   "ten": "ESA/Hubble",
+   "nhom": "hình",
+   "trang": "https://esahubble.org/copyright/",
+   "giay_phep": "CC BY 4.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Chép nguyên dòng credit dưới ảnh",
+   "luu_y": "Ghi nguồn phải hiện TRONG video: chữ trên hình hoặc bảng nguồn cuối video. Chỉ để trong phần mô tả là không đủ. Không dùng logo; nhạc trên trang không thuộc giấy phép này"
+  },
+  {
+   "ma": "eso",
+   "ten": "ESO: đài thiên văn châu Âu, có ảnh hố đen EHT",
+   "nhom": "hình",
+   "trang": "https://www.eso.org/public/copyright/",
+   "giay_phep": "CC BY 4.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "ESO/tên tác giả",
+   "luu_y": "Ghi nguồn phải hiện TRONG video: chữ trên hình hoặc bảng nguồn cuối video. Chỉ để trong phần mô tả là không đủ. Không dùng logo"
+  },
+  {
+   "ma": "esa-trang-chinh",
+   "ten": "ESA: trang chính esa.int",
+   "nhom": "hình",
+   "trang": "https://www.esa.int/Services/Terms_and_conditions",
+   "giay_phep": "Bản quyền ESA",
+   "kiem_tien": "không, trừ ảnh ghi CC BY-SA 3.0 IGO",
+   "ghi_nguon": "",
+   "luu_y": "Chỉ lấy ảnh có ghi rõ CC BY-SA 3.0 IGO; khi đó phải ghi nguồn, dẫn giấy phép và nói đã chỉnh sửa"
+  },
+  {
+   "ma": "jaxa",
+   "ten": "JAXA: Nhật Bản",
+   "nhom": "hình",
+   "trang": "https://global.jaxa.jp/policy.html",
+   "giay_phep": "Bản quyền JAXA",
+   "kiem_tien": "phải xin phép trước",
+   "ghi_nguon": "©JAXA",
+   "luu_y": "Bỏ qua cho đỡ mất công"
+  },
+  {
+   "ma": "hirise",
+   "ten": "HiRISE: ảnh Sao Hỏa",
+   "nhom": "hình",
+   "trang": "https://www.uahirise.org/media/usage.php",
+   "giay_phep": "Phạm vi công cộng",
+   "kiem_tien": "được",
+   "ghi_nguon": "NASA/JPL/University of Arizona",
+   "luu_y": ""
+  },
+  {
+   "ma": "chandra",
+   "ten": "Chandra: ảnh X-quang và âm thanh từ dữ liệu",
+   "nhom": "hình",
+   "trang": "https://chandra.si.edu/photo/image_use.html",
+   "giay_phep": "Theo quy định của Chandra và NASA",
+   "kiem_tien": "được, xem từng ảnh",
+   "ghi_nguon": "NASA/CXC/SAO",
+   "luu_y": "Ảnh ghép có dữ liệu ngoài NASA có thể phải xin riêng"
+  },
+  {
+   "ma": "solar-system-scope",
+   "ten": "Solar System Scope: bản đồ bề mặt hành tinh",
+   "nhom": "hình",
+   "trang": "https://www.solarsystemscope.com/textures/",
+   "giay_phep": "CC BY 4.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Textures: Solar System Scope, CC BY 4.0",
+   "luu_y": "Ceres, Haumea, Makemake, Eris là bề mặt tưởng tượng; vài vùng chưa chụp cũng được vẽ thêm"
+  },
+  {
+   "ma": "poly-haven",
+   "ten": "Poly Haven: ánh sáng, chất liệu, mô hình 3D",
+   "nhom": "hình",
+   "trang": "https://polyhaven.com/license",
+   "giay_phep": "CC0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Không bắt buộc",
+   "luu_y": ""
+  },
+  {
+   "ma": "cc-by-4",
+   "ten": "Giấy phép CC BY 4.0 là gì",
+   "nhom": "hình",
+   "trang": "https://creativecommons.org/licenses/by/4.0/",
+   "giay_phep": "CC BY 4.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Tên tác giả, đường dẫn giấy phép, ghi đã chỉnh sửa",
+   "luu_y": ""
+  },
+  {
+   "ma": "freesound",
+   "ten": "Freesound: tiếng động",
+   "nhom": "âm thanh",
+   "trang": "https://freesound.org/help/faq/",
+   "giay_phep": "Tùy từng tệp",
+   "kiem_tien": "CC0 và CC BY được; CC BY-NC không",
+   "ghi_nguon": "Tên tệp, tác giả, giấy phép",
+   "luu_y": "Đọc giấy phép của từng tệp"
+  },
+  {
+   "ma": "incompetech",
+   "ten": "Kevin MacLeod: nhạc nền",
+   "nhom": "âm thanh",
+   "trang": "https://incompetech.com/music/royalty-free/faq.html",
+   "giay_phep": "CC BY 4.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Tên bài, Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "luu_y": ""
+  },
+  {
+   "ma": "z-image",
+   "ten": "Z-Image Turbo: tạo ảnh AI",
+   "nhom": "mô hình AI",
+   "trang": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+   "giay_phep": "Apache-2.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Khai báo AI khi cảnh trông như thật",
+   "luu_y": "Cần GPU"
+  },
+  {
+   "ma": "flux-schnell",
+   "ten": "FLUX.1 schnell: tạo ảnh AI",
+   "nhom": "mô hình AI",
+   "trang": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "giay_phep": "Apache-2.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Khai báo AI khi cảnh trông như thật",
+   "luu_y": "Không nhầm với FLUX.1 dev, bản đó phi thương mại"
+  },
+  {
+   "ma": "qwen-image",
+   "ten": "Qwen-Image: tạo ảnh AI",
+   "nhom": "mô hình AI",
+   "trang": "https://huggingface.co/Qwen/Qwen-Image",
+   "giay_phep": "Apache-2.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Khai báo AI khi cảnh trông như thật",
+   "luu_y": "Cần GPU"
+  },
+  {
+   "ma": "wan-2-2",
+   "ten": "Wan 2.2 TI2V-5B: tạo video AI",
+   "nhom": "mô hình AI",
+   "trang": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
+   "giay_phep": "Apache-2.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "Khai báo AI khi cảnh trông như thật",
+   "luu_y": "Cần GPU"
+  },
+  {
+   "ma": "depth-anything-small",
+   "ten": "Depth Anything V2 Small: biến ảnh tĩnh thành cảnh có chiều sâu",
+   "nhom": "mô hình AI",
+   "trang": "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf",
+   "giay_phep": "Apache-2.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "Chỉ bản Small. Bản Base là CC BY-NC, cấm thương mại"
+  },
+  {
+   "ma": "vieneu-tts",
+   "ten": "VieNeu-TTS: giọng đọc tiếng Việt",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "Apache-2.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "Không dùng 6 giọng v2 cũ (Binh, Tuyen, Vinh, Doan, Ly, Ngoc) vì phi thương mại",
+   "van_ban": true
+  },
+  {
+   "ma": "rebound",
+   "ten": "REBOUND: mô phỏng quỹ đạo",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "GPL-3.0",
+   "kiem_tien": "được, video làm ra là của mình",
+   "ghi_nguon": "",
+   "luu_y": "Nếu phát hành phần mềm có kèm REBOUND thì phải mở mã theo GPL",
+   "van_ban": true
+  },
+  {
+   "ma": "skyfield",
+   "ten": "Skyfield: vị trí hành tinh",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "manim",
+   "ten": "Manim: hoạt hình sơ đồ",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "faster-whisper",
+   "ten": "faster-whisper: phụ đề tự động",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "depthflow",
+   "ten": "DepthFlow: ảnh tĩnh thành chuyển động 3D",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "AGPL-3.0",
+   "kiem_tien": "được, video làm ra là của mình",
+   "ghi_nguon": "",
+   "luu_y": "Đừng sửa mã rồi mở thành dịch vụ web nếu không muốn công khai mã",
+   "van_ban": true
+  },
+  {
+   "ma": "three",
+   "ten": "three.js: dựng 3D trong trình duyệt",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "three-globe",
+   "ten": "three-globe: quả địa cầu 3D",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "hyperframes",
+   "ten": "HyperFrames: biến trang HTML thành MP4",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "Apache-2.0",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "astropy",
+   "ten": "Astropy: tính toán thiên văn",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "BSD-3-Clause",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "spiceypy",
+   "ten": "SpiceyPy: quỹ đạo tàu và hành tinh từ dữ liệu JPL",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "moviepy",
+   "ten": "MoviePy: cắt ghép video",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "",
+   "van_ban": true
+  },
+  {
+   "ma": "motion-canvas",
+   "ten": "Motion Canvas: hoạt hình bằng code",
+   "nhom": "công cụ",
+   "trang": "",
+   "giay_phep": "MIT",
+   "kiem_tien": "được",
+   "ghi_nguon": "",
+   "luu_y": "Bản mới nhất từ 12/2024, ít cập nhật",
+   "van_ban": true
+  },
+  {
+   "ma": "remotion",
+   "ten": "Remotion: dựng video bằng React",
+   "nhom": "công cụ",
+   "trang": "https://www.remotion.dev/docs/license/pricing",
+   "giay_phep": "Giấy phép riêng",
+   "kiem_tien": "miễn phí cho cá nhân và công ty tới 3 người",
+   "ghi_nguon": "",
+   "luu_y": ""
+  },
+  {
+   "ma": "spaceengine",
+   "ten": "SpaceEngine: phần mềm vũ trụ",
+   "nhom": "công cụ",
+   "trang": "https://spaceengine.org/faq/",
+   "giay_phep": "Giấy phép riêng",
+   "kiem_tien": "bản thường không; bản PRO được",
+   "ghi_nguon": "",
+   "luu_y": "Kênh mình không dùng"
+  },
+  {
+   "ma": "youtube-noi-dung-hang-loat",
+   "ten": "YouTube: nội dung hàng loạt và dùng lại",
+   "nhom": "YouTube",
+   "trang": "https://support.google.com/youtube/answer/1311392?hl=vi",
+   "giay_phep": "Chính sách kiếm tiền",
+   "kiem_tien": "",
+   "ghi_nguon": "",
+   "luu_y": "Mỗi video phải có ý, câu chuyện, cách kể riêng"
+  },
+  {
+   "ma": "youtube-khai-bao-ai",
+   "ten": "YouTube: khai báo nội dung AI",
+   "nhom": "YouTube",
+   "trang": "https://support.google.com/youtube/answer/14328491?hl=vi",
+   "giay_phep": "Chính sách",
+   "kiem_tien": "",
+   "ghi_nguon": "",
+   "luu_y": "Cảnh trông như thật mà không có thật thì phải khai báo"
+  }
+ ],
+ "chua_chup": [
+  {
+   "ten": "Blender",
+   "trang": "https://www.blender.org/about/license/",
+   "ghi_chu": "Phần mềm GPL, phim làm ra thuộc về người làm"
+  },
+  {
+   "ten": "JPL: quy định dùng ảnh",
+   "trang": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+   "ghi_chu": "Dùng ảnh JPL thì đọc thêm trang này"
+  },
+  {
+   "ten": "USGS: bản đồ hành tinh",
+   "trang": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+   "ghi_chu": "Đã đọc nội dung: tài liệu do USGS làm thuộc phạm vi công cộng, ghi Credit: U.S. Geological Survey"
+  },
+  {
+   "ten": "Pexels",
+   "trang": "https://www.pexels.com/license/",
+   "ghi_chu": "Chưa tự đọc"
+  },
+  {
+   "ten": "Pixabay",
+   "trang": "https://pixabay.com/service/license-summary/",
+   "ghi_chu": "Chưa tự đọc"
+  },
+  {
+   "ten": "Shadertoy",
+   "trang": "https://www.shadertoy.com/terms",
+   "ghi_chu": "Theo báo cáo nghiên cứu, mặc định cấm kiếm tiền. Không dùng"
+  }
+ ]
+}

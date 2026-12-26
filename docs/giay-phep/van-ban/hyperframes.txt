@@ -1,0 +1,13 @@
+Gói này không kèm tệp LICENSE riêng của nó. Dưới đây là phần khai báo giấy phép trong chính gói, lấy ngày 27/12/2026.
+--------------------------------------------------------------------------------
+{
+ "name": "hyperframes",
+ "version": "0.10.75",
+ "license": "Apache-2.0",
+ "repository": {
+  "type": "git",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "directory": "packages/cli"
+ },
+ "homepage": "https://hyperframes.heygen.com"
+}

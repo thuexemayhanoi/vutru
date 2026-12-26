@@ -1,0 +1,16 @@
+# video và âm thanh thành phẩm không đưa vào Git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+out/
+tai-ve/
+# bí mật và rác máy
+.env
+*.key
+__pycache__/
+node_modules/
+venv/
+.DS_Store

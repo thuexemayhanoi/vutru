@@ -1,0 +1,6 @@
+Gói này không kèm tệp LICENSE riêng của nó. Dưới đây là phần khai báo giấy phép trong chính gói, lấy ngày 27/12/2026.
+--------------------------------------------------------------------------------
+Name: depthflow
+Version: 1.0.1
+Project-URL: GitHub, https://github.com/BrokenSource/DepthFlow
+License-Expression: AGPL-3.0
