@@ -46,7 +46,7 @@ Chỗ chạy GPU miễn phí, theo báo cáo nghiên cứu, **kiểm lại trư�
 
 ## Chưa kiểm
 
-Celestia, Stellarium, OpenSpace, Gaia Sky, BlenderGIS và repo `nasa/NASA-3D-Resources`: chưa mở được trang giấy phép trên GitHub. Cần thì kiểm rồi thêm vào `data/giay-phep.json`.
+Celestia, Stellarium, OpenSpace, Gaia Sky, BlenderGIS: chưa mở được trang giấy phép trên GitHub. Cần thì kiểm rồi thêm vào `data/giay-phep.json`.
 
 ## Cách ghép
 

@@ -73,7 +73,13 @@ Trang: <https://www.solarsystemscope.com/textures/>. Tải thẳng theo mẫu `h
 
 Có Mặt Trời, tám hành tinh, Mặt Trăng, mây Trái Đất, vành đai Sao Thổ, nền sao. Ceres, Haumea, Makemake, Eris là bề mặt tưởng tượng, dùng thì phải nói.
 
-## 4. Kho khác
+## 4. Mẫu 3D tàu vũ trụ: NASA 3D Resources
+
+Trang: <https://science.nasa.gov/3d-resources/>. Đã thấy trang của ISS, Saturn V, tàu đáp Apollo, Voyager, Cassini-Huygens, Rosetta, Dragonfly, Ingenuity, Perseverance, Curiosity, Juno, Galileo, New Horizons, Magellan, Parker, DART, MAVEN, Webb, Hubble, Chandra, SOHO, chảo 70 m, bộ đồ phi hành gia. Chưa thấy Europa Clipper.
+
+Đã thử tải được ngày 27/12/2026: `ingenuity-mars-helicopter` và `apollo-lunar-module` (tệp GLB), `cassini`, `voyager` và `dragonfly` (tệp in 3D, phải tự tô màu). Mẫu nào có logo NASA thì xóa logo trước khi dùng.
+
+## 5. Kho khác
 
 | Kho | Trang | Hợp với |
 |---|---|---|
@@ -86,7 +92,7 @@ Có Mặt Trời, tám hành tinh, Mặt Trăng, mây Trái Đất, vành đai S
 | Freesound | <https://freesound.org> | tiếng động, chỉ lấy tệp CC0 hoặc CC BY |
 | Kevin MacLeod | <https://incompetech.com> | nhạc nền, ghi nguồn trong mô tả |
 
-## 5. Không dùng
+## 6. Không dùng
 
 - **ESA trang chính (esa.int):** chỉ cho dùng cá nhân, phi thương mại, trừ ảnh ghi CC BY-SA 3.0 IGO.
 - **JAXA:** phải xin phép trước khi dùng cho kinh doanh.

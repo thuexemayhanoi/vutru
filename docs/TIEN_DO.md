@@ -2,6 +2,12 @@
 
 Ghi mục mới lên trên cùng. Mỗi mục: ngày, làm gì, bằng chứng, việc tiếp theo.
 
+## 27/12/2026: đếm tài sản
+
+- Lập danh sách 336 tài sản dùng chung trong `data/tai-san.json`, ghi rõ từng thứ dùng cho video nào.
+- Video thử VT-011 cần dựng 23 thứ. Mười video nên làm trước cần 72 thứ.
+- Danh sách đếm từ sườn chương, chưa phải từ kịch bản, nên sẽ thay đổi.
+
 ## 27/12/2026: chuyển sang 100 video dài 15–30 phút
 
 - Chủ kênh chốt: 100 video dài, mỗi video 15–30 phút. Bản trước ghi nhầm phần lớn là Shorts.

@@ -1,0 +1,4583 @@
+{
+ "cap_nhat": "2026-12-27",
+ "ghi_chu": "Đếm từ sườn 6 chương của 100 video. Viết xong kịch bản nào thì soát lại danh sách cho video đó.",
+ "nhom": [
+  {
+   "ma": "TT",
+   "ten": "Thiên thể",
+   "mo_ta": "hành tinh, mặt trăng, sao, hố đen, thiên hà"
+  },
+  {
+   "ma": "MC",
+   "ten": "Mặt cắt",
+   "mo_ta": "bổ đôi ra thấy các lớp bên trong"
+  },
+  {
+   "ma": "TR",
+   "ten": "Trái Đất biến dạng",
+   "mo_ta": "cùng quả địa cầu nhưng đổi trạng thái"
+  },
+  {
+   "ma": "BC",
+   "ten": "Bối cảnh",
+   "mo_ta": "nơi câu chuyện xảy ra"
+  },
+  {
+   "ma": "NV",
+   "ten": "Nhân vật",
+   "mo_ta": "đều tự nghĩ ra, không giống người thật"
+  },
+  {
+   "ma": "PT",
+   "ten": "Tàu, máy, xe",
+   "mo_ta": "phần lớn có mẫu 3D miễn phí của NASA"
+  },
+  {
+   "ma": "DV",
+   "ten": "Đồ vật",
+   "mo_ta": "đạo cụ gây cười và so sánh"
+  },
+  {
+   "ma": "HU",
+   "ten": "Hiệu ứng",
+   "mo_ta": "viết code một lần, dùng nhiều phim"
+  },
+  {
+   "ma": "DH",
+   "ten": "Đồ họa",
+   "mo_ta": "mẫu chữ và sơ đồ"
+  },
+  {
+   "ma": "AN",
+   "ten": "Nhạc nền",
+   "mo_ta": "mỗi bản dài 2–4 phút, lặp được"
+  },
+  {
+   "ma": "AT",
+   "ten": "Tiếng động",
+   "mo_ta": "tự tổng hợp bằng code hoặc lấy tệp CC0"
+  }
+ ],
+ "tai_san": [
+  {
+   "ma": "TT01",
+   "nhom": "TT",
+   "ten": "Trái Đất ban ngày",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-003",
+    "VT-011",
+    "VT-012",
+    "VT-013",
+    "VT-014",
+    "VT-015",
+    "VT-016",
+    "VT-017",
+    "VT-020",
+    "VT-021",
+    "VT-022",
+    "VT-023",
+    "VT-024",
+    "VT-025",
+    "VT-026",
+    "VT-027",
+    "VT-028",
+    "VT-029",
+    "VT-030",
+    "VT-031",
+    "VT-032",
+    "VT-033",
+    "VT-034",
+    "VT-035",
+    "VT-050",
+    "VT-059",
+    "VT-061",
+    "VT-062",
+    "VT-063",
+    "VT-064",
+    "VT-065",
+    "VT-066",
+    "VT-067",
+    "VT-068",
+    "VT-069",
+    "VT-070",
+    "VT-079",
+    "VT-081",
+    "VT-082",
+    "VT-083",
+    "VT-091",
+    "VT-093",
+    "VT-095",
+    "VT-096",
+    "VT-097",
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT02",
+   "nhom": "TT",
+   "ten": "Trái Đất: mây và đèn đêm",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-011",
+    "VT-012",
+    "VT-017",
+    "VT-020",
+    "VT-021",
+    "VT-023",
+    "VT-024",
+    "VT-025",
+    "VT-027",
+    "VT-050",
+    "VT-066",
+    "VT-069",
+    "VT-082"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT03",
+   "nhom": "TT",
+   "ten": "Mặt Trăng",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-003",
+    "VT-011",
+    "VT-012",
+    "VT-016",
+    "VT-020",
+    "VT-021",
+    "VT-031",
+    "VT-032",
+    "VT-035",
+    "VT-045",
+    "VT-053",
+    "VT-054",
+    "VT-056",
+    "VT-057",
+    "VT-060",
+    "VT-068",
+    "VT-081",
+    "VT-094",
+    "VT-095",
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT04",
+   "nhom": "TT",
+   "ten": "Mặt Trời",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-002",
+    "VT-010",
+    "VT-011",
+    "VT-013",
+    "VT-014",
+    "VT-015",
+    "VT-018",
+    "VT-019",
+    "VT-020",
+    "VT-027",
+    "VT-030",
+    "VT-031",
+    "VT-062",
+    "VT-066",
+    "VT-067",
+    "VT-078",
+    "VT-091",
+    "VT-092",
+    "VT-096",
+    "VT-098"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT05",
+   "nhom": "TT",
+   "ten": "Sao Thủy",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-018",
+    "VT-031",
+    "VT-062",
+    "VT-098"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT06",
+   "nhom": "TT",
+   "ten": "Sao Kim: lớp mây",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-013",
+    "VT-043",
+    "VT-044",
+    "VT-062",
+    "VT-087",
+    "VT-091"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT07",
+   "nhom": "TT",
+   "ten": "Sao Kim: mặt đất",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-013",
+    "VT-043",
+    "VT-044",
+    "VT-087"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT08",
+   "nhom": "TT",
+   "ten": "Sao Hỏa",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-007",
+    "VT-014",
+    "VT-024",
+    "VT-028",
+    "VT-046",
+    "VT-051",
+    "VT-054",
+    "VT-056",
+    "VT-057",
+    "VT-058",
+    "VT-078",
+    "VT-089",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT09",
+   "nhom": "TT",
+   "ten": "Sao Mộc",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-006",
+    "VT-012",
+    "VT-026",
+    "VT-031",
+    "VT-047",
+    "VT-048",
+    "VT-056",
+    "VT-067",
+    "VT-078",
+    "VT-096"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT10",
+   "nhom": "TT",
+   "ten": "Sao Thổ và vành đai",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-004",
+    "VT-011",
+    "VT-016",
+    "VT-017",
+    "VT-031",
+    "VT-037",
+    "VT-041",
+    "VT-078"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT11",
+   "nhom": "TT",
+   "ten": "Sao Thiên Vương",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-031",
+    "VT-037"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT12",
+   "nhom": "TT",
+   "ten": "Sao Hải Vương",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-031",
+    "VT-037",
+    "VT-039",
+    "VT-067"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT13",
+   "nhom": "TT",
+   "ten": "Sao Diêm Vương",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-018",
+    "VT-031",
+    "VT-032",
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT14",
+   "nhom": "TT",
+   "ten": "Charon",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-032",
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT15",
+   "nhom": "TT",
+   "ten": "Titan",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-016",
+    "VT-041",
+    "VT-042",
+    "VT-047",
+    "VT-062"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT16",
+   "nhom": "TT",
+   "ten": "Europa",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-012",
+    "VT-030",
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT17",
+   "nhom": "TT",
+   "ten": "Io",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-012"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT18",
+   "nhom": "TT",
+   "ten": "Enceladus",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT19",
+   "nhom": "TT",
+   "ten": "Phobos và Deimos",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-051"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT20",
+   "nhom": "TT",
+   "ten": "Tiểu hành tinh Bennu, Itokawa",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-026",
+    "VT-061",
+    "VT-064",
+    "VT-096",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT21",
+   "nhom": "TT",
+   "ten": "Didymos và Dimorphos",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT22",
+   "nhom": "TT",
+   "ten": "Nhân sao chổi 67P",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-009"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT23",
+   "nhom": "TT",
+   "ten": "Sao chổi có đuôi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-009",
+    "VT-018",
+    "VT-026",
+    "VT-070"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT24",
+   "nhom": "TT",
+   "ten": "Vành đai tiểu hành tinh",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-026"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT25",
+   "nhom": "TT",
+   "ten": "Đám mây Oort",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-070"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT26",
+   "nhom": "TT",
+   "ten": "Sao lùn đỏ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-015"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT27",
+   "nhom": "TT",
+   "ten": "Hành tinh Proxima b",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-015"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT28",
+   "nhom": "TT",
+   "ten": "Betelgeuse",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-019",
+    "VT-065",
+    "VT-080"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT29",
+   "nhom": "TT",
+   "ten": "Mặt Trời về già",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-062"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT30",
+   "nhom": "TT",
+   "ten": "Sao lùn trắng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-062",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT31",
+   "nhom": "TT",
+   "ten": "Sao lùn nâu",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-006"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT32",
+   "nhom": "TT",
+   "ten": "Sao neutron",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-040"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT33",
+   "nhom": "TT",
+   "ten": "Hệ hai mặt trời",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-002"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT34",
+   "nhom": "TT",
+   "ten": "Hành tinh mồ côi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-027"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT35",
+   "nhom": "TT",
+   "ten": "Siêu Trái Đất",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-034"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT36",
+   "nhom": "TT",
+   "ten": "Hành tinh kẹo bông",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-037"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT37",
+   "nhom": "TT",
+   "ten": "Hành tinh K2-18b",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT38",
+   "nhom": "TT",
+   "ten": "Hố đen có đĩa sáng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-005",
+    "VT-020",
+    "VT-039",
+    "VT-071",
+    "VT-072",
+    "VT-076",
+    "VT-077"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT39",
+   "nhom": "TT",
+   "ten": "Cặp hố đen",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-005",
+    "VT-078"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT40",
+   "nhom": "TT",
+   "ten": "Chuẩn tinh TON 618",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-039"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT41",
+   "nhom": "TT",
+   "ten": "Hố đen tí hon",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-067",
+    "VT-076"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT42",
+   "nhom": "TT",
+   "ten": "Lỗ sâu",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-075"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT43",
+   "nhom": "TT",
+   "ten": "Ngân Hà",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-031",
+    "VT-063",
+    "VT-080",
+    "VT-082",
+    "VT-084"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT44",
+   "nhom": "TT",
+   "ten": "Thiên hà Andromeda",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-063"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT45",
+   "nhom": "TT",
+   "ten": "Siêu tân tinh và tàn dư",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-019",
+    "VT-065"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT46",
+   "nhom": "TT",
+   "ten": "Tinh vân",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-038",
+    "VT-080"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT47",
+   "nhom": "TT",
+   "ten": "Thiên hà xa, ảnh Webb",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-038",
+    "VT-080"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT48",
+   "nhom": "TT",
+   "ten": "Sao Gliese 710",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-070"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TT49",
+   "nhom": "TT",
+   "ten": "Nền sao và dải Ngân Hà",
+   "cach": "lấy sẵn",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC01",
+   "nhom": "MC",
+   "ten": "Trái Đất",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC02",
+   "nhom": "MC",
+   "ten": "Mặt Trời",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-002",
+    "VT-010",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC03",
+   "nhom": "MC",
+   "ten": "Mặt Trăng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-003"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC04",
+   "nhom": "MC",
+   "ten": "Sao Thổ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-004",
+    "VT-037"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC05",
+   "nhom": "MC",
+   "ten": "Sao Mộc",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-006",
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC06",
+   "nhom": "MC",
+   "ten": "Sao Hỏa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-007"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC07",
+   "nhom": "MC",
+   "ten": "Sao neutron",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC08",
+   "nhom": "MC",
+   "ten": "Sao chổi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-009"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC09",
+   "nhom": "MC",
+   "ten": "Europa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-030",
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC10",
+   "nhom": "MC",
+   "ten": "Titan",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-041"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "MC11",
+   "nhom": "MC",
+   "ten": "Sao Diêm Vương",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR01",
+   "nhom": "TR",
+   "ten": "Đóng băng dần",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-027",
+    "VT-030"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR02",
+   "nhom": "TR",
+   "ten": "Tách làm hai",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR03",
+   "nhom": "TR",
+   "ten": "Nóng chảy",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-061"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR04",
+   "nhom": "TR",
+   "ten": "Ngập triều",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-012",
+    "VT-016",
+    "VT-023",
+    "VT-032"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR05",
+   "nhom": "TR",
+   "ten": "Cạn biển",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-013",
+    "VT-029",
+    "VT-062"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR06",
+   "nhom": "TR",
+   "ten": "Có vành đai",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-017"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR07",
+   "nhom": "TR",
+   "ten": "Mất khí quyển",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-029"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR08",
+   "nhom": "TR",
+   "ten": "Chìm trong bóng tối",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-020",
+    "VT-027",
+    "VT-030"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR09",
+   "nhom": "TR",
+   "ten": "Nửa sáng nửa tối mãi mãi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-015",
+    "VT-023"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR10",
+   "nhom": "TR",
+   "ten": "Thu nhỏ thành hạt cát, viên bi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-031",
+    "VT-035"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR11",
+   "nhom": "TR",
+   "ten": "Phình to gấp đôi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-034"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR12",
+   "nhom": "TR",
+   "ten": "Hiện đường sức từ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-024",
+    "VT-066"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR13",
+   "nhom": "TR",
+   "ten": "Bản đồ thời khủng long",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-061",
+    "VT-079",
+    "VT-081"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "TR14",
+   "nhom": "TR",
+   "ten": "Gắn động cơ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-096"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC01",
+   "nhom": "BC",
+   "ten": "Vỉa hè Hà Nội, quán trà đá",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-020",
+    "VT-022",
+    "VT-027",
+    "VT-028",
+    "VT-030",
+    "VT-035",
+    "VT-036",
+    "VT-040",
+    "VT-066",
+    "VT-067",
+    "VT-073",
+    "VT-076"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC02",
+   "nhom": "BC",
+   "ten": "Hồ Gươm",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-017",
+    "VT-031",
+    "VT-035",
+    "VT-093",
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC03",
+   "nhom": "BC",
+   "ten": "Phố đông, kẹt xe",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-022",
+    "VT-023",
+    "VT-024",
+    "VT-033",
+    "VT-038",
+    "VT-074"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC04",
+   "nhom": "BC",
+   "ten": "Nhà người Việt, mâm cỗ Tết",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-021",
+    "VT-051",
+    "VT-053",
+    "VT-090"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC05",
+   "nhom": "BC",
+   "ten": "Chợ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-056",
+    "VT-094"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC06",
+   "nhom": "BC",
+   "ten": "Bếp nhà",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-029",
+    "VT-052",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC07",
+   "nhom": "BC",
+   "ten": "Ven biển, đồng bằng ngập",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-012",
+    "VT-016",
+    "VT-032"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC08",
+   "nhom": "BC",
+   "ten": "Đồng quê nhìn trời đêm",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-003",
+    "VT-006",
+    "VT-012",
+    "VT-016",
+    "VT-017",
+    "VT-021",
+    "VT-063",
+    "VT-064",
+    "VT-065",
+    "VT-068",
+    "VT-070",
+    "VT-080"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC09",
+   "nhom": "BC",
+   "ten": "Biển đóng băng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-027",
+    "VT-030"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC10",
+   "nhom": "BC",
+   "ten": "Đáy biển có miệng phun nóng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-030",
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC11",
+   "nhom": "BC",
+   "ten": "Hầm trú ẩn",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-014",
+    "VT-027",
+    "VT-030",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC12",
+   "nhom": "BC",
+   "ten": "Trong trạm ISS",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-022",
+    "VT-050",
+    "VT-052",
+    "VT-054",
+    "VT-055",
+    "VT-057",
+    "VT-059"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC13",
+   "nhom": "BC",
+   "ten": "Quỹ đạo quanh Trái Đất",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-036",
+    "VT-050",
+    "VT-059",
+    "VT-069"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC14",
+   "nhom": "BC",
+   "ten": "Mặt đất Mặt Trăng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-045",
+    "VT-053",
+    "VT-054",
+    "VT-056",
+    "VT-057",
+    "VT-060",
+    "VT-068",
+    "VT-094",
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC15",
+   "nhom": "BC",
+   "ten": "Sao Hỏa ngoài trời",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-007",
+    "VT-028",
+    "VT-046",
+    "VT-051",
+    "VT-056",
+    "VT-058",
+    "VT-078",
+    "VT-089",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC16",
+   "nhom": "BC",
+   "ten": "Căn cứ và nhà kính Sao Hỏa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-051",
+    "VT-057",
+    "VT-058",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC17",
+   "nhom": "BC",
+   "ten": "Bờ hồ trên Titan",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-041"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC18",
+   "nhom": "BC",
+   "ten": "Bầu trời Titan",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-016",
+    "VT-042"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC19",
+   "nhom": "BC",
+   "ten": "Mặt đất Sao Kim",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-013",
+    "VT-043",
+    "VT-044",
+    "VT-087"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC20",
+   "nhom": "BC",
+   "ten": "Thành phố trên mây Sao Kim",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-043"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC21",
+   "nhom": "BC",
+   "ten": "Trong mây Sao Mộc",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC22",
+   "nhom": "BC",
+   "ten": "Trong mây Sao Thổ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-004"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC23",
+   "nhom": "BC",
+   "ten": "Đồng băng Sao Diêm Vương",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-018",
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC24",
+   "nhom": "BC",
+   "ten": "Mặt băng Europa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC25",
+   "nhom": "BC",
+   "ten": "Biển ngầm Europa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC26",
+   "nhom": "BC",
+   "ten": "Bề mặt sao chổi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-009"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC27",
+   "nhom": "BC",
+   "ten": "Sát bề mặt sao neutron",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-040"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC28",
+   "nhom": "BC",
+   "ten": "Bề mặt tiểu hành tinh",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-064",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC29",
+   "nhom": "BC",
+   "ten": "Buồng lái tàu liên sao",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-036",
+    "VT-039",
+    "VT-070",
+    "VT-071",
+    "VT-072",
+    "VT-074",
+    "VT-075"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC30",
+   "nhom": "BC",
+   "ten": "Phòng điều khiển, họp báo",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-046",
+    "VT-064",
+    "VT-066",
+    "VT-085",
+    "VT-087",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC31",
+   "nhom": "BC",
+   "ten": "Đài thiên văn",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-077",
+    "VT-082",
+    "VT-083",
+    "VT-084",
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC32",
+   "nhom": "BC",
+   "ten": "Rừng khủng long",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-061",
+    "VT-079",
+    "VT-081"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC33",
+   "nhom": "BC",
+   "ten": "Đường hầm xuyên Trái Đất",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC34",
+   "nhom": "BC",
+   "ten": "Nam Cực, nhặt thiên thạch",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-089",
+    "VT-094"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC35",
+   "nhom": "BC",
+   "ten": "Trong thang máy vũ trụ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-095"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC36",
+   "nhom": "BC",
+   "ten": "Mặt đất siêu Trái Đất",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-034",
+    "VT-086"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC37",
+   "nhom": "BC",
+   "ten": "Hành tinh dưới mặt trời đỏ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-015",
+    "VT-086"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC38",
+   "nhom": "BC",
+   "ten": "Phòng thí nghiệm kỹ sư điên",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-002",
+    "VT-005",
+    "VT-010",
+    "VT-019",
+    "VT-025",
+    "VT-026",
+    "VT-035",
+    "VT-036",
+    "VT-037",
+    "VT-075",
+    "VT-076",
+    "VT-090",
+    "VT-091",
+    "VT-096",
+    "VT-098"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC39",
+   "nhom": "BC",
+   "ten": "Bãi động cơ khổng lồ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-096"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC40",
+   "nhom": "BC",
+   "ten": "Bắc Cực",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-017",
+    "VT-023",
+    "VT-024"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC41",
+   "nhom": "BC",
+   "ten": "Phòng xử án hành tinh",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-018",
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC42",
+   "nhom": "BC",
+   "ten": "Biển trên K2-18b",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC43",
+   "nhom": "BC",
+   "ten": "Giữa đàn vệ tinh quanh Mặt Trời",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-098"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "BC44",
+   "nhom": "BC",
+   "ten": "Đáy biển cạn khô",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-013",
+    "VT-029",
+    "VT-062"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV01",
+   "nhom": "NV",
+   "ten": "Chú Bảy bán trà đá",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-020",
+    "VT-022",
+    "VT-027",
+    "VT-028",
+    "VT-029",
+    "VT-030",
+    "VT-066",
+    "VT-067",
+    "VT-073",
+    "VT-074"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV02",
+   "nhom": "NV",
+   "ten": "Cô bán thịt ngoài chợ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-056",
+    "VT-094"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV03",
+   "nhom": "NV",
+   "ten": "Bà ngoại lo ngày Rằm",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-003",
+    "VT-021",
+    "VT-051",
+    "VT-053",
+    "VT-068"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV04",
+   "nhom": "NV",
+   "ten": "Anh shipper",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-023",
+    "VT-024",
+    "VT-074",
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV05",
+   "nhom": "NV",
+   "ten": "Em bé hay hỏi ngược",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-002",
+    "VT-006",
+    "VT-010",
+    "VT-025",
+    "VT-031",
+    "VT-037",
+    "VT-044",
+    "VT-076",
+    "VT-080"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV06",
+   "nhom": "NV",
+   "ten": "Kỹ sư điên",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-005",
+    "VT-019",
+    "VT-026",
+    "VT-035",
+    "VT-036",
+    "VT-037",
+    "VT-075",
+    "VT-090",
+    "VT-091",
+    "VT-092",
+    "VT-095",
+    "VT-096",
+    "VT-098",
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV07",
+   "nhom": "NV",
+   "ten": "Phi hành gia Việt, áo không logo",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-004",
+    "VT-007",
+    "VT-009",
+    "VT-039",
+    "VT-041",
+    "VT-042",
+    "VT-043",
+    "VT-044",
+    "VT-045",
+    "VT-046",
+    "VT-047",
+    "VT-048",
+    "VT-049",
+    "VT-050",
+    "VT-052",
+    "VT-054",
+    "VT-055",
+    "VT-057",
+    "VT-058",
+    "VT-059",
+    "VT-060",
+    "VT-071",
+    "VT-072",
+    "VT-075",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV08",
+   "nhom": "NV",
+   "ten": "Người khổng lồ cao 100 km",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-033"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV09",
+   "nhom": "NV",
+   "ten": "Đám đông",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-022",
+    "VT-023",
+    "VT-064",
+    "VT-069",
+    "VT-085"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV10",
+   "nhom": "NV",
+   "ten": "Lính cứu hỏa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV11",
+   "nhom": "NV",
+   "ten": "Bác nông dân",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-028",
+    "VT-058"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV12",
+   "nhom": "NV",
+   "ten": "Người dẫn họp báo",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-064",
+    "VT-066",
+    "VT-085",
+    "VT-087",
+    "VT-088",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV13",
+   "nhom": "NV",
+   "ten": "Cặp anh em sinh đôi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-072",
+    "VT-073"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV14",
+   "nhom": "NV",
+   "ten": "Người ngắm sao thời xưa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-065",
+    "VT-080"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV15",
+   "nhom": "NV",
+   "ten": "Người ngoài hành tinh lùn, khỏe",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-034",
+    "VT-086"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV16",
+   "nhom": "NV",
+   "ten": "Người ngoài hành tinh cao, mảnh",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-086"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV17",
+   "nhom": "NV",
+   "ten": "Người ngoài hành tinh kiểu bạch tuộc",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-084",
+    "VT-086"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV18",
+   "nhom": "NV",
+   "ten": "Người ngoài hành tinh cầm ống nhòm",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-081",
+    "VT-082",
+    "VT-083",
+    "VT-084",
+    "VT-090"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV19",
+   "nhom": "NV",
+   "ten": "Khủng long bạo chúa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-061",
+    "VT-079",
+    "VT-081"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV20",
+   "nhom": "NV",
+   "ten": "Khủng long cổ dài",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-061",
+    "VT-079",
+    "VT-081"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV21",
+   "nhom": "NV",
+   "ten": "Thằn lằn bay",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-061",
+    "VT-079"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV22",
+   "nhom": "NV",
+   "ten": "Khủng long thông minh",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-061"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "NV23",
+   "nhom": "NV",
+   "ten": "Sinh vật biển ngầm Europa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-030",
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT01",
+   "nhom": "PT",
+   "ten": "Trạm ISS",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-017",
+    "VT-022",
+    "VT-050",
+    "VT-052",
+    "VT-054",
+    "VT-055",
+    "VT-057",
+    "VT-059"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT02",
+   "nhom": "PT",
+   "ten": "Tên lửa Saturn V",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-034",
+    "VT-045",
+    "VT-060"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT03",
+   "nhom": "PT",
+   "ten": "Tàu đáp Mặt Trăng Apollo",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-045",
+    "VT-060",
+    "VT-094"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT04",
+   "nhom": "PT",
+   "ten": "Voyager",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-082",
+    "VT-083",
+    "VT-090",
+    "VT-091"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT05",
+   "nhom": "PT",
+   "ten": "Cassini và Huygens",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-004",
+    "VT-016",
+    "VT-041"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT06",
+   "nhom": "PT",
+   "ten": "Rosetta",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-009"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT07",
+   "nhom": "PT",
+   "ten": "Trực thăng Dragonfly",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-042"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT08",
+   "nhom": "PT",
+   "ten": "Trực thăng Ingenuity",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-046"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT09",
+   "nhom": "PT",
+   "ten": "Xe Perseverance",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-007",
+    "VT-046",
+    "VT-078",
+    "VT-089"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT10",
+   "nhom": "PT",
+   "ten": "Xe Curiosity",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-028",
+    "VT-058"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT11",
+   "nhom": "PT",
+   "ten": "Juno",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-012",
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT12",
+   "nhom": "PT",
+   "ten": "Galileo",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-047",
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT13",
+   "nhom": "PT",
+   "ten": "New Horizons",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-018",
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT14",
+   "nhom": "PT",
+   "ten": "Magellan",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-043",
+    "VT-087"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT15",
+   "nhom": "PT",
+   "ten": "Parker Solar Probe",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-010",
+    "VT-091"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT16",
+   "nhom": "PT",
+   "ten": "DART",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT17",
+   "nhom": "PT",
+   "ten": "MAVEN",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-024",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT18",
+   "nhom": "PT",
+   "ten": "Kính Webb",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-038",
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT19",
+   "nhom": "PT",
+   "ten": "Kính Hubble",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-038",
+    "VT-063"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT20",
+   "nhom": "PT",
+   "ten": "Kính Chandra",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-078"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT21",
+   "nhom": "PT",
+   "ten": "SOHO",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-010",
+    "VT-066"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT22",
+   "nhom": "PT",
+   "ten": "Chảo thu tín hiệu 70 m",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-077",
+    "VT-082",
+    "VT-083",
+    "VT-084"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT23",
+   "nhom": "PT",
+   "ten": "Bộ đồ phi hành gia",
+   "cach": "lấy sẵn",
+   "dung_chung": false,
+   "video": [
+    "VT-045",
+    "VT-050",
+    "VT-059",
+    "VT-060"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT24",
+   "nhom": "PT",
+   "ten": "Gương phản xạ laser Apollo",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-068"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT25",
+   "nhom": "PT",
+   "ten": "Europa Clipper",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT26",
+   "nhom": "PT",
+   "ten": "Vệ tinh định vị GPS",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-017",
+    "VT-066",
+    "VT-072"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT27",
+   "nhom": "PT",
+   "ten": "Rác vũ trụ và đàn vệ tinh",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-017",
+    "VT-036",
+    "VT-066"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT28",
+   "nhom": "PT",
+   "ten": "Tàu liên sao tự nghĩ ra",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-036",
+    "VT-039",
+    "VT-070",
+    "VT-071",
+    "VT-072",
+    "VT-074",
+    "VT-075"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT29",
+   "nhom": "PT",
+   "ten": "Khí cầu trên Sao Kim",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-043"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT30",
+   "nhom": "PT",
+   "ten": "Cánh bay đeo tay",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-042"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT31",
+   "nhom": "PT",
+   "ten": "Máy bay chở khách",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-022",
+    "VT-023",
+    "VT-059",
+    "VT-073"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT32",
+   "nhom": "PT",
+   "ten": "Xe máy, xe khách Việt Nam",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-022",
+    "VT-023",
+    "VT-024",
+    "VT-033",
+    "VT-074"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT33",
+   "nhom": "PT",
+   "ten": "Máy khoan lòng đất, khoan băng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-047",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT34",
+   "nhom": "PT",
+   "ten": "Thang máy vũ trụ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-095"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT35",
+   "nhom": "PT",
+   "ten": "Động cơ đẩy Trái Đất",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-096"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "PT36",
+   "nhom": "PT",
+   "ten": "Tấm pin quanh Mặt Trời",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-098"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV01",
+   "nhom": "DV",
+   "ten": "Con dao khổng lồ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-002",
+    "VT-003",
+    "VT-004",
+    "VT-005",
+    "VT-006",
+    "VT-007",
+    "VT-008"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV02",
+   "nhom": "DV",
+   "ten": "Bộ trà đá vỉa hè",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-020",
+    "VT-027",
+    "VT-028",
+    "VT-030"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV03",
+   "nhom": "DV",
+   "ten": "Bát phở",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-022",
+    "VT-029"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV04",
+   "nhom": "DV",
+   "ten": "Nồi và bánh chưng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-051",
+    "VT-052"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV05",
+   "nhom": "DV",
+   "ten": "Cành đào, bao lì xì",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-021",
+    "VT-051",
+    "VT-053"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV06",
+   "nhom": "DV",
+   "ten": "Lịch âm, lịch treo tường",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-021",
+    "VT-044",
+    "VT-051",
+    "VT-068"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV07",
+   "nhom": "DV",
+   "ten": "Đồng hồ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-022",
+    "VT-027",
+    "VT-071",
+    "VT-072",
+    "VT-073"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV08",
+   "nhom": "DV",
+   "ten": "Điện thoại",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-012",
+    "VT-024",
+    "VT-051",
+    "VT-059",
+    "VT-066",
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV09",
+   "nhom": "DV",
+   "ten": "Phin cà phê",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-054"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV10",
+   "nhom": "DV",
+   "ten": "Cốc uống không trọng lực",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-054",
+    "VT-057"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV11",
+   "nhom": "DV",
+   "ten": "Cân lò xo",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-034",
+    "VT-056"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV12",
+   "nhom": "DV",
+   "ten": "Cân đĩa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-056"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV13",
+   "nhom": "DV",
+   "ten": "Que diêm, bật lửa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-041",
+    "VT-053"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV14",
+   "nhom": "DV",
+   "ten": "Bình oxy",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-041",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV15",
+   "nhom": "DV",
+   "ten": "Vòi cứu hỏa, xô nước",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV16",
+   "nhom": "DV",
+   "ten": "Bồn tắm khổng lồ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-037"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV17",
+   "nhom": "DV",
+   "ten": "Bộ bóng đúng tỉ lệ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-031"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV18",
+   "nhom": "DV",
+   "ten": "Viên bi hố đen",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-035"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV19",
+   "nhom": "DV",
+   "ten": "Hạt bụi, viên sỏi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-036"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV20",
+   "nhom": "DV",
+   "ten": "Ly trà sữa và ống hút",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV21",
+   "nhom": "DV",
+   "ten": "Quả pháo hoa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-053"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV22",
+   "nhom": "DV",
+   "ten": "Quạt trần, quạt bàn",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-046",
+    "VT-055"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV23",
+   "nhom": "DV",
+   "ten": "Máy giặt",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-040"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV24",
+   "nhom": "DV",
+   "ten": "Chậu rau muống",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-058"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV25",
+   "nhom": "DV",
+   "ten": "Khoai tây, xà lách",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-058"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV26",
+   "nhom": "DV",
+   "ten": "Vàng miếng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-056"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV27",
+   "nhom": "DV",
+   "ten": "Đĩa vàng Voyager",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-090"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV28",
+   "nhom": "DV",
+   "ten": "Lá cờ, dấu chân trên trăng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-060"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV29",
+   "nhom": "DV",
+   "ten": "Tivi cũ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-060",
+    "VT-082",
+    "VT-085"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV30",
+   "nhom": "DV",
+   "ten": "Túi ngủ treo tường",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-055"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV31",
+   "nhom": "DV",
+   "ten": "Máy lọc nước tuần hoàn",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-057"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV32",
+   "nhom": "DV",
+   "ten": "Kính hồng ngoại",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-038"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV33",
+   "nhom": "DV",
+   "ten": "Gậy và bóng golf",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-045"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV34",
+   "nhom": "DV",
+   "ten": "Hòn thiên thạch",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-061",
+    "VT-089",
+    "VT-094"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV35",
+   "nhom": "DV",
+   "ten": "La bàn",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-024"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV36",
+   "nhom": "DV",
+   "ten": "Ô, kem chống nắng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-025"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV37",
+   "nhom": "DV",
+   "ten": "Cầu Long Biên",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-017"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV38",
+   "nhom": "DV",
+   "ten": "Cuộn cáp",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-095"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV39",
+   "nhom": "DV",
+   "ten": "Máy điện báo",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-066"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV40",
+   "nhom": "DV",
+   "ten": "Tờ giấy gấp lỗ sâu",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-075"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV41",
+   "nhom": "DV",
+   "ten": "Thùng phiếu",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV42",
+   "nhom": "DV",
+   "ten": "Viên kim cương",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-004",
+    "VT-062"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV43",
+   "nhom": "DV",
+   "ten": "Sợi mì",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-071"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV44",
+   "nhom": "DV",
+   "ten": "Bánh donut",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-077"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV45",
+   "nhom": "DV",
+   "ten": "Bếp gas",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-010",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DV46",
+   "nhom": "DV",
+   "ten": "Quả dưa hấu bổ đôi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-004",
+    "VT-007"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU01",
+   "nhom": "HU",
+   "ten": "Nổ lớn",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-019",
+    "VT-061",
+    "VT-065",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU02",
+   "nhom": "HU",
+   "ten": "Va chạm, mảnh vỡ bay",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-003",
+    "VT-011",
+    "VT-032",
+    "VT-061",
+    "VT-094",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU03",
+   "nhom": "HU",
+   "ten": "Băng lan",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-027",
+    "VT-030"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU04",
+   "nhom": "HU",
+   "ten": "Không khí hóa lỏng, thành tuyết",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-027",
+    "VT-030"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU05",
+   "nhom": "HU",
+   "ten": "Nước sôi trong chân không",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-029",
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU06",
+   "nhom": "HU",
+   "ten": "Sóng thần, triều dâng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-012",
+    "VT-016",
+    "VT-023",
+    "VT-032",
+    "VT-061"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU07",
+   "nhom": "HU",
+   "ten": "Gió bão",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-013",
+    "VT-023",
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU08",
+   "nhom": "HU",
+   "ten": "Lửa cháy rồi tắt",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-041",
+    "VT-053",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU09",
+   "nhom": "HU",
+   "ten": "Lửa hình cầu",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-052",
+    "VT-053"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU10",
+   "nhom": "HU",
+   "ten": "Nước bay lơ lửng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-022",
+    "VT-052",
+    "VT-054",
+    "VT-057"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU11",
+   "nhom": "HU",
+   "ten": "Mưa metan rơi chậm",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-016",
+    "VT-041"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU12",
+   "nhom": "HU",
+   "ten": "Bay xuyên mây dày",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-004",
+    "VT-013",
+    "VT-043",
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU13",
+   "nhom": "HU",
+   "ten": "Sét",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-043",
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU14",
+   "nhom": "HU",
+   "ten": "Cực quang",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-024",
+    "VT-066"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU15",
+   "nhom": "HU",
+   "ten": "Gió Mặt Trời",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-024",
+    "VT-066",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU16",
+   "nhom": "HU",
+   "ten": "Bề mặt Mặt Trời sôi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-002",
+    "VT-010",
+    "VT-062",
+    "VT-091",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU17",
+   "nhom": "HU",
+   "ten": "Bốc hơi thành đuôi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-009",
+    "VT-018",
+    "VT-026",
+    "VT-070"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU18",
+   "nhom": "HU",
+   "ten": "Ánh sáng bẻ cong quanh hố đen",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-005",
+    "VT-020",
+    "VT-039",
+    "VT-067",
+    "VT-071",
+    "VT-072",
+    "VT-076",
+    "VT-077"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU19",
+   "nhom": "HU",
+   "ten": "Kéo thành sợi mì",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-071"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU20",
+   "nhom": "HU",
+   "ten": "Sao dồn về phía trước",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-074"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU21",
+   "nhom": "HU",
+   "ten": "Sóng hấp dẫn",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-005",
+    "VT-027",
+    "VT-078"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU22",
+   "nhom": "HU",
+   "ten": "Hạt sáng lạc đường",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-010"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU23",
+   "nhom": "HU",
+   "ten": "Đèn pha sao neutron",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-040"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU24",
+   "nhom": "HU",
+   "ten": "Mưa sao băng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-017",
+    "VT-026",
+    "VT-061",
+    "VT-070"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU25",
+   "nhom": "HU",
+   "ten": "Đất nứt, dung nham",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-032",
+    "VT-061",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU26",
+   "nhom": "HU",
+   "ten": "Bụi Mặt Trăng, bụi Sao Hỏa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-028",
+    "VT-045",
+    "VT-046",
+    "VT-060",
+    "VT-094"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU27",
+   "nhom": "HU",
+   "ten": "Người rơi tự do",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-004",
+    "VT-048",
+    "VT-059",
+    "VT-071",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU28",
+   "nhom": "HU",
+   "ten": "Phóng tên lửa",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-034",
+    "VT-064",
+    "VT-091"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU29",
+   "nhom": "HU",
+   "ten": "Miệng lỗ sâu",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-075"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU30",
+   "nhom": "HU",
+   "ten": "Hố đen bốc hơi",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-076"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU31",
+   "nhom": "HU",
+   "ten": "Thu phóng tỉ lệ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-031",
+    "VT-033",
+    "VT-035",
+    "VT-039",
+    "VT-081"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU32",
+   "nhom": "HU",
+   "ten": "Cây mọc nhanh",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-015",
+    "VT-058",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU33",
+   "nhom": "HU",
+   "ten": "Viền khí quyển",
+   "cach": "tự dựng",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU34",
+   "nhom": "HU",
+   "ten": "Sóng âm hiện hình",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-078",
+    "VT-082"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "HU35",
+   "nhom": "HU",
+   "ten": "Đổi màu bầu trời",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-015",
+    "VT-016",
+    "VT-025",
+    "VT-028",
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH01",
+   "nhom": "DH",
+   "ten": "Thẻ tên chương",
+   "cach": "tự dựng",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH02",
+   "nhom": "DH",
+   "ten": "Phụ đề",
+   "cach": "tự dựng",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH03",
+   "nhom": "DH",
+   "ten": "Dấu SAI RỒI và chữ lật",
+   "cach": "tự dựng",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH04",
+   "nhom": "DH",
+   "ten": "Bảng nguồn cuối phim",
+   "cach": "tự dựng",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH05",
+   "nhom": "DH",
+   "ten": "Mẫu thumbnail",
+   "cach": "tự dựng",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH06",
+   "nhom": "DH",
+   "ten": "Đồng hồ đếm",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-022",
+    "VT-027",
+    "VT-029",
+    "VT-030",
+    "VT-048",
+    "VT-064",
+    "VT-093",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH07",
+   "nhom": "DH",
+   "ten": "Nhiệt kế",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-013",
+    "VT-014",
+    "VT-027",
+    "VT-030",
+    "VT-043",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH08",
+   "nhom": "DH",
+   "ten": "Vòng quỹ đạo",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-013",
+    "VT-014",
+    "VT-018",
+    "VT-020",
+    "VT-026",
+    "VT-051",
+    "VT-064",
+    "VT-067",
+    "VT-070",
+    "VT-091",
+    "VT-096",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH09",
+   "nhom": "DH",
+   "ten": "So kích cỡ",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-012",
+    "VT-019",
+    "VT-031",
+    "VT-035",
+    "VT-037",
+    "VT-039",
+    "VT-040",
+    "VT-062"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH10",
+   "nhom": "DH",
+   "ten": "Thanh khoảng cách",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-031",
+    "VT-065",
+    "VT-081",
+    "VT-082",
+    "VT-083",
+    "VT-084",
+    "VT-088",
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH11",
+   "nhom": "DH",
+   "ten": "Bản đồ Việt Nam",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-016",
+    "VT-017",
+    "VT-032",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH12",
+   "nhom": "DH",
+   "ten": "Quả địa cầu chỉ điểm",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-023",
+    "VT-027",
+    "VT-061",
+    "VT-069",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH13",
+   "nhom": "DH",
+   "ten": "Mũi tên lực",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-003",
+    "VT-032",
+    "VT-059",
+    "VT-069",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH14",
+   "nhom": "DH",
+   "ten": "Thanh thời gian",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-062",
+    "VT-063",
+    "VT-068",
+    "VT-079",
+    "VT-081",
+    "VT-089",
+    "VT-090"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH15",
+   "nhom": "DH",
+   "ten": "Chỉ dẫn các lớp",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-002",
+    "VT-003",
+    "VT-004",
+    "VT-007",
+    "VT-008",
+    "VT-041",
+    "VT-047",
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH16",
+   "nhom": "DH",
+   "ten": "Biểu đồ đơn giản",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-025",
+    "VT-057",
+    "VT-086",
+    "VT-087",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH17",
+   "nhom": "DH",
+   "ten": "Bảng điểm thế vận hội Mặt Trăng",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-045"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "DH18",
+   "nhom": "DH",
+   "ten": "Khung tin nhắn",
+   "cach": "tự dựng",
+   "dung_chung": false,
+   "video": [
+    "VT-024",
+    "VT-083",
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN01",
+   "nhom": "AN",
+   "ten": "Tò mò",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN02",
+   "nhom": "AN",
+   "ten": "Hài nhẹ",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN03",
+   "nhom": "AN",
+   "ten": "Căng thẳng",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN04",
+   "nhom": "AN",
+   "ten": "Kỳ vĩ",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN05",
+   "nhom": "AN",
+   "ten": "Bí ẩn",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN06",
+   "nhom": "AN",
+   "ten": "Lạnh lẽo",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-027",
+    "VT-030",
+    "VT-047",
+    "VT-049"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN07",
+   "nhom": "AN",
+   "ten": "Gấp gáp",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-011",
+    "VT-022",
+    "VT-029",
+    "VT-061",
+    "VT-064",
+    "VT-071",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN08",
+   "nhom": "AN",
+   "ten": "Buồn, chia tay",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-021",
+    "VT-046",
+    "VT-062",
+    "VT-068",
+    "VT-090"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN09",
+   "nhom": "AN",
+   "ten": "Không khí Tết",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-021",
+    "VT-051",
+    "VT-053"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN10",
+   "nhom": "AN",
+   "ten": "Dưới nước, sâu thẳm",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-030",
+    "VT-047",
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN11",
+   "nhom": "AN",
+   "ten": "Rùng rợn nhẹ",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-005",
+    "VT-039",
+    "VT-067",
+    "VT-071",
+    "VT-084"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AN12",
+   "nhom": "AN",
+   "ten": "Kết phim",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT01",
+   "nhom": "AT",
+   "ten": "Vút chuyển cảnh",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT02",
+   "nhom": "AT",
+   "ten": "Chuông sai rồi",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT03",
+   "nhom": "AT",
+   "ten": "Chuông đúng rồi",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT04",
+   "nhom": "AT",
+   "ten": "Nhạc hiệu chuyển chương",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": true,
+   "video": [
+    "tất cả"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT05",
+   "nhom": "AT",
+   "ten": "Tích tắc đồng hồ",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-022",
+    "VT-027",
+    "VT-029",
+    "VT-030",
+    "VT-048",
+    "VT-064",
+    "VT-072",
+    "VT-073",
+    "VT-093",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT06",
+   "nhom": "AT",
+   "ten": "Nổ trầm",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-019",
+    "VT-061",
+    "VT-065",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT07",
+   "nhom": "AT",
+   "ten": "Va chạm nặng",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-003",
+    "VT-011",
+    "VT-032",
+    "VT-061",
+    "VT-094",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT08",
+   "nhom": "AT",
+   "ten": "Băng nứt",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-027",
+    "VT-030",
+    "VT-047"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT09",
+   "nhom": "AT",
+   "ten": "Gió hú",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-013",
+    "VT-014",
+    "VT-023",
+    "VT-027",
+    "VT-028",
+    "VT-049",
+    "VT-099"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT10",
+   "nhom": "AT",
+   "ten": "Sóng biển, sóng thần",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-012",
+    "VT-016",
+    "VT-023",
+    "VT-032",
+    "VT-061"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT11",
+   "nhom": "AT",
+   "ten": "Nước nhỏ giọt",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-047",
+    "VT-052",
+    "VT-054",
+    "VT-057",
+    "VT-058"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT12",
+   "nhom": "AT",
+   "ten": "Nước sôi",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-029",
+    "VT-052",
+    "VT-100"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT13",
+   "nhom": "AT",
+   "ten": "Lửa cháy",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-030",
+    "VT-041",
+    "VT-053",
+    "VT-092"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT14",
+   "nhom": "AT",
+   "ten": "Quẹt diêm",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-041",
+    "VT-053"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT15",
+   "nhom": "AT",
+   "ten": "Sấm sét",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-043",
+    "VT-048"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT16",
+   "nhom": "AT",
+   "ten": "Mưa rơi",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-016",
+    "VT-041",
+    "VT-043"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT17",
+   "nhom": "AT",
+   "ten": "Đất rung",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-032",
+    "VT-061",
+    "VT-068",
+    "VT-069",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT18",
+   "nhom": "AT",
+   "ten": "Còi báo động",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-022",
+    "VT-023",
+    "VT-064",
+    "VT-066",
+    "VT-096"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT19",
+   "nhom": "AT",
+   "ten": "Tim đập",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-029",
+    "VT-048",
+    "VT-071",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT20",
+   "nhom": "AT",
+   "ten": "Hơi thở trong mũ",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-041",
+    "VT-043",
+    "VT-045",
+    "VT-050",
+    "VT-071"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT21",
+   "nhom": "AT",
+   "ten": "Bộ đàm rè",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-046",
+    "VT-050",
+    "VT-060",
+    "VT-082",
+    "VT-084"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT22",
+   "nhom": "AT",
+   "ten": "Bước chân trên bụi",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-045",
+    "VT-046",
+    "VT-051",
+    "VT-060"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT23",
+   "nhom": "AT",
+   "ten": "Tàu rung",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-034",
+    "VT-071",
+    "VT-074",
+    "VT-075"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT24",
+   "nhom": "AT",
+   "ten": "Động cơ gầm",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-034",
+    "VT-064",
+    "VT-091",
+    "VT-096"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT25",
+   "nhom": "AT",
+   "ten": "Cửa khí mở",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-050",
+    "VT-051",
+    "VT-057",
+    "VT-075"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT26",
+   "nhom": "AT",
+   "ten": "Cánh quạt trực thăng",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-042",
+    "VT-046"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT27",
+   "nhom": "AT",
+   "ten": "Quạt máy",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-046",
+    "VT-055"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT28",
+   "nhom": "AT",
+   "ten": "Máy giặt vắt",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-040"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT29",
+   "nhom": "AT",
+   "ten": "Xe máy, còi xe",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-022",
+    "VT-023",
+    "VT-024",
+    "VT-033",
+    "VT-074"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT30",
+   "nhom": "AT",
+   "ten": "Tiếng chợ",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-056",
+    "VT-094"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT31",
+   "nhom": "AT",
+   "ten": "Rót trà đá, đá lạch cạch",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-014",
+    "VT-020",
+    "VT-027",
+    "VT-028",
+    "VT-030"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT32",
+   "nhom": "AT",
+   "ten": "Húp phở",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-022",
+    "VT-029"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT33",
+   "nhom": "AT",
+   "ten": "Đồng xu, đếm tiền",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-056",
+    "VT-073",
+    "VT-094"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT34",
+   "nhom": "AT",
+   "ten": "Đám đông ồ lên",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-001",
+    "VT-045",
+    "VT-064",
+    "VT-069",
+    "VT-085"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT35",
+   "nhom": "AT",
+   "ten": "Vỗ tay",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-045",
+    "VT-049",
+    "VT-097"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT36",
+   "nhom": "AT",
+   "ten": "Gà gáy",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-010",
+    "VT-023",
+    "VT-044",
+    "VT-050"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT37",
+   "nhom": "AT",
+   "ten": "Pháo hoa",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-051",
+    "VT-053"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT38",
+   "nhom": "AT",
+   "ten": "Chuông giao thừa",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-011",
+    "VT-044",
+    "VT-051",
+    "VT-053"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT39",
+   "nhom": "AT",
+   "ten": "Khủng long gầm",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-061",
+    "VT-079",
+    "VT-081"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT40",
+   "nhom": "AT",
+   "ten": "Sinh vật lạ",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-047",
+    "VT-084",
+    "VT-086",
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT41",
+   "nhom": "AT",
+   "ten": "Tiếng trầm quanh hố đen",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-005",
+    "VT-020",
+    "VT-039",
+    "VT-067",
+    "VT-071",
+    "VT-072",
+    "VT-076",
+    "VT-077"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT42",
+   "nhom": "AT",
+   "ten": "Tiếng hai hố đen nhập nhau",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-005",
+    "VT-078"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT43",
+   "nhom": "AT",
+   "ten": "Nhịp gõ của sao neutron",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-008",
+    "VT-040"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT44",
+   "nhom": "AT",
+   "ten": "Mũi khoan",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-047",
+    "VT-093"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT45",
+   "nhom": "AT",
+   "ten": "Dây cáp căng",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-095"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT46",
+   "nhom": "AT",
+   "ten": "Điện xẹt",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-024",
+    "VT-066"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT47",
+   "nhom": "AT",
+   "ten": "Máy ảnh chụp",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-060",
+    "VT-077"
+   ],
+   "trang_thai": "chưa làm"
+  },
+  {
+   "ma": "AT48",
+   "nhom": "AT",
+   "ten": "Bong bóng dưới nước",
+   "cach": "tổng hợp hoặc CC0",
+   "dung_chung": false,
+   "video": [
+    "VT-030",
+    "VT-047",
+    "VT-052",
+    "VT-088"
+   ],
+   "trang_thai": "chưa làm"
+  }
+ ]
+}

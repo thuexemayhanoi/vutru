@@ -1,4 +1,4 @@
-"""Sinh lại docs/CHU_DE.md và docs/GIAY_PHEP.md từ hai tệp JSON trong data/. Chạy: python3 tools/tao_tai_lieu.py"""
+"""Sinh lại docs/CHU_DE.md, docs/GIAY_PHEP.md và docs/TAI_SAN.md từ các tệp JSON trong data/. Chạy: python3 tools/tao_tai_lieu.py"""
 import json
 from pathlib import Path
 
@@ -96,3 +96,72 @@ for t in g["chua_chup"]:
     ra.append(f"| {t['ten']} | {t['trang']} | {t['ghi_chu']} |")
 (GOC / "docs/GIAY_PHEP.md").write_text("\n".join(ra).rstrip() + "\n", encoding="utf-8")
 print("Đã viết docs/GIAY_PHEP.md:", len(g["muc"]), "nguồn; chưa có bằng chứng:", thieu or "không")
+
+# ---- tài sản ----
+t = json.loads((GOC / "data/tai-san.json").read_text(encoding="utf-8"))
+ts = t["tai_san"]
+hinh = [x for x in ts if x["nhom"] not in ("AN", "AT")]
+dung = [x for x in hinh if x["cach"] == "tự dựng"]
+
+
+def can(ma):
+    return {x["ma"] for x in dung if x["dung_chung"] or ma in x["video"]}
+
+
+ra = [
+    "# Tài sản cần cho 100 video",
+    "",
+    "> File này do `tools/tao_tai_lieu.py` sinh ra từ `data/tai-san.json`. Muốn sửa thì sửa JSON rồi chạy lại lệnh đó.",
+    "",
+    f"**Tổng: {len(ts)} tài sản dùng chung**, gồm {len(hinh)} thứ để nhìn và {len(ts) - len(hinh)} thứ để nghe. Trong {len(hinh)} thứ để nhìn, {len(hinh) - len(dung)} thứ lấy sẵn miễn phí, {len(dung)} thứ phải tự dựng.",
+    "",
+    "Con số này đếm từ sườn 6 chương, chưa phải từ kịch bản trọn vẹn, nên sẽ thay đổi. Viết xong kịch bản nào thì soát lại danh sách cho video đó.",
+    "",
+    "| Mã | Nhóm | Số lượng | Lấy sẵn | Tự dựng | Chỉ dùng cho 1 video |",
+    "|---|---|---|---|---|---|",
+]
+for n in t["nhom"]:
+    x = [a for a in ts if a["nhom"] == n["ma"]]
+    am = n["ma"] in ("AN", "AT")
+    ra.append(f"| {n['ma']} | {n['ten']}: {n['mo_ta']} | {len(x)} | {'–' if am else sum(a['cach'] == 'lấy sẵn' for a in x)} | {'–' if am else sum(a['cach'] == 'tự dựng' for a in x)} | {sum(len(a['video']) == 1 and not a['dung_chung'] for a in x)} |")
+ra += [
+    "",
+    "## Dựng theo thứ tự nào",
+    "",
+    "Không dựng hết một lượt. Làm tới video nào dựng cho video đó, đồ dựng rồi dùng lại cho video sau.",
+    "",
+    "| Thứ tự | Video | Phải dựng mới | Cộng dồn |",
+    "|---|---|---|---|",
+]
+co = set()
+for i, v in enumerate(d["lam_truoc"], 1):
+    moi = can(v["id"]) - co
+    co |= moi
+    ra.append(f"| {i} | {v['id']} {theo_id[v['id']]['tieu_de']} | {len(moi)} | {len(co)} trên {len(dung)} |")
+ra += [
+    "",
+    "Thứ chỉ dùng cho một video thì dựng đơn giản, hoặc thay bằng ảnh AI.",
+    "",
+    "## Phần riêng của từng video",
+    "",
+    "Ngoài kho chung, mỗi video 20 phút cần thêm, tính theo mỗi cảnh khoảng 6 giây:",
+    "",
+    "| Thứ | Một video | 100 video |",
+    "|---|---|---|",
+    "| Lượt cảnh | khoảng 200 | khoảng 20.000 |",
+    "| trong đó: đoạn cảnh thật NASA và đài thiên văn | khoảng 65 | khoảng 6.600 |",
+    "| trong đó: cảnh 3D quay từ kho chung | khoảng 65 | khoảng 6.600 |",
+    "| trong đó: ảnh tĩnh có máy quay chuyển động | khoảng 65 | khoảng 6.600 |",
+    "| Lời đọc | khoảng 4.400 tiếng | khoảng 440.000 tiếng |",
+    "| Thumbnail, phụ đề, mô tả | 1 bộ | 100 bộ |",
+    "",
+    "Đề tài Tết và đời thường hầu như không có cảnh NASA, nên phải thêm cảnh 3D và ảnh.",
+]
+for n in t["nhom"]:
+    ra += ["", f"## {n['ma']}: {n['ten']}", "", "| Mã | Tên | Cách có | Dùng cho | Trạng thái |", "|---|---|---|---|---|"]
+    for a in ts:
+        if a["nhom"] == n["ma"]:
+            v = "tất cả video" if a["dung_chung"] else f"{len(a['video'])} video: " + ", ".join(x[3:] for x in a["video"])
+            ra.append(f"| {a['ma']} | {a['ten']} | {a['cach']} | {v} | {a['trang_thai']} |")
+(GOC / "docs/TAI_SAN.md").write_text("\n".join(ra).rstrip() + "\n", encoding="utf-8")
+print("Đã viết docs/TAI_SAN.md:", len(ts), "tài sản")

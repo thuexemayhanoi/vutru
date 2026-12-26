@@ -116,7 +116,7 @@ Video 20 phút là 36.000 khung hình, nên không thể vẽ 3D nặng cho cả
 - **Trộn ba loại cảnh**, gợi ý: khoảng 1/3 cảnh thật NASA, 1/3 hình 3D tự dựng, 1/3 ảnh tĩnh có máy quay chuyển động. Không giữ một hình quá 8 giây.
 - **Đo trước khi dựng:** vẽ thử 30 khung, nhân lên cả phim. Quá 3 giờ thì làm cảnh đơn giản hơn.
 - **Chia khúc:** mỗi chương thành nhiều tệp ngắn cùng thông số, dựng xong khúc nào lưu khúc đó, rồi nối bằng FFmpeg không nén lại. Hỏng một khúc thì chỉ làm lại khúc đó.
-- **Làm kho cảnh dùng lại:** hành tinh, nền sao, nổ, băng, lửa. Dùng lại mẫu dựng thì được, nhưng góc máy và diễn biến phải khác, để không thành loạt video cùng khuôn.
+- **Làm kho cảnh dùng lại** theo `docs/TAI_SAN.md`. Trước khi dựng thứ gì, xem trong đó đã có chưa. Dùng lại mẫu dựng thì được, nhưng góc máy và diễn biến phải khác, để không thành loạt video cùng khuôn.
 
 ### Thứ tự làm 100 video
 
@@ -151,11 +151,12 @@ ffmpeg -hide_banner -i video.mp4 -af loudnorm=print_format=summary -f null - 2>&
 |---|---|
 | `data/chu-de.json` | Nguồn gốc của 100 chủ đề. Sửa ở đây |
 | `data/giay-phep.json` | Nguồn gốc của bảng giấy phép. Sửa ở đây |
-| `tools/tao_tai_lieu.py` | Sinh lại `docs/CHU_DE.md` và `docs/GIAY_PHEP.md` từ hai tệp JSON |
+| `data/tai-san.json` | Nguồn gốc của danh sách tài sản. Dựng xong thứ gì thì đổi `trang_thai` thành `đã có` và ghi đường dẫn |
+| `tools/tao_tai_lieu.py` | Sinh lại `docs/CHU_DE.md`, `docs/GIAY_PHEP.md` và `docs/TAI_SAN.md` từ các tệp JSON |
 | `tools/chup_giay_phep.py` | Chụp trang giấy phép, có ghi địa chỉ và giờ chụp |
 | `docs/giay-phep/` | Ảnh chụp và văn bản giấy phép. Không xóa, vì đây là bằng chứng |
 
-Không sửa tay hai tệp `docs/CHU_DE.md` và `docs/GIAY_PHEP.md`.
+Không sửa tay ba tệp `docs/CHU_DE.md`, `docs/GIAY_PHEP.md` và `docs/TAI_SAN.md`.
 
 ## 8. Tình trạng (27/12/2026)
 
